@@ -24,6 +24,9 @@ const dayLabel = day ? formatLong(day) : null;
         The day's most significant regulatory announcements (RNS and other wires) from UK-listed
         companies, scored for impact and explained by AngloEdge.
       </p>
+      {digest.items.length > 0 && digest.lead && (
+        <p class="mt-6 font-serif text-lg text-navy leading-snug max-w-prose">{digest.lead}</p>
+      )}
     </div>
 
     {digest.items.length === 0 ? (

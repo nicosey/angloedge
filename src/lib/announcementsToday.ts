@@ -10,12 +10,15 @@ export interface DigestItem {
   score: number;
   headline: string;
   insight: string;
+  category?: string;
   timestamp: string;
 }
 
 export interface Digest {
   date: string | null;
   generated_at: string | null;
+  /** One or two sentences on what the day was about (also the thread's first post). */
+  lead?: string | null;
   items: DigestItem[];
   posts: string[];
 }
