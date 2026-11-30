@@ -2,9 +2,20 @@
   "name": "London Stock Exchange Group",
   "ticker": "LSEG",
   "slug": "london-stock-exchange-group-lseg",
-  "announcement_count": 56,
-  "latest_announcement": "2026-11-26T14:37:00",
+  "announcement_count": 57,
+  "latest_announcement": "2026-11-30T12:00:00",
   "announcements": [
+    {
+      "timestamp": "2026-11-30T12:00:00",
+      "category": null,
+      "headline": "Transaction in Own Shares",
+      "url": "https://www.investegate.co.uk/announcement/rns/london-stock-exchange-group--lseg/transaction-in-own-shares/9900136",
+      "routine_type": "Transaction in Own Shares",
+      "enriched": false,
+      "impact_score": null,
+      "insight": null,
+      "key_themes": null
+    },
     {
       "timestamp": "2026-11-26T14:37:00",
       "category": null,

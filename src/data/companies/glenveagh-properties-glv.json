@@ -2,9 +2,34 @@
   "name": "Glenveagh Properties (CDI)",
   "ticker": "GLV",
   "slug": "glenveagh-properties-glv",
-  "announcement_count": 48,
-  "latest_announcement": "2026-11-24T12:30:00",
+  "announcement_count": 50,
+  "latest_announcement": "2026-11-30T08:05:00",
   "announcements": [
+    {
+      "timestamp": "2026-11-30T08:05:00",
+      "category": null,
+      "headline": "Transaction in Own Shares",
+      "url": "https://www.investegate.co.uk/announcement/rns/glenveagh-properties-cdi---glv/transaction-in-own-shares/9899412",
+      "routine_type": "Transaction in Own Shares",
+      "enriched": false,
+      "impact_score": null,
+      "insight": null,
+      "key_themes": null
+    },
+    {
+      "timestamp": "2026-11-30T08:00:00",
+      "category": null,
+      "headline": "Cancellation - Glenveagh Properties PLC",
+      "url": "https://www.investegate.co.uk/announcement/rns/glenveagh-properties-cdi---glv/cancellation-glenveagh-properties-plc/9899400",
+      "routine_type": null,
+      "enriched": true,
+      "impact_score": 9,
+      "insight": "The cancellation of the delist intention follows the secondary placing. This reversal suggests the removal process has stalled or been abandoned.",
+      "key_themes": [
+        "Delisting",
+        "Corporate action"
+      ]
+    },
     {
       "timestamp": "2026-11-24T12:30:00",
       "category": null,

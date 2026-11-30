@@ -1,17 +1,1767 @@
 [
   {
-    "name": "Fidelity Emerging Markets Limited Ptg NPV",
-    "ticker": "FEML",
-    "slug": "fidelity-emerging-markets-feml",
-    "announcement_count": 89,
-    "latest_announcement": "2026-11-27T18:34:00"
+    "name": "Vast Resources",
+    "ticker": "VAST",
+    "slug": "vast-resources-vast",
+    "announcement_count": 15,
+    "latest_announcement": "2026-11-30T16:28:00"
+  },
+  {
+    "name": "CT Global Managed Portfolio Trust Grwth Shs",
+    "ticker": "CMPG",
+    "slug": "ct-global-managed-portfolio-trust-grwth-cmpg",
+    "announcement_count": 32,
+    "latest_announcement": "2026-11-30T16:27:00"
+  },
+  {
+    "name": "CT Global Managed Portfolio Trust Inc Shs",
+    "ticker": "CMPI",
+    "slug": "ct-global-managed-portfolio-trust-cmpi",
+    "announcement_count": 34,
+    "latest_announcement": "2026-11-30T16:27:00"
+  },
+  {
+    "name": "Pineapple Power Corporation",
+    "ticker": "PNPL",
+    "slug": "pineapple-power-pnpl",
+    "announcement_count": 12,
+    "latest_announcement": "2026-11-30T16:22:00"
+  },
+  {
+    "name": "Litigation Capital Management Limited (DI)",
+    "ticker": "LIT",
+    "slug": "litigation-capital-management-lit",
+    "announcement_count": 12,
+    "latest_announcement": "2026-11-30T16:21:00"
+  },
+  {
+    "name": "GB Group",
+    "ticker": "GBG",
+    "slug": "gb-group-gbg",
+    "announcement_count": 43,
+    "latest_announcement": "2026-11-30T16:18:00"
+  },
+  {
+    "name": "North Atlantic Smaller Companies Inv Trust",
+    "ticker": "NAS",
+    "slug": "north-atlantic-smaller-companies-inv-trust-nas",
+    "announcement_count": 32,
+    "latest_announcement": "2026-11-30T16:12:00"
+  },
+  {
+    "name": "Moneysupermarket.com Group",
+    "ticker": "MONY",
+    "slug": "moneysupermarket-com-group-mony",
+    "announcement_count": 79,
+    "latest_announcement": "2026-11-30T16:11:00"
+  },
+  {
+    "name": "AO World",
+    "ticker": "AO.",
+    "slug": "ao-world-ao",
+    "announcement_count": 19,
+    "latest_announcement": "2026-11-30T16:10:00"
+  },
+  {
+    "name": "Blackrock Frontiers Investment Trust",
+    "ticker": "BRFI",
+    "slug": "blackrock-frontiers-investment-trust-brfi",
+    "announcement_count": 22,
+    "latest_announcement": "2026-11-30T16:09:00"
+  },
+  {
+    "name": "Essentra",
+    "ticker": "ESNT",
+    "slug": "essentra-esnt",
+    "announcement_count": 32,
+    "latest_announcement": "2026-11-30T16:09:00"
+  },
+  {
+    "name": "Gamma Communications",
+    "ticker": "GAMA",
+    "slug": "gamma-communications-gama",
+    "announcement_count": 75,
+    "latest_announcement": "2026-11-30T16:09:00"
+  },
+  {
+    "name": "Puma Alpha Vct",
+    "ticker": "PUAL",
+    "slug": "puma-alpha-vct-pual",
+    "announcement_count": 12,
+    "latest_announcement": "2026-11-30T16:08:00"
+  },
+  {
+    "name": "CT UK High Income Trust",
+    "ticker": "CHI",
+    "slug": "ct-uk-high-income-trust-chi",
+    "announcement_count": 14,
+    "latest_announcement": "2026-11-30T16:05:00"
+  },
+  {
+    "name": "City Natural Resources Growth and Income PLC",
+    "ticker": "CYN",
+    "slug": "city-natural-resources-growth-and-income-cyn",
+    "announcement_count": 63,
+    "latest_announcement": "2026-11-30T16:04:00"
+  },
+  {
+    "name": "Vanquis Banking Group 20",
+    "ticker": "VANQ",
+    "slug": "vanquis-banking-group-20-vanq",
+    "announcement_count": 25,
+    "latest_announcement": "2026-11-30T16:04:00"
+  },
+  {
+    "name": "Albion Enterprise VCT",
+    "ticker": "AAEV",
+    "slug": "albion-enterprise-vct-aaev",
+    "announcement_count": 15,
+    "latest_announcement": "2026-11-30T16:00:00"
+  },
+  {
+    "name": "Albion Technology & General VCT",
+    "ticker": "AATG",
+    "slug": "albion-technology-general-vct-aatg",
+    "announcement_count": 18,
+    "latest_announcement": "2026-11-30T16:00:00"
+  },
+  {
+    "name": "Albion Crown VCT PLC",
+    "ticker": "CRWN",
+    "slug": "albion-crown-vct-crwn",
+    "announcement_count": 17,
+    "latest_announcement": "2026-11-30T16:00:00"
+  },
+  {
+    "name": "DCI Advisors Ltd",
+    "ticker": "DCI",
+    "slug": "dci-advisors-dci",
+    "announcement_count": 13,
+    "latest_announcement": "2026-11-30T16:00:00"
+  },
+  {
+    "name": "International Consolidated Airlines Group SA (CDI)",
+    "ticker": "IAG",
+    "slug": "international-consolidated-airlines-group-iag",
+    "announcement_count": 42,
+    "latest_announcement": "2026-11-30T16:00:00"
+  },
+  {
+    "name": "Imperial Brands",
+    "ticker": "IMB",
+    "slug": "imperial-brands-imb",
+    "announcement_count": 116,
+    "latest_announcement": "2026-11-30T15:56:00"
+  },
+  {
+    "name": "On The Beach Group",
+    "ticker": "OTB",
+    "slug": "on-the-beach-group-otb",
+    "announcement_count": 31,
+    "latest_announcement": "2026-11-30T15:47:00"
+  },
+  {
+    "name": "Ethernity Networks Ltd",
+    "ticker": "ENET",
+    "slug": "ethernity-networks-enet",
+    "announcement_count": 6,
+    "latest_announcement": "2026-11-30T15:45:00"
+  },
+  {
+    "name": "Experian",
+    "ticker": "EXPN",
+    "slug": "experian-expn",
+    "announcement_count": 40,
+    "latest_announcement": "2026-11-30T15:45:00"
+  },
+  {
+    "name": "Intertek Group",
+    "ticker": "ITRK",
+    "slug": "intertek-group-itrk",
+    "announcement_count": 67,
+    "latest_announcement": "2026-11-30T15:42:00"
+  },
+  {
+    "name": "Feedback",
+    "ticker": "FDBK",
+    "slug": "feedback-fdbk",
+    "announcement_count": 3,
+    "latest_announcement": "2026-11-30T15:40:00"
+  },
+  {
+    "name": "Imaging Biometrics Ltd",
+    "ticker": "IBAI",
+    "slug": "imaging-biometrics-ibai",
+    "announcement_count": 7,
+    "latest_announcement": "2026-11-30T15:40:00"
+  },
+  {
+    "name": "Kooth",
+    "ticker": "KOO",
+    "slug": "kooth-koo",
+    "announcement_count": 12,
+    "latest_announcement": "2026-11-30T15:38:00"
+  },
+  {
+    "name": "GSK",
+    "ticker": "GSK",
+    "slug": "gsk-gsk",
+    "announcement_count": 83,
+    "latest_announcement": "2026-11-30T15:30:00"
+  },
+  {
+    "name": "Hammerson",
+    "ticker": "HMSO",
+    "slug": "hammerson-hmso",
+    "announcement_count": 37,
+    "latest_announcement": "2026-11-30T15:30:00"
+  },
+  {
+    "name": "3i Group",
+    "ticker": "III",
+    "slug": "3i-group-iii",
+    "announcement_count": 40,
+    "latest_announcement": "2026-11-30T15:29:00"
+  },
+  {
+    "name": "Newmark Security PLC",
+    "ticker": "NWT",
+    "slug": "newmark-security-nwt",
+    "announcement_count": 7,
+    "latest_announcement": "2026-11-30T15:27:00"
+  },
+  {
+    "name": "Workspace Group",
+    "ticker": "WKP",
+    "slug": "workspace-group-wkp",
+    "announcement_count": 54,
+    "latest_announcement": "2026-11-30T15:22:00"
+  },
+  {
+    "name": "IRISH RESIDENTIAL PROPERTIES REIT P IRISH RESIDENTIAL PROPERTIES ORD SHS",
+    "ticker": "0QT8",
+    "slug": "irish-residential-properties-reit-0qt8",
+    "announcement_count": 377,
+    "latest_announcement": "2026-11-30T15:20:00"
+  },
+  {
+    "name": "Cairn Homes (CDI)",
+    "ticker": "CRN",
+    "slug": "cairn-homes-crn",
+    "announcement_count": 64,
+    "latest_announcement": "2026-11-30T15:20:00"
+  },
+  {
+    "name": "DCC Energy PLC",
+    "ticker": "DCC",
+    "slug": "dcc-energy-dcc",
+    "announcement_count": 2973,
+    "latest_announcement": "2026-11-30T15:20:00"
+  },
+  {
+    "name": "British Land Company",
+    "ticker": "BLND",
+    "slug": "british-land-company-blnd",
+    "announcement_count": 49,
+    "latest_announcement": "2026-11-30T15:07:00"
+  },
+  {
+    "name": "Triple Point VCT 2011 Venture",
+    "ticker": "TPON",
+    "slug": "triple-point-vct-2011-venture-tpon",
+    "announcement_count": 14,
+    "latest_announcement": "2026-11-30T15:06:00"
+  },
+  {
+    "name": "Truetide plc",
+    "ticker": "TRUE",
+    "slug": "truetide-true",
+    "announcement_count": 8,
+    "latest_announcement": "2026-11-30T15:03:00"
   },
   {
     "name": "HSBC Holdings",
     "ticker": "HSBA",
     "slug": "hsbc-holdings-hsba",
-    "announcement_count": 134,
-    "latest_announcement": "2026-11-27T18:21:00"
+    "announcement_count": 135,
+    "latest_announcement": "2026-11-30T15:00:00"
+  },
+  {
+    "name": "Moonpig Group",
+    "ticker": "MOON",
+    "slug": "moonpig-group-moon",
+    "announcement_count": 41,
+    "latest_announcement": "2026-11-30T15:00:00"
+  },
+  {
+    "name": "NATWEST GROUP",
+    "ticker": "NWG",
+    "slug": "natwest-group-nwg",
+    "announcement_count": 56,
+    "latest_announcement": "2026-11-30T14:58:00"
+  },
+  {
+    "name": "Caledonia Investments",
+    "ticker": "CLDN",
+    "slug": "caledonia-investments-cldn",
+    "announcement_count": 23,
+    "latest_announcement": "2026-11-30T14:57:00"
+  },
+  {
+    "name": "Seplat Energy (DI)",
+    "ticker": "SEPL",
+    "slug": "seplat-energy-sepl",
+    "announcement_count": 19,
+    "latest_announcement": "2026-11-30T14:45:00"
+  },
+  {
+    "name": "Lion Finance Group PLC",
+    "ticker": "BGEO",
+    "slug": "lion-finance-group-bgeo",
+    "announcement_count": 55,
+    "latest_announcement": "2026-11-30T14:40:00"
+  },
+  {
+    "name": "CAB Payments Holdings 1/3P (WI)",
+    "ticker": "CABP",
+    "slug": "cab-payments-holdings-1-3p-cabp",
+    "announcement_count": 10,
+    "latest_announcement": "2026-11-30T14:36:00"
+  },
+  {
+    "name": "Incanthera plc",
+    "ticker": "INC",
+    "slug": "incanthera-inc",
+    "announcement_count": 5,
+    "latest_announcement": "2026-11-30T14:35:00"
+  },
+  {
+    "name": "RHI Magnesita N.V. (DI)",
+    "ticker": "RHIM",
+    "slug": "rhi-magnesita-rhim",
+    "announcement_count": 13,
+    "latest_announcement": "2026-11-30T14:31:00"
+  },
+  {
+    "name": "Karelian Diamond Resources (CDI)",
+    "ticker": "KDR",
+    "slug": "karelian-diamond-resources-kdr",
+    "announcement_count": 4,
+    "latest_announcement": "2026-11-30T14:30:00"
+  },
+  {
+    "name": "AAP Implantate Ag",
+    "ticker": "0N5A",
+    "slug": "aap-implantate-0n5a",
+    "announcement_count": 5,
+    "latest_announcement": "2026-11-30T14:28:00"
+  },
+  {
+    "name": "Vesuvius",
+    "ticker": "VSVS",
+    "slug": "vesuvius-vsvs",
+    "announcement_count": 18,
+    "latest_announcement": "2026-11-30T14:28:00"
+  },
+  {
+    "name": "GCM Resources",
+    "ticker": "GCM",
+    "slug": "gcm-resources-gcm",
+    "announcement_count": 11,
+    "latest_announcement": "2026-11-30T14:27:00"
+  },
+  {
+    "name": "Avingtrans",
+    "ticker": "AVG",
+    "slug": "avingtrans-avg",
+    "announcement_count": 19,
+    "latest_announcement": "2026-11-30T14:20:00"
+  },
+  {
+    "name": "Metals Exploration",
+    "ticker": "MTL",
+    "slug": "metals-exploration-mtl",
+    "announcement_count": 8,
+    "latest_announcement": "2026-11-30T14:11:00"
+  },
+  {
+    "name": "Avon Technologies plc",
+    "ticker": "AVON",
+    "slug": "avon-technologies-avon",
+    "announcement_count": 21,
+    "latest_announcement": "2026-11-30T14:07:00"
+  },
+  {
+    "name": "Keller Group",
+    "ticker": "KLR",
+    "slug": "keller-group-klr",
+    "announcement_count": 20,
+    "latest_announcement": "2026-11-30T14:07:00"
+  },
+  {
+    "name": "Fevara plc",
+    "ticker": "FVA",
+    "slug": "fevara-fva",
+    "announcement_count": 15,
+    "latest_announcement": "2026-11-30T14:03:00"
+  },
+  {
+    "name": "Bunzl",
+    "ticker": "BNZL",
+    "slug": "bunzl-bnzl",
+    "announcement_count": 43,
+    "latest_announcement": "2026-11-30T14:02:00"
+  },
+  {
+    "name": "Trustpilot Group",
+    "ticker": "TRST",
+    "slug": "trustpilot-group-trst",
+    "announcement_count": 40,
+    "latest_announcement": "2026-11-30T14:01:00"
+  },
+  {
+    "name": "Neobo Fastigheter Ab (Publ)",
+    "ticker": "0XCY",
+    "slug": "neobo-fastigheter-0xcy",
+    "announcement_count": 13,
+    "latest_announcement": "2026-11-30T14:00:00"
+  },
+  {
+    "name": "W.A.G Payment Solutions",
+    "ticker": "EWG",
+    "slug": "w-a-g-payment-solutions-ewg",
+    "announcement_count": 19,
+    "latest_announcement": "2026-11-30T14:00:00"
+  },
+  {
+    "name": "Metro Bank Holdings PLC",
+    "ticker": "MTRO",
+    "slug": "metro-bank-holdings-mtro",
+    "announcement_count": 22,
+    "latest_announcement": "2026-11-30T14:00:00"
+  },
+  {
+    "name": "Ninety One",
+    "ticker": "N91",
+    "slug": "ninety-one-n91",
+    "announcement_count": 87,
+    "latest_announcement": "2026-11-30T14:00:00"
+  },
+  {
+    "name": "Triad Group",
+    "ticker": "TRD",
+    "slug": "triad-group-trd",
+    "announcement_count": 9,
+    "latest_announcement": "2026-11-30T14:00:00"
+  },
+  {
+    "name": "Luceco",
+    "ticker": "LUCE",
+    "slug": "luceco-luce",
+    "announcement_count": 11,
+    "latest_announcement": "2026-11-30T13:55:00"
+  },
+  {
+    "name": "Softcat",
+    "ticker": "SCT",
+    "slug": "softcat-sct",
+    "announcement_count": 36,
+    "latest_announcement": "2026-11-30T13:52:00"
+  },
+  {
+    "name": "SRT Marine Systems",
+    "ticker": "SRT",
+    "slug": "srt-marine-systems-srt",
+    "announcement_count": 13,
+    "latest_announcement": "2026-11-30T13:50:00"
+  },
+  {
+    "name": "PLACES FOR PEOPLE HOMES LIMITED",
+    "ticker": "61JF",
+    "slug": "places-for-people-homes-61jf",
+    "announcement_count": 7,
+    "latest_announcement": "2026-11-30T13:47:00"
+  },
+  {
+    "name": "CK Infrastructure Holdings Limited (CDI)",
+    "ticker": "CKI",
+    "slug": "ck-infrastructure-holdings-cki",
+    "announcement_count": 8,
+    "latest_announcement": "2026-11-30T13:42:00"
+  },
+  {
+    "name": "Equipmake Holdings PLC",
+    "ticker": "EQIP",
+    "slug": "equipmake-holdings-eqip",
+    "announcement_count": 10,
+    "latest_announcement": "2026-11-30T13:39:00"
+  },
+  {
+    "name": "Boku, Inc  (DI) Reg S  Cat 3/144A",
+    "ticker": "BOKU",
+    "slug": "boku-inc-di-reg-s-cat-3-144a-boku",
+    "announcement_count": 53,
+    "latest_announcement": "2026-11-30T13:36:00"
+  },
+  {
+    "name": "Breedon Group",
+    "ticker": "BREE",
+    "slug": "breedon-group-bree",
+    "announcement_count": 13,
+    "latest_announcement": "2026-11-30T13:36:00"
+  },
+  {
+    "name": "Bezant Resources",
+    "ticker": "BZT",
+    "slug": "bezant-resources-bzt",
+    "announcement_count": 14,
+    "latest_announcement": "2026-11-30T13:35:00"
+  },
+  {
+    "name": "Rotork",
+    "ticker": "ROR",
+    "slug": "rotork-ror",
+    "announcement_count": 96,
+    "latest_announcement": "2026-11-30T13:32:00"
+  },
+  {
+    "name": "Daimler Truck Holding AG E Shs",
+    "ticker": "0AB9",
+    "slug": "daimler-truck-holding-0ab9",
+    "announcement_count": 26,
+    "latest_announcement": "2026-11-30T13:30:00"
+  },
+  {
+    "name": "Coca-Cola Europacific Partners (DI)",
+    "ticker": "CCEP",
+    "slug": "coca-cola-europacific-partners-ccep",
+    "announcement_count": 48,
+    "latest_announcement": "2026-11-30T13:30:00"
+  },
+  {
+    "name": "Autotrader Group plc",
+    "ticker": "AUTO",
+    "slug": "autotrader-group-auto",
+    "announcement_count": 44,
+    "latest_announcement": "2026-11-30T13:18:00"
+  },
+  {
+    "name": "Mcbride",
+    "ticker": "MCB",
+    "slug": "mcbride-mcb",
+    "announcement_count": 29,
+    "latest_announcement": "2026-11-30T13:15:00"
+  },
+  {
+    "name": "Aberdeen Asian Income Fund Limited",
+    "ticker": "AAIF",
+    "slug": "aberdeen-asian-income-fund-aaif",
+    "announcement_count": 56,
+    "latest_announcement": "2026-11-30T13:12:00"
+  },
+  {
+    "name": "Aberdeen Asia Focus",
+    "ticker": "AAS",
+    "slug": "aberdeen-asia-focus-aas",
+    "announcement_count": 76,
+    "latest_announcement": "2026-11-30T13:12:00"
+  },
+  {
+    "name": "Aberdeen Equity Income Trust",
+    "ticker": "AEI",
+    "slug": "aberdeen-equity-income-trust-aei",
+    "announcement_count": 50,
+    "latest_announcement": "2026-11-30T13:12:00"
+  },
+  {
+    "name": "Aberdeen New India Investment Trust",
+    "ticker": "ANII",
+    "slug": "aberdeen-new-india-investment-trust-anii",
+    "announcement_count": 99,
+    "latest_announcement": "2026-11-30T13:12:00"
+  },
+  {
+    "name": "Abrdn UK Smaller Companies Growth Trust",
+    "ticker": "AUSC",
+    "slug": "abrdn-uk-smaller-companies-growth-trust-ausc",
+    "announcement_count": 82,
+    "latest_announcement": "2026-11-30T13:12:00"
+  },
+  {
+    "name": "Dunedin Income Growth Inv Trust",
+    "ticker": "DIG",
+    "slug": "dunedin-income-growth-inv-trust-dig",
+    "announcement_count": 90,
+    "latest_announcement": "2026-11-30T13:12:00"
+  },
+  {
+    "name": "Murray International Trust",
+    "ticker": "MYI",
+    "slug": "murray-international-trust-myi",
+    "announcement_count": 53,
+    "latest_announcement": "2026-11-30T13:12:00"
+  },
+  {
+    "name": "Netel Holding Ab (Publ)",
+    "ticker": "0AAB",
+    "slug": "netel-holding-0aab",
+    "announcement_count": 16,
+    "latest_announcement": "2026-11-30T13:00:00"
+  },
+  {
+    "name": "Helical",
+    "ticker": "HLCL",
+    "slug": "helical-hlcl",
+    "announcement_count": 23,
+    "latest_announcement": "2026-11-30T13:00:00"
+  },
+  {
+    "name": "Science Group",
+    "ticker": "SAG",
+    "slug": "science-group-sag",
+    "announcement_count": 22,
+    "latest_announcement": "2026-11-30T13:00:00"
+  },
+  {
+    "name": "CAP-XX Limited",
+    "ticker": "CPX",
+    "slug": "cap-xx-cpx",
+    "announcement_count": 11,
+    "latest_announcement": "2026-11-30T12:52:00"
+  },
+  {
+    "name": "Reabold Resources",
+    "ticker": "RBD",
+    "slug": "reabold-resources-rbd",
+    "announcement_count": 39,
+    "latest_announcement": "2026-11-30T12:46:00"
+  },
+  {
+    "name": "Amigo Holdings",
+    "ticker": "AMGO",
+    "slug": "amigo-holdings-amgo",
+    "announcement_count": 22,
+    "latest_announcement": "2026-11-30T12:45:00"
+  },
+  {
+    "name": "YouGov",
+    "ticker": "YOU",
+    "slug": "yougov-you",
+    "announcement_count": 17,
+    "latest_announcement": "2026-11-30T12:33:00"
+  },
+  {
+    "name": "Time Finance",
+    "ticker": "TIME",
+    "slug": "time-finance-time",
+    "announcement_count": 7,
+    "latest_announcement": "2026-11-30T12:29:00"
+  },
+  {
+    "name": "Gfinity",
+    "ticker": "GFIN",
+    "slug": "gfinity-gfin",
+    "announcement_count": 14,
+    "latest_announcement": "2026-11-30T12:22:00"
+  },
+  {
+    "name": "Montanaro European Smaller Companies Trust",
+    "ticker": "MTE",
+    "slug": "montanaro-european-smaller-companies-trust-mte",
+    "announcement_count": 99,
+    "latest_announcement": "2026-11-30T12:22:00"
+  },
+  {
+    "name": "Relx plc",
+    "ticker": "REL",
+    "slug": "relx-rel",
+    "announcement_count": 49,
+    "latest_announcement": "2026-11-30T12:22:00"
+  },
+  {
+    "name": "Roebuck Food Group Public Limited Company (CDI)",
+    "ticker": "RFG",
+    "slug": "roebuck-food-group-rfg",
+    "announcement_count": 14,
+    "latest_announcement": "2026-11-30T12:22:00"
+  },
+  {
+    "name": "Novo Nordisk A/S Class B",
+    "ticker": "0QIU",
+    "slug": "novo-nordisk-0qiu",
+    "announcement_count": 28,
+    "latest_announcement": "2026-11-30T12:15:00"
+  },
+  {
+    "name": "BT Group",
+    "ticker": "BT.A",
+    "slug": "bt-group-bt-a",
+    "announcement_count": 21,
+    "latest_announcement": "2026-11-30T12:10:00"
+  },
+  {
+    "name": "Great Southern Copper",
+    "ticker": "GSCU",
+    "slug": "great-southern-copper-gscu",
+    "announcement_count": 28,
+    "latest_announcement": "2026-11-30T12:05:00"
+  },
+  {
+    "name": "PCI-PAL",
+    "ticker": "PCIP",
+    "slug": "pci-pal-pcip",
+    "announcement_count": 12,
+    "latest_announcement": "2026-11-30T12:05:00"
+  },
+  {
+    "name": "Greencore Group (CDI)",
+    "ticker": "GNC",
+    "slug": "greencore-group-gnc",
+    "announcement_count": 28,
+    "latest_announcement": "2026-11-30T12:00:00"
+  },
+  {
+    "name": "Johnson Matthey",
+    "ticker": "JMAT",
+    "slug": "johnson-matthey-jmat",
+    "announcement_count": 38,
+    "latest_announcement": "2026-11-30T12:00:00"
+  },
+  {
+    "name": "Strix Group",
+    "ticker": "KETL",
+    "slug": "strix-group-ketl",
+    "announcement_count": 8,
+    "latest_announcement": "2026-11-30T12:00:00"
+  },
+  {
+    "name": "London Stock Exchange Group",
+    "ticker": "LSEG",
+    "slug": "london-stock-exchange-group-lseg",
+    "announcement_count": 57,
+    "latest_announcement": "2026-11-30T12:00:00"
+  },
+  {
+    "name": "Permanent TSB Group Holdings (CDI)",
+    "ticker": "PTSB",
+    "slug": "permanent-tsb-group-holdings-ptsb",
+    "announcement_count": 716,
+    "latest_announcement": "2026-11-30T11:58:00"
+  },
+  {
+    "name": "Bluebird Merchant Ventures (DI)",
+    "ticker": "BMV",
+    "slug": "bluebird-merchant-ventures-bmv",
+    "announcement_count": 25,
+    "latest_announcement": "2026-11-30T11:55:00"
+  },
+  {
+    "name": "Shearwater Group",
+    "ticker": "SWG",
+    "slug": "shearwater-group-swg",
+    "announcement_count": 8,
+    "latest_announcement": "2026-11-30T11:53:00"
+  },
+  {
+    "name": "HarbourVest Global Private Equity Limited A Shs",
+    "ticker": "HVPE",
+    "slug": "harbourvest-global-private-equity-hvpe",
+    "announcement_count": 37,
+    "latest_announcement": "2026-11-30T11:44:00"
+  },
+  {
+    "name": "Invinity Energy Systems",
+    "ticker": "IES",
+    "slug": "invinity-energy-systems-ies",
+    "announcement_count": 30,
+    "latest_announcement": "2026-11-30T11:42:00"
+  },
+  {
+    "name": "Secure Trust Bank",
+    "ticker": "STB",
+    "slug": "secure-trust-bank-stb",
+    "announcement_count": 40,
+    "latest_announcement": "2026-11-30T11:42:00"
+  },
+  {
+    "name": "BAE Systems",
+    "ticker": "BA.",
+    "slug": "bae-systems-ba",
+    "announcement_count": 54,
+    "latest_announcement": "2026-11-30T11:37:00"
+  },
+  {
+    "name": "Kenmare Resources (CDI)",
+    "ticker": "KMR",
+    "slug": "kenmare-resources-kmr",
+    "announcement_count": 88,
+    "latest_announcement": "2026-11-30T11:35:00"
+  },
+  {
+    "name": "Mitchells & Butlers",
+    "ticker": "MAB",
+    "slug": "mitchells-butlers-mab",
+    "announcement_count": 27,
+    "latest_announcement": "2026-11-30T11:34:00"
+  },
+  {
+    "name": "Conroy Gold & Natural Resources (CDI)",
+    "ticker": "CGNR",
+    "slug": "conroy-gold-natural-resources-cgnr",
+    "announcement_count": 5,
+    "latest_announcement": "2026-11-30T11:30:00"
+  },
+  {
+    "name": "SEGRO",
+    "ticker": "SGRO",
+    "slug": "segro-sgro",
+    "announcement_count": 58,
+    "latest_announcement": "2026-11-30T11:30:00"
+  },
+  {
+    "name": "MobilityOne Ltd.",
+    "ticker": "MBO",
+    "slug": "mobilityone-mbo",
+    "announcement_count": 12,
+    "latest_announcement": "2026-11-30T11:26:00"
+  },
+  {
+    "name": "WESTPAC BANKING CORPORATION",
+    "ticker": "50AS",
+    "slug": "westpac-banking-50as",
+    "announcement_count": 31,
+    "latest_announcement": "2026-11-30T11:18:00"
+  },
+  {
+    "name": "NWF Group",
+    "ticker": "NWF",
+    "slug": "nwf-group-nwf",
+    "announcement_count": 11,
+    "latest_announcement": "2026-11-30T11:11:00"
+  },
+  {
+    "name": "Victrex plc",
+    "ticker": "VCT",
+    "slug": "victrex-vct",
+    "announcement_count": 21,
+    "latest_announcement": "2026-11-30T11:06:00"
+  },
+  {
+    "name": "Taylor Wimpey",
+    "ticker": "TW.",
+    "slug": "taylor-wimpey-tw",
+    "announcement_count": 38,
+    "latest_announcement": "2026-11-30T11:02:00"
+  },
+  {
+    "name": "British American Tobacco",
+    "ticker": "BATS",
+    "slug": "british-american-tobacco-bats",
+    "announcement_count": 88,
+    "latest_announcement": "2026-11-30T11:00:00"
+  },
+  {
+    "name": "Cake Box Holdings",
+    "ticker": "CBOX",
+    "slug": "cake-box-holdings-cbox",
+    "announcement_count": 9,
+    "latest_announcement": "2026-11-30T11:00:00"
+  },
+  {
+    "name": "Convatec Group",
+    "ticker": "CTEC",
+    "slug": "convatec-group-ctec",
+    "announcement_count": 42,
+    "latest_announcement": "2026-11-30T11:00:00"
+  },
+  {
+    "name": "JPMorgan Asia Growth & Income",
+    "ticker": "JAGI",
+    "slug": "jpmorgan-asia-growth-income-jagi",
+    "announcement_count": 43,
+    "latest_announcement": "2026-11-30T10:59:00"
+  },
+  {
+    "name": "JpMorgan China Growth & Income",
+    "ticker": "JCGI",
+    "slug": "jpmorgan-china-growth-income-jcgi",
+    "announcement_count": 65,
+    "latest_announcement": "2026-11-30T10:59:00"
+  },
+  {
+    "name": "JPMorgan Claverhouse Inv Trust",
+    "ticker": "JCH",
+    "slug": "jpmorgan-claverhouse-inv-trust-jch",
+    "announcement_count": 41,
+    "latest_announcement": "2026-11-30T10:59:00"
+  },
+  {
+    "name": "JPMorgan European Discovery Trust",
+    "ticker": "JEDT",
+    "slug": "jpmorgan-european-discovery-trust-jedt",
+    "announcement_count": 98,
+    "latest_announcement": "2026-11-30T10:59:00"
+  },
+  {
+    "name": "Jpmorgan European Growth & Income",
+    "ticker": "JEGI",
+    "slug": "jpmorgan-european-growth-income-jegi",
+    "announcement_count": 62,
+    "latest_announcement": "2026-11-30T10:59:00"
+  },
+  {
+    "name": "JPMorgan Global Markets Emerging Income Trust",
+    "ticker": "JEMI",
+    "slug": "jpmorgan-global-markets-emerging-income-trust-jemi",
+    "announcement_count": 53,
+    "latest_announcement": "2026-11-30T10:59:00"
+  },
+  {
+    "name": "JPMorgan Japanese Inv Trust",
+    "ticker": "JFJ",
+    "slug": "jpmorgan-japanese-inv-trust-jfj",
+    "announcement_count": 95,
+    "latest_announcement": "2026-11-30T10:59:00"
+  },
+  {
+    "name": "JPMorgan Global Growth & Income",
+    "ticker": "JGGI",
+    "slug": "jpmorgan-global-growth-income-jggi",
+    "announcement_count": 53,
+    "latest_announcement": "2026-11-30T10:59:00"
+  },
+  {
+    "name": "JPMorgan Indian Investment Trust",
+    "ticker": "JIGI",
+    "slug": "jpmorgan-indian-investment-trust-jigi",
+    "announcement_count": 70,
+    "latest_announcement": "2026-11-30T10:59:00"
+  },
+  {
+    "name": "JPMorgan Emerging Markets Growth & Income plc",
+    "ticker": "JMGI",
+    "slug": "jpmorgan-emerging-markets-growth-income-jmgi",
+    "announcement_count": 74,
+    "latest_announcement": "2026-11-30T10:59:00"
+  },
+  {
+    "name": "Jpmorgan Uk Small Cap Growth & Income",
+    "ticker": "JUGI",
+    "slug": "jpmorgan-uk-small-cap-growth-income-jugi",
+    "announcement_count": 90,
+    "latest_announcement": "2026-11-30T10:59:00"
+  },
+  {
+    "name": "Mercantile Investment Trust (The)",
+    "ticker": "MRC",
+    "slug": "mercantile-investment-trust-mrc",
+    "announcement_count": 99,
+    "latest_announcement": "2026-11-30T10:59:00"
+  },
+  {
+    "name": "Sydbank A/S Sydbank Ord Shs",
+    "ticker": "0MGE",
+    "slug": "sydbank-0mge",
+    "announcement_count": 38,
+    "latest_announcement": "2026-11-30T10:58:00"
+  },
+  {
+    "name": "JPMorgan American Inv Trust",
+    "ticker": "JAM",
+    "slug": "jpmorgan-american-inv-trust-jam",
+    "announcement_count": 97,
+    "latest_announcement": "2026-11-30T10:58:00"
+  },
+  {
+    "name": "JPMorgan US Smaller Co. Inv Tst",
+    "ticker": "JUSC",
+    "slug": "jpmorgan-us-smaller-co-inv-tst-jusc",
+    "announcement_count": 97,
+    "latest_announcement": "2026-11-30T10:58:00"
+  },
+  {
+    "name": "Novozymes A/S",
+    "ticker": "0Q4U",
+    "slug": "novozymes-0q4u",
+    "announcement_count": 9,
+    "latest_announcement": "2026-11-30T10:56:00"
+  },
+  {
+    "name": "Seeing Machines Ltd. NPV (DI)",
+    "ticker": "SEE",
+    "slug": "seeing-machines-see",
+    "announcement_count": 17,
+    "latest_announcement": "2026-11-30T10:52:00"
+  },
+  {
+    "name": "TBC Bank Group",
+    "ticker": "TBCG",
+    "slug": "tbc-bank-group-tbcg",
+    "announcement_count": 22,
+    "latest_announcement": "2026-11-30T10:52:00"
+  },
+  {
+    "name": "Dr. Martens",
+    "ticker": "DOCS",
+    "slug": "dr-martens-docs",
+    "announcement_count": 29,
+    "latest_announcement": "2026-11-30T10:51:00"
+  },
+  {
+    "name": "Ocado Group",
+    "ticker": "OCDO",
+    "slug": "ocado-group-ocdo",
+    "announcement_count": 33,
+    "latest_announcement": "2026-11-30T10:46:00"
+  },
+  {
+    "name": "The Pebble Group",
+    "ticker": "PEBB",
+    "slug": "the-pebble-group-pebb",
+    "announcement_count": 27,
+    "latest_announcement": "2026-11-30T10:34:00"
+  },
+  {
+    "name": "GEO Exploration Limited",
+    "ticker": "GEO",
+    "slug": "geo-exploration-geo",
+    "announcement_count": 17,
+    "latest_announcement": "2026-11-30T10:30:00"
+  },
+  {
+    "name": "Barclays",
+    "ticker": "BARC",
+    "slug": "barclays-barc",
+    "announcement_count": 431,
+    "latest_announcement": "2026-11-30T10:25:00"
+  },
+  {
+    "name": "Banco Bilbao Vizcaya Argentaria SA",
+    "ticker": "BVA",
+    "slug": "banco-bilbao-vizcaya-argentaria-bva",
+    "announcement_count": 31,
+    "latest_announcement": "2026-11-30T10:25:00"
+  },
+  {
+    "name": "Unite Group",
+    "ticker": "UTG",
+    "slug": "unite-group-utg",
+    "announcement_count": 32,
+    "latest_announcement": "2026-11-30T10:25:00"
+  },
+  {
+    "name": "Artemis UK Future Leaders plc",
+    "ticker": "AFL",
+    "slug": "artemis-uk-future-leaders-afl",
+    "announcement_count": 91,
+    "latest_announcement": "2026-11-30T10:24:00"
+  },
+  {
+    "name": "Fuller Smith & Turner",
+    "ticker": "FSTA",
+    "slug": "fuller-smith-turner-fsta",
+    "announcement_count": 48,
+    "latest_announcement": "2026-11-30T10:24:00"
+  },
+  {
+    "name": "WHG TREASURY PLC",
+    "ticker": "80QT",
+    "slug": "whg-treasury-80qt",
+    "announcement_count": 4,
+    "latest_announcement": "2026-11-30T10:23:00"
+  },
+  {
+    "name": "First Tin",
+    "ticker": "1SN",
+    "slug": "first-tin-1sn",
+    "announcement_count": 15,
+    "latest_announcement": "2026-11-30T10:20:00"
+  },
+  {
+    "name": "IMI",
+    "ticker": "IMI",
+    "slug": "imi-imi",
+    "announcement_count": 40,
+    "latest_announcement": "2026-11-30T10:20:00"
+  },
+  {
+    "name": "Edinburgh Worldwide Inv Trust",
+    "ticker": "EWI",
+    "slug": "edinburgh-worldwide-inv-trust-ewi",
+    "announcement_count": 28,
+    "latest_announcement": "2026-11-30T10:19:00"
+  },
+  {
+    "name": "Telecom Plus",
+    "ticker": "TEP",
+    "slug": "telecom-plus-tep",
+    "announcement_count": 48,
+    "latest_announcement": "2026-11-30T10:17:00"
+  },
+  {
+    "name": "ITV",
+    "ticker": "ITV",
+    "slug": "itv-itv",
+    "announcement_count": 34,
+    "latest_announcement": "2026-11-30T10:09:00"
+  },
+  {
+    "name": "Pennon Group",
+    "ticker": "PNN",
+    "slug": "pennon-group-pnn",
+    "announcement_count": 32,
+    "latest_announcement": "2026-11-30T10:08:00"
+  },
+  {
+    "name": "Coca-Cola HBC AG (CDI)",
+    "ticker": "CCH",
+    "slug": "coca-cola-hbc-cch",
+    "announcement_count": 27,
+    "latest_announcement": "2026-11-30T10:05:00"
+  },
+  {
+    "name": "Advanced Medical Solutions Group",
+    "ticker": "AMS",
+    "slug": "advanced-medical-solutions-group-ams",
+    "announcement_count": 70,
+    "latest_announcement": "2026-11-30T10:02:00"
+  },
+  {
+    "name": "Georgia Capital",
+    "ticker": "CGEO",
+    "slug": "georgia-capital-cgeo",
+    "announcement_count": 48,
+    "latest_announcement": "2026-11-30T10:01:00"
+  },
+  {
+    "name": "Morgan Sindall Group",
+    "ticker": "MGNS",
+    "slug": "morgan-sindall-group-mgns",
+    "announcement_count": 31,
+    "latest_announcement": "2026-11-30T10:01:00"
+  },
+  {
+    "name": "Cohort",
+    "ticker": "CHRT",
+    "slug": "cohort-chrt",
+    "announcement_count": 23,
+    "latest_announcement": "2026-11-30T10:00:00"
+  },
+  {
+    "name": "Capricorn Energy",
+    "ticker": "CNE",
+    "slug": "capricorn-energy-cne",
+    "announcement_count": 43,
+    "latest_announcement": "2026-11-30T10:00:00"
+  },
+  {
+    "name": "Ceres Power Holdings",
+    "ticker": "CWR",
+    "slug": "ceres-power-holdings-cwr",
+    "announcement_count": 29,
+    "latest_announcement": "2026-11-30T10:00:00"
+  },
+  {
+    "name": "easyJet",
+    "ticker": "EZJ",
+    "slug": "easyjet-ezj",
+    "announcement_count": 95,
+    "latest_announcement": "2026-11-30T10:00:00"
+  },
+  {
+    "name": "HUTCHMED (China) Limited",
+    "ticker": "HCM",
+    "slug": "hutchmed-china-hcm",
+    "announcement_count": 28,
+    "latest_announcement": "2026-11-30T10:00:00"
+  },
+  {
+    "name": "Jardine Matheson Holdings Ltd (Singapore Reg)",
+    "ticker": "JAR",
+    "slug": "jardine-matheson-holdings-jar",
+    "announcement_count": 128,
+    "latest_announcement": "2026-11-30T10:00:00"
+  },
+  {
+    "name": "Metlen Energy & Metals PLC",
+    "ticker": "MTLN",
+    "slug": "metlen-energy-metals-mtln",
+    "announcement_count": 63,
+    "latest_announcement": "2026-11-30T10:00:00"
+  },
+  {
+    "name": "Blackfinch Spring VCT",
+    "ticker": "BFSP",
+    "slug": "blackfinch-spring-vct-bfsp",
+    "announcement_count": 14,
+    "latest_announcement": "2026-11-30T09:51:00"
+  },
+  {
+    "name": "Rightmove",
+    "ticker": "RMV",
+    "slug": "rightmove-rmv",
+    "announcement_count": 93,
+    "latest_announcement": "2026-11-30T09:51:00"
+  },
+  {
+    "name": "THE STANDARD BANK OF SOUTH AFRICA LIMITED",
+    "ticker": "67PJ",
+    "slug": "the-standard-bank-of-south-africa-67pj",
+    "announcement_count": 6,
+    "latest_announcement": "2026-11-30T09:48:00"
+  },
+  {
+    "name": "Forterra",
+    "ticker": "FORT",
+    "slug": "forterra-fort",
+    "announcement_count": 49,
+    "latest_announcement": "2026-11-30T09:44:00"
+  },
+  {
+    "name": "Pantheon International",
+    "ticker": "PIN",
+    "slug": "pantheon-international-pin",
+    "announcement_count": 36,
+    "latest_announcement": "2026-11-30T09:44:00"
+  },
+  {
+    "name": "HON HAI PRECISION INDUSTRY CO. LTD",
+    "ticker": "HHPD",
+    "slug": "hon-hai-precision-industry-hhpd",
+    "announcement_count": 84,
+    "latest_announcement": "2026-11-30T09:35:00"
+  },
+  {
+    "name": "Atlantic Lithium Limited NPV (DI)",
+    "ticker": "ALL",
+    "slug": "atlantic-lithium-all",
+    "announcement_count": 9,
+    "latest_announcement": "2026-11-30T09:33:00"
+  },
+  {
+    "name": "Kistos Holdings",
+    "ticker": "KIST",
+    "slug": "kistos-holdings-kist",
+    "announcement_count": 9,
+    "latest_announcement": "2026-11-30T09:31:00"
+  },
+  {
+    "name": "Harena Resources plc",
+    "ticker": "HREE",
+    "slug": "harena-resources-hree",
+    "announcement_count": 11,
+    "latest_announcement": "2026-11-30T09:30:00"
+  },
+  {
+    "name": "Restore",
+    "ticker": "RST",
+    "slug": "restore-rst",
+    "announcement_count": 22,
+    "latest_announcement": "2026-11-30T09:28:00"
+  },
+  {
+    "name": "SAMSUNG ELECTRONICS CO LTD (ATT)",
+    "ticker": "SMSD",
+    "slug": "samsung-electronics-smsd",
+    "announcement_count": 29,
+    "latest_announcement": "2026-11-30T09:26:00"
+  },
+  {
+    "name": "Scottish Mortgage Inv Trust",
+    "ticker": "SMT",
+    "slug": "scottish-mortgage-inv-trust-smt",
+    "announcement_count": 47,
+    "latest_announcement": "2026-11-30T09:26:00"
+  },
+  {
+    "name": "Shell",
+    "ticker": "SHEL",
+    "slug": "shell-shel",
+    "announcement_count": 128,
+    "latest_announcement": "2026-11-30T09:21:00"
+  },
+  {
+    "name": "Springfield Properties",
+    "ticker": "SPR",
+    "slug": "springfield-properties-spr",
+    "announcement_count": 35,
+    "latest_announcement": "2026-11-30T09:21:00"
+  },
+  {
+    "name": "MPH Health Care AG",
+    "ticker": "0W1Q",
+    "slug": "mph-health-care-0w1q",
+    "announcement_count": 7,
+    "latest_announcement": "2026-11-30T09:20:00"
+  },
+  {
+    "name": "AIB Group (CDI)",
+    "ticker": "AIBG",
+    "slug": "aib-group-aibg",
+    "announcement_count": 54,
+    "latest_announcement": "2026-11-30T09:18:00"
+  },
+  {
+    "name": "Hongkong Land Holding Ltd. (Sing.Reg)",
+    "ticker": "HKLD",
+    "slug": "hongkong-land-holding-hkld",
+    "announcement_count": 75,
+    "latest_announcement": "2026-11-30T09:18:00"
+  },
+  {
+    "name": "South32 Limited (DI)",
+    "ticker": "S32",
+    "slug": "south32-s32",
+    "announcement_count": 70,
+    "latest_announcement": "2026-11-30T09:11:00"
+  },
+  {
+    "name": "Impax Environmental Markets",
+    "ticker": "IEM",
+    "slug": "impax-environmental-markets-iem",
+    "announcement_count": 36,
+    "latest_announcement": "2026-11-30T09:01:00"
+  },
+  {
+    "name": "Legal & General Group",
+    "ticker": "LGEN",
+    "slug": "legal-general-group-lgen",
+    "announcement_count": 63,
+    "latest_announcement": "2026-11-30T09:00:00"
+  },
+  {
+    "name": "Pembroke Vct B",
+    "ticker": "PEMB",
+    "slug": "pembroke-vct-b-pemb",
+    "announcement_count": 19,
+    "latest_announcement": "2026-11-30T09:00:00"
+  },
+  {
+    "name": "Aura Energy Limited NPV (DI)",
+    "ticker": "AURA",
+    "slug": "aura-energy-aura",
+    "announcement_count": 26,
+    "latest_announcement": "2026-11-30T08:58:00"
+  },
+  {
+    "name": "HSBC BANK PLC",
+    "ticker": "48CF",
+    "slug": "hsbc-bank-48cf",
+    "announcement_count": 74,
+    "latest_announcement": "2026-11-30T08:57:00"
+  },
+  {
+    "name": "First Class Metals",
+    "ticker": "FCM",
+    "slug": "first-class-metals-fcm",
+    "announcement_count": 21,
+    "latest_announcement": "2026-11-30T08:51:00"
+  },
+  {
+    "name": "Funding Circle Holdings",
+    "ticker": "FCH",
+    "slug": "funding-circle-holdings-fch",
+    "announcement_count": 41,
+    "latest_announcement": "2026-11-30T08:46:00"
+  },
+  {
+    "name": "Dampskibsselskabet Norden A/S",
+    "ticker": "0HDP",
+    "slug": "dampskibsselskabet-norden-0hdp",
+    "announcement_count": 84,
+    "latest_announcement": "2026-11-30T08:26:00"
+  },
+  {
+    "name": "Smith & Nephew",
+    "ticker": "SN.",
+    "slug": "smith-nephew-sn",
+    "announcement_count": 65,
+    "latest_announcement": "2026-11-30T08:21:00"
+  },
+  {
+    "name": "Glenveagh Properties (CDI)",
+    "ticker": "GLV",
+    "slug": "glenveagh-properties-glv",
+    "announcement_count": 50,
+    "latest_announcement": "2026-11-30T08:05:00"
+  },
+  {
+    "name": "Nokia OYJ",
+    "ticker": "0HAF",
+    "slug": "nokia-0haf",
+    "announcement_count": 56,
+    "latest_announcement": "2026-11-30T08:00:00"
+  },
+  {
+    "name": "Bodycote",
+    "ticker": "BOY",
+    "slug": "bodycote-boy",
+    "announcement_count": 83,
+    "latest_announcement": "2026-11-30T08:00:00"
+  },
+  {
+    "name": "Nostrum Oil & Gas",
+    "ticker": "NOG",
+    "slug": "nostrum-oil-gas-nog",
+    "announcement_count": 23,
+    "latest_announcement": "2026-11-30T08:00:00"
+  },
+  {
+    "name": "GCP Infrastructure Investments Ltd",
+    "ticker": "GCP",
+    "slug": "gcp-infrastructure-investments-gcp",
+    "announcement_count": 112,
+    "latest_announcement": "2026-11-30T07:50:00"
+  },
+  {
+    "name": "HELLENIC TELECOMMUNICATIONS ORGANIZATION S.A.",
+    "ticker": "OTES",
+    "slug": "hellenic-telecommunications-organization-otes",
+    "announcement_count": 42,
+    "latest_announcement": "2026-11-30T07:47:00"
+  },
+  {
+    "name": "Elecosoft Public Limited Company",
+    "ticker": "ELCO",
+    "slug": "elecosoft-elco",
+    "announcement_count": 33,
+    "latest_announcement": "2026-11-30T07:45:00"
+  },
+  {
+    "name": "Wellnex Life Limited",
+    "ticker": "WNX",
+    "slug": "wellnex-life-wnx",
+    "announcement_count": 10,
+    "latest_announcement": "2026-11-30T07:31:00"
+  },
+  {
+    "name": "Old Mutual Limited NPV (DI)",
+    "ticker": "OMU",
+    "slug": "old-mutual-omu",
+    "announcement_count": 23,
+    "latest_announcement": "2026-11-30T07:30:00"
+  },
+  {
+    "name": "TR Property Inv Trust",
+    "ticker": "TRY",
+    "slug": "tr-property-inv-trust-try",
+    "announcement_count": 10,
+    "latest_announcement": "2026-11-30T07:30:00"
+  },
+  {
+    "name": "Union Jack Oil",
+    "ticker": "UJO",
+    "slug": "union-jack-oil-ujo",
+    "announcement_count": 23,
+    "latest_announcement": "2026-11-30T07:30:00"
+  },
+  {
+    "name": "Wishbone Gold (DI)",
+    "ticker": "WSBN",
+    "slug": "wishbone-gold-wsbn",
+    "announcement_count": 9,
+    "latest_announcement": "2026-11-30T07:30:00"
+  },
+  {
+    "name": "Jyske Bank A/S",
+    "ticker": "0MGD",
+    "slug": "jyske-bank-0mgd",
+    "announcement_count": 38,
+    "latest_announcement": "2026-11-30T07:23:00"
+  },
+  {
+    "name": "LENDINVEST SECURED INCOME II PLC",
+    "ticker": "LIV3",
+    "slug": "lendinvest-secured-income-ii-liv3",
+    "announcement_count": 3,
+    "latest_announcement": "2026-11-30T07:15:00"
+  },
+  {
+    "name": "Balfour Beatty",
+    "ticker": "BBY",
+    "slug": "balfour-beatty-bby",
+    "announcement_count": 46,
+    "latest_announcement": "2026-11-30T07:10:00"
+  },
+  {
+    "name": "Saga",
+    "ticker": "SAGA",
+    "slug": "saga-saga",
+    "announcement_count": 13,
+    "latest_announcement": "2026-11-30T07:07:00"
+  },
+  {
+    "name": "Blencowe Resources",
+    "ticker": "BRES",
+    "slug": "blencowe-resources-bres",
+    "announcement_count": 21,
+    "latest_announcement": "2026-11-30T07:05:00"
+  },
+  {
+    "name": "Cobra Resources",
+    "ticker": "COBR",
+    "slug": "cobra-resources-cobr",
+    "announcement_count": 35,
+    "latest_announcement": "2026-11-30T07:05:00"
+  },
+  {
+    "name": "Wetherspoon (J.D.)",
+    "ticker": "JDW",
+    "slug": "wetherspoon-jdw",
+    "announcement_count": 42,
+    "latest_announcement": "2026-11-30T07:03:00"
+  },
+  {
+    "name": "Grit Real Estate Income Group Limited NPV",
+    "ticker": "GR1T",
+    "slug": "grit-real-estate-income-group-gr1t",
+    "announcement_count": 6,
+    "latest_announcement": "2026-11-30T07:02:00"
+  },
+  {
+    "name": "Vistry Group",
+    "ticker": "VTY",
+    "slug": "vistry-group-vty",
+    "announcement_count": 19,
+    "latest_announcement": "2026-11-30T07:02:00"
+  },
+  {
+    "name": "Guardian Metal Resources plc",
+    "ticker": "GMET",
+    "slug": "guardian-metal-resources-gmet",
+    "announcement_count": 21,
+    "latest_announcement": "2026-11-30T07:01:00"
+  },
+  {
+    "name": "Wynnstay Group",
+    "ticker": "WYN",
+    "slug": "wynnstay-group-wyn",
+    "announcement_count": 6,
+    "latest_announcement": "2026-11-30T07:01:00"
+  },
+  {
+    "name": "Ampeak Energy Limited",
+    "ticker": "AMP",
+    "slug": "ampeak-energy-amp",
+    "announcement_count": 10,
+    "latest_announcement": "2026-11-30T07:00:00"
+  },
+  {
+    "name": "Arkle Resources (CDI)",
+    "ticker": "ARK",
+    "slug": "arkle-resources-ark",
+    "announcement_count": 19,
+    "latest_announcement": "2026-11-30T07:00:00"
+  },
+  {
+    "name": "Anglesey Mining",
+    "ticker": "AYM",
+    "slug": "anglesey-mining-aym",
+    "announcement_count": 12,
+    "latest_announcement": "2026-11-30T07:00:00"
+  },
+  {
+    "name": "Braemar",
+    "ticker": "BMS",
+    "slug": "braemar-bms",
+    "announcement_count": 14,
+    "latest_announcement": "2026-11-30T07:00:00"
+  },
+  {
+    "name": "CelLBxHealth plc",
+    "ticker": "CLBX",
+    "slug": "cellbxhealth-clbx",
+    "announcement_count": 7,
+    "latest_announcement": "2026-11-30T07:00:00"
+  },
+  {
+    "name": "Caledonia Mining Corporation (DI)",
+    "ticker": "CMCL",
+    "slug": "caledonia-mining-cmcl",
+    "announcement_count": 25,
+    "latest_announcement": "2026-11-30T07:00:00"
+  },
+  {
+    "name": "Cropper (James)",
+    "ticker": "CRPR",
+    "slug": "cropper-crpr",
+    "announcement_count": 16,
+    "latest_announcement": "2026-11-30T07:00:00"
+  },
+  {
+    "name": "Europa Oil & Gas (Holdings)",
+    "ticker": "EOG",
+    "slug": "europa-oil-gas-eog",
+    "announcement_count": 21,
+    "latest_announcement": "2026-11-30T07:00:00"
+  },
+  {
+    "name": "East Star Resources",
+    "ticker": "EST",
+    "slug": "east-star-resources-est",
+    "announcement_count": 13,
+    "latest_announcement": "2026-11-30T07:00:00"
+  },
+  {
+    "name": "Ethtry PLC",
+    "ticker": "ETHY",
+    "slug": "ethtry-ethy",
+    "announcement_count": 18,
+    "latest_announcement": "2026-11-30T07:00:00"
+  },
+  {
+    "name": "Foresight Environmental Infrastructure Limited",
+    "ticker": "FGEN",
+    "slug": "foresight-environmental-infrastructure-fgen",
+    "announcement_count": 12,
+    "latest_announcement": "2026-11-30T07:00:00"
+  },
+  {
+    "name": "Frasers Group",
+    "ticker": "FRAS",
+    "slug": "frasers-group-fras",
+    "announcement_count": 39,
+    "latest_announcement": "2026-11-30T07:00:00"
+  },
+  {
+    "name": "Genedrive",
+    "ticker": "GDR",
+    "slug": "genedrive-gdr",
+    "announcement_count": 15,
+    "latest_announcement": "2026-11-30T07:00:00"
+  },
+  {
+    "name": "Hill and Smith",
+    "ticker": "HILS",
+    "slug": "hill-and-smith-hils",
+    "announcement_count": 34,
+    "latest_announcement": "2026-11-30T07:00:00"
+  },
+  {
+    "name": "Inqo Investments Limited",
+    "ticker": "INQO",
+    "slug": "inqo-investments-inqo",
+    "announcement_count": 4,
+    "latest_announcement": "2026-11-30T07:00:00"
+  },
+  {
+    "name": "KR1 Plc",
+    "ticker": "KR1",
+    "slug": "kr1-kr1",
+    "announcement_count": 15,
+    "latest_announcement": "2026-11-30T07:00:00"
+  },
+  {
+    "name": "Mantle Resilience Plc",
+    "ticker": "MNTL",
+    "slug": "mantle-resilience-mntl",
+    "announcement_count": 8,
+    "latest_announcement": "2026-11-30T07:00:00"
+  },
+  {
+    "name": "National Grid",
+    "ticker": "NG.",
+    "slug": "national-grid-ng",
+    "announcement_count": 34,
+    "latest_announcement": "2026-11-30T07:00:00"
+  },
+  {
+    "name": "Nativo Resources",
+    "ticker": "NTVO",
+    "slug": "nativo-resources-ntvo",
+    "announcement_count": 31,
+    "latest_announcement": "2026-11-30T07:00:00"
+  },
+  {
+    "name": "Ormonde Mining (CDI)",
+    "ticker": "ORM",
+    "slug": "ormonde-mining-orm",
+    "announcement_count": 10,
+    "latest_announcement": "2026-11-30T07:00:00"
+  },
+  {
+    "name": "Ruffer Investment Company Ltd Red PTG Pref Shares",
+    "ticker": "RICA",
+    "slug": "ruffer-investment-company-rica",
+    "announcement_count": 22,
+    "latest_announcement": "2026-11-30T07:00:00"
+  },
+  {
+    "name": "Rockhopper Exploration",
+    "ticker": "RKH",
+    "slug": "rockhopper-exploration-rkh",
+    "announcement_count": 22,
+    "latest_announcement": "2026-11-30T07:00:00"
+  },
+  {
+    "name": "Stack BTC Plc",
+    "ticker": "STAK",
+    "slug": "stack-btc-stak",
+    "announcement_count": 4,
+    "latest_announcement": "2026-11-30T07:00:00"
+  },
+  {
+    "name": "TEK4 Group PLC",
+    "ticker": "TEK4",
+    "slug": "tek4-group-tek4",
+    "announcement_count": 4,
+    "latest_announcement": "2026-11-30T07:00:00"
+  },
+  {
+    "name": "Tullow Oil",
+    "ticker": "TLW",
+    "slug": "tullow-oil-tlw",
+    "announcement_count": 16,
+    "latest_announcement": "2026-11-30T07:00:00"
+  },
+  {
+    "name": "Tungsten West",
+    "ticker": "TUN",
+    "slug": "tungsten-west-tun",
+    "announcement_count": 27,
+    "latest_announcement": "2026-11-30T07:00:00"
+  },
+  {
+    "name": "Ultimate Products",
+    "ticker": "ULTP",
+    "slug": "ultimate-products-ultp",
+    "announcement_count": 22,
+    "latest_announcement": "2026-11-30T07:00:00"
+  },
+  {
+    "name": "Victoria",
+    "ticker": "VCP",
+    "slug": "victoria-vcp",
+    "announcement_count": 21,
+    "latest_announcement": "2026-11-30T07:00:00"
+  },
+  {
+    "name": "Yellow Cake",
+    "ticker": "YCA",
+    "slug": "yellow-cake-yca",
+    "announcement_count": 18,
+    "latest_announcement": "2026-11-30T07:00:00"
+  },
+  {
+    "name": "Tetragon Financial Group Limited",
+    "ticker": "TFGS",
+    "slug": "tetragon-financial-group-tfgs",
+    "announcement_count": 14,
+    "latest_announcement": "2026-11-30T06:55:00"
+  },
+  {
+    "name": "Samhallsbyggnadsbolaget I Norden AB",
+    "ticker": "0AAS",
+    "slug": "samhallsbyggnadsbolaget-i-norden-0aas",
+    "announcement_count": 13,
+    "latest_announcement": "2026-11-30T06:30:00"
+  },
+  {
+    "name": "Fidelity Emerging Markets Limited Ptg NPV",
+    "ticker": "FEML",
+    "slug": "fidelity-emerging-markets-feml",
+    "announcement_count": 89,
+    "latest_announcement": "2026-11-27T18:34:00"
   },
   {
     "name": "Ashtead Technology Holdings",
@@ -47,13 +1797,6 @@
     "slug": "hargreave-hale-aim-vct-hhv",
     "announcement_count": 38,
     "latest_announcement": "2026-11-27T17:59:00"
-  },
-  {
-    "name": "GCM Resources",
-    "ticker": "GCM",
-    "slug": "gcm-resources-gcm",
-    "announcement_count": 10,
-    "latest_announcement": "2026-11-27T17:57:00"
   },
   {
     "name": "Red Rock Resources",
@@ -210,20 +1953,6 @@
     "latest_announcement": "2026-11-27T16:59:00"
   },
   {
-    "name": "JPMorgan Global Markets Emerging Income Trust",
-    "ticker": "JEMI",
-    "slug": "jpmorgan-global-markets-emerging-income-trust-jemi",
-    "announcement_count": 52,
-    "latest_announcement": "2026-11-27T16:58:00"
-  },
-  {
-    "name": "Jpmorgan Uk Small Cap Growth & Income",
-    "ticker": "JUGI",
-    "slug": "jpmorgan-uk-small-cap-growth-income-jugi",
-    "announcement_count": 89,
-    "latest_announcement": "2026-11-27T16:58:00"
-  },
-  {
     "name": "Boston International Holdings",
     "ticker": "BIH",
     "slug": "boston-international-holdings-bih",
@@ -238,13 +1967,6 @@
     "latest_announcement": "2026-11-27T16:53:00"
   },
   {
-    "name": "JPMorgan American Inv Trust",
-    "ticker": "JAM",
-    "slug": "jpmorgan-american-inv-trust-jam",
-    "announcement_count": 96,
-    "latest_announcement": "2026-11-27T16:53:00"
-  },
-  {
     "name": "The Schiehallion Fund Limited NPV",
     "ticker": "MNTN",
     "slug": "the-schiehallion-fund-mntn",
@@ -252,39 +1974,11 @@
     "latest_announcement": "2026-11-27T16:53:00"
   },
   {
-    "name": "CT UK High Income Trust",
-    "ticker": "CHI",
-    "slug": "ct-uk-high-income-trust-chi",
-    "announcement_count": 13,
-    "latest_announcement": "2026-11-27T16:50:00"
-  },
-  {
-    "name": "JPMorgan US Smaller Co. Inv Tst",
-    "ticker": "JUSC",
-    "slug": "jpmorgan-us-smaller-co-inv-tst-jusc",
-    "announcement_count": 96,
-    "latest_announcement": "2026-11-27T16:48:00"
-  },
-  {
-    "name": "Scottish Mortgage Inv Trust",
-    "ticker": "SMT",
-    "slug": "scottish-mortgage-inv-trust-smt",
-    "announcement_count": 46,
-    "latest_announcement": "2026-11-27T16:47:00"
-  },
-  {
     "name": "Tate & Lyle",
     "ticker": "TATE",
     "slug": "tate-lyle-tate",
     "announcement_count": 30,
     "latest_announcement": "2026-11-27T16:45:00"
-  },
-  {
-    "name": "Nostrum Oil & Gas",
-    "ticker": "NOG",
-    "slug": "nostrum-oil-gas-nog",
-    "announcement_count": 22,
-    "latest_announcement": "2026-11-27T16:40:00"
   },
   {
     "name": "Travis Perkins",
@@ -357,13 +2051,6 @@
     "latest_announcement": "2026-11-27T16:00:00"
   },
   {
-    "name": "City Natural Resources Growth and Income PLC",
-    "ticker": "CYN",
-    "slug": "city-natural-resources-growth-and-income-cyn",
-    "announcement_count": 62,
-    "latest_announcement": "2026-11-27T15:59:00"
-  },
-  {
     "name": "Rosebank Industries Plc",
     "ticker": "ROSE",
     "slug": "rosebank-industries-rose",
@@ -385,20 +2072,6 @@
     "latest_announcement": "2026-11-27T15:30:00"
   },
   {
-    "name": "Coca-Cola HBC AG (CDI)",
-    "ticker": "CCH",
-    "slug": "coca-cola-hbc-cch",
-    "announcement_count": 25,
-    "latest_announcement": "2026-11-27T15:30:00"
-  },
-  {
-    "name": "Permanent TSB Group Holdings (CDI)",
-    "ticker": "PTSB",
-    "slug": "permanent-tsb-group-holdings-ptsb",
-    "announcement_count": 712,
-    "latest_announcement": "2026-11-27T15:30:00"
-  },
-  {
     "name": "Motorpoint Group",
     "ticker": "MOTR",
     "slug": "motorpoint-group-motr",
@@ -417,13 +2090,6 @@
     "ticker": "37ZD",
     "slug": "yorkshire-water-services-finance-37zd",
     "announcement_count": 3,
-    "latest_announcement": "2026-11-27T15:20:00"
-  },
-  {
-    "name": "DCC Energy PLC",
-    "ticker": "DCC",
-    "slug": "dcc-energy-dcc",
-    "announcement_count": 2956,
     "latest_announcement": "2026-11-27T15:20:00"
   },
   {
@@ -460,13 +2126,6 @@
     "slug": "fidelity-european-trust-fev",
     "announcement_count": 72,
     "latest_announcement": "2026-11-27T15:03:00"
-  },
-  {
-    "name": "IRISH RESIDENTIAL PROPERTIES REIT P IRISH RESIDENTIAL PROPERTIES ORD SHS",
-    "ticker": "0QT8",
-    "slug": "irish-residential-properties-reit-0qt8",
-    "announcement_count": 372,
-    "latest_announcement": "2026-11-27T15:00:00"
   },
   {
     "name": "Odyssean Investment Trust",
@@ -511,46 +2170,11 @@
     "latest_announcement": "2026-11-27T14:42:00"
   },
   {
-    "name": "Workspace Group",
-    "ticker": "WKP",
-    "slug": "workspace-group-wkp",
-    "announcement_count": 53,
-    "latest_announcement": "2026-11-27T14:38:00"
-  },
-  {
-    "name": "GB Group",
-    "ticker": "GBG",
-    "slug": "gb-group-gbg",
-    "announcement_count": 41,
-    "latest_announcement": "2026-11-27T14:31:00"
-  },
-  {
-    "name": "Cairn Homes (CDI)",
-    "ticker": "CRN",
-    "slug": "cairn-homes-crn",
-    "announcement_count": 63,
-    "latest_announcement": "2026-11-27T14:26:00"
-  },
-  {
     "name": "Lifco AB (Publ)",
     "ticker": "0R4P",
     "slug": "lifco-0r4p",
     "announcement_count": 8,
     "latest_announcement": "2026-11-27T14:25:00"
-  },
-  {
-    "name": "Ormonde Mining (CDI)",
-    "ticker": "ORM",
-    "slug": "ormonde-mining-orm",
-    "announcement_count": 9,
-    "latest_announcement": "2026-11-27T14:14:00"
-  },
-  {
-    "name": "KR1 Plc",
-    "ticker": "KR1",
-    "slug": "kr1-kr1",
-    "announcement_count": 14,
-    "latest_announcement": "2026-11-27T14:12:00"
   },
   {
     "name": "Henry Boot",
@@ -579,13 +2203,6 @@
     "slug": "craneware-crw",
     "announcement_count": 21,
     "latest_announcement": "2026-11-27T13:47:00"
-  },
-  {
-    "name": "Time Finance",
-    "ticker": "TIME",
-    "slug": "time-finance-time",
-    "announcement_count": 6,
-    "latest_announcement": "2026-11-27T13:42:00"
   },
   {
     "name": "INVESTEC BANK PLC",
@@ -693,34 +2310,6 @@
     "latest_announcement": "2026-11-27T12:00:00"
   },
   {
-    "name": "easyJet",
-    "ticker": "EZJ",
-    "slug": "easyjet-ezj",
-    "announcement_count": 94,
-    "latest_announcement": "2026-11-27T12:00:00"
-  },
-  {
-    "name": "Boku, Inc  (DI) Reg S  Cat 3/144A",
-    "ticker": "BOKU",
-    "slug": "boku-inc-di-reg-s-cat-3-144a-boku",
-    "announcement_count": 52,
-    "latest_announcement": "2026-11-27T11:41:00"
-  },
-  {
-    "name": "Barclays",
-    "ticker": "BARC",
-    "slug": "barclays-barc",
-    "announcement_count": 428,
-    "latest_announcement": "2026-11-27T11:35:00"
-  },
-  {
-    "name": "Shell",
-    "ticker": "SHEL",
-    "slug": "shell-shel",
-    "announcement_count": 127,
-    "latest_announcement": "2026-11-27T11:34:00"
-  },
-  {
     "name": "IQE",
     "ticker": "IQE",
     "slug": "iqe-iqe",
@@ -763,20 +2352,6 @@
     "latest_announcement": "2026-11-27T11:04:00"
   },
   {
-    "name": "Kenmare Resources (CDI)",
-    "ticker": "KMR",
-    "slug": "kenmare-resources-kmr",
-    "announcement_count": 86,
-    "latest_announcement": "2026-11-27T11:01:00"
-  },
-  {
-    "name": "Coca-Cola Europacific Partners (DI)",
-    "ticker": "CCEP",
-    "slug": "coca-cola-europacific-partners-ccep",
-    "announcement_count": 47,
-    "latest_announcement": "2026-11-27T11:00:00"
-  },
-  {
     "name": "Man Group",
     "ticker": "EMG",
     "slug": "man-group-emg",
@@ -812,20 +2387,6 @@
     "latest_announcement": "2026-11-27T10:50:00"
   },
   {
-    "name": "Advanced Medical Solutions Group",
-    "ticker": "AMS",
-    "slug": "advanced-medical-solutions-group-ams",
-    "announcement_count": 68,
-    "latest_announcement": "2026-11-27T10:44:00"
-  },
-  {
-    "name": "Edinburgh Worldwide Inv Trust",
-    "ticker": "EWI",
-    "slug": "edinburgh-worldwide-inv-trust-ewi",
-    "announcement_count": 26,
-    "latest_announcement": "2026-11-27T10:42:00"
-  },
-  {
     "name": "Bayer AG",
     "ticker": "0P6S",
     "slug": "bayer-0p6s",
@@ -838,13 +2399,6 @@
     "slug": "thruvision-group-thru",
     "announcement_count": 8,
     "latest_announcement": "2026-11-27T10:38:00"
-  },
-  {
-    "name": "Dampskibsselskabet Norden A/S",
-    "ticker": "0HDP",
-    "slug": "dampskibsselskabet-norden-0hdp",
-    "announcement_count": 83,
-    "latest_announcement": "2026-11-27T10:30:00"
   },
   {
     "name": "Octopus Future Generations Vct",
@@ -875,38 +2429,10 @@
     "latest_announcement": "2026-11-27T10:04:00"
   },
   {
-    "name": "Jardine Matheson Holdings Ltd (Singapore Reg)",
-    "ticker": "JAR",
-    "slug": "jardine-matheson-holdings-jar",
-    "announcement_count": 126,
-    "latest_announcement": "2026-11-27T10:03:00"
-  },
-  {
-    "name": "CAB Payments Holdings 1/3P (WI)",
-    "ticker": "CABP",
-    "slug": "cab-payments-holdings-1-3p-cabp",
-    "announcement_count": 9,
-    "latest_announcement": "2026-11-27T10:01:00"
-  },
-  {
     "name": "Diploma",
     "ticker": "DPLM",
     "slug": "diploma-dplm",
     "announcement_count": 12,
-    "latest_announcement": "2026-11-27T10:00:00"
-  },
-  {
-    "name": "HUTCHMED (China) Limited",
-    "ticker": "HCM",
-    "slug": "hutchmed-china-hcm",
-    "announcement_count": 26,
-    "latest_announcement": "2026-11-27T10:00:00"
-  },
-  {
-    "name": "Mitchells & Butlers",
-    "ticker": "MAB",
-    "slug": "mitchells-butlers-mab",
-    "announcement_count": 26,
     "latest_announcement": "2026-11-27T10:00:00"
   },
   {
@@ -915,13 +2441,6 @@
     "slug": "sainsbury-sbry",
     "announcement_count": 37,
     "latest_announcement": "2026-11-27T10:00:00"
-  },
-  {
-    "name": "Intertek Group",
-    "ticker": "ITRK",
-    "slug": "intertek-group-itrk",
-    "announcement_count": 64,
-    "latest_announcement": "2026-11-27T09:35:00"
   },
   {
     "name": "BH Macro Ltd. GBP Shares",
@@ -936,13 +2455,6 @@
     "slug": "sdi-group-sdi",
     "announcement_count": 11,
     "latest_announcement": "2026-11-27T09:15:00"
-  },
-  {
-    "name": "Seeing Machines Ltd. NPV (DI)",
-    "ticker": "SEE",
-    "slug": "seeing-machines-see",
-    "announcement_count": 16,
-    "latest_announcement": "2026-11-27T09:10:00"
   },
   {
     "name": "Foresight VCT",
@@ -966,13 +2478,6 @@
     "latest_announcement": "2026-11-27T08:52:00"
   },
   {
-    "name": "SAMSUNG ELECTRONICS CO LTD (ATT)",
-    "ticker": "SMSD",
-    "slug": "samsung-electronics-smsd",
-    "announcement_count": 28,
-    "latest_announcement": "2026-11-27T08:17:00"
-  },
-  {
     "name": "Severn Trent",
     "ticker": "SVT",
     "slug": "severn-trent-svt",
@@ -980,25 +2485,11 @@
     "latest_announcement": "2026-11-27T08:12:00"
   },
   {
-    "name": "Aura Energy Limited NPV (DI)",
-    "ticker": "AURA",
-    "slug": "aura-energy-aura",
-    "announcement_count": 25,
-    "latest_announcement": "2026-11-27T08:11:00"
-  },
-  {
     "name": "Toyota Motor Corp.",
     "ticker": "TYT",
     "slug": "toyota-motor-tyt",
     "announcement_count": 25,
     "latest_announcement": "2026-11-27T08:00:00"
-  },
-  {
-    "name": "Imperial Brands",
-    "ticker": "IMB",
-    "slug": "imperial-brands-imb",
-    "announcement_count": 114,
-    "latest_announcement": "2026-11-27T07:45:00"
   },
   {
     "name": "OEM International AB B Ord Shs",
@@ -1019,13 +2510,6 @@
     "ticker": "GNIP",
     "slug": "genip-gnip",
     "announcement_count": 10,
-    "latest_announcement": "2026-11-27T07:30:00"
-  },
-  {
-    "name": "SRT Marine Systems",
-    "ticker": "SRT",
-    "slug": "srt-marine-systems-srt",
-    "announcement_count": 9,
     "latest_announcement": "2026-11-27T07:30:00"
   },
   {
@@ -1134,20 +2618,6 @@
     "latest_announcement": "2026-11-27T07:00:00"
   },
   {
-    "name": "Frasers Group",
-    "ticker": "FRAS",
-    "slug": "frasers-group-fras",
-    "announcement_count": 38,
-    "latest_announcement": "2026-11-27T07:00:00"
-  },
-  {
-    "name": "Gamma Communications",
-    "ticker": "GAMA",
-    "slug": "gamma-communications-gama",
-    "announcement_count": 73,
-    "latest_announcement": "2026-11-27T07:00:00"
-  },
-  {
     "name": "Gaming Realms",
     "ticker": "GMR",
     "slug": "gaming-realms-gmr",
@@ -1159,13 +2629,6 @@
     "ticker": "GRX",
     "slug": "greenx-metals-grx",
     "announcement_count": 17,
-    "latest_announcement": "2026-11-27T07:00:00"
-  },
-  {
-    "name": "Great Southern Copper",
-    "ticker": "GSCU",
-    "slug": "great-southern-copper-gscu",
-    "announcement_count": 27,
     "latest_announcement": "2026-11-27T07:00:00"
   },
   {
@@ -1271,20 +2734,6 @@
     "ticker": "TOO",
     "slug": "tooru-too",
     "announcement_count": 22,
-    "latest_announcement": "2026-11-27T07:00:00"
-  },
-  {
-    "name": "Wishbone Gold (DI)",
-    "ticker": "WSBN",
-    "slug": "wishbone-gold-wsbn",
-    "announcement_count": 8,
-    "latest_announcement": "2026-11-27T07:00:00"
-  },
-  {
-    "name": "Yellow Cake",
-    "ticker": "YCA",
-    "slug": "yellow-cake-yca",
-    "announcement_count": 17,
     "latest_announcement": "2026-11-27T07:00:00"
   },
   {
@@ -1407,32 +2856,11 @@
     "latest_announcement": "2026-11-26T17:14:00"
   },
   {
-    "name": "Aberdeen Asia Focus",
-    "ticker": "AAS",
-    "slug": "aberdeen-asia-focus-aas",
-    "announcement_count": 75,
-    "latest_announcement": "2026-11-26T17:07:00"
-  },
-  {
     "name": "Utilico Emerging Markets Ltd (DI)",
     "ticker": "UEM",
     "slug": "utilico-emerging-markets-uem",
     "announcement_count": 38,
     "latest_announcement": "2026-11-26T17:07:00"
-  },
-  {
-    "name": "Mercantile Investment Trust (The)",
-    "ticker": "MRC",
-    "slug": "mercantile-investment-trust-mrc",
-    "announcement_count": 98,
-    "latest_announcement": "2026-11-26T17:04:00"
-  },
-  {
-    "name": "JPMorgan Emerging Markets Growth & Income plc",
-    "ticker": "JMGI",
-    "slug": "jpmorgan-emerging-markets-growth-income-jmgi",
-    "announcement_count": 73,
-    "latest_announcement": "2026-11-26T17:02:00"
   },
   {
     "name": "Crest Nicholson Holdings",
@@ -1454,20 +2882,6 @@
     "slug": "grainger-gri",
     "announcement_count": 19,
     "latest_announcement": "2026-11-26T17:00:00"
-  },
-  {
-    "name": "JPMorgan Japanese Inv Trust",
-    "ticker": "JFJ",
-    "slug": "jpmorgan-japanese-inv-trust-jfj",
-    "announcement_count": 94,
-    "latest_announcement": "2026-11-26T16:58:00"
-  },
-  {
-    "name": "Montanaro European Smaller Companies Trust",
-    "ticker": "MTE",
-    "slug": "montanaro-european-smaller-companies-trust-mte",
-    "announcement_count": 98,
-    "latest_announcement": "2026-11-26T16:57:00"
   },
   {
     "name": "Baillie Gifford China Growth Trust",
@@ -1496,13 +2910,6 @@
     "slug": "monks-inv-trust-mnks",
     "announcement_count": 27,
     "latest_announcement": "2026-11-26T16:47:00"
-  },
-  {
-    "name": "Aberdeen New India Investment Trust",
-    "ticker": "ANII",
-    "slug": "aberdeen-new-india-investment-trust-anii",
-    "announcement_count": 98,
-    "latest_announcement": "2026-11-26T16:28:00"
   },
   {
     "name": "TOYOTA CREDIT CANADA INC",
@@ -1554,27 +2961,6 @@
     "latest_announcement": "2026-11-26T15:52:00"
   },
   {
-    "name": "Aberdeen Asian Income Fund Limited",
-    "ticker": "AAIF",
-    "slug": "aberdeen-asian-income-fund-aaif",
-    "announcement_count": 55,
-    "latest_announcement": "2026-11-26T15:38:00"
-  },
-  {
-    "name": "Wetherspoon (J.D.)",
-    "ticker": "JDW",
-    "slug": "wetherspoon-jdw",
-    "announcement_count": 41,
-    "latest_announcement": "2026-11-26T15:38:00"
-  },
-  {
-    "name": "GSK",
-    "ticker": "GSK",
-    "slug": "gsk-gsk",
-    "announcement_count": 81,
-    "latest_announcement": "2026-11-26T15:30:00"
-  },
-  {
     "name": "Allergy Therapeutics",
     "ticker": "AGY",
     "slug": "allergy-therapeutics-agy",
@@ -1624,25 +3010,11 @@
     "latest_announcement": "2026-11-26T14:44:00"
   },
   {
-    "name": "London Stock Exchange Group",
-    "ticker": "LSEG",
-    "slug": "london-stock-exchange-group-lseg",
-    "announcement_count": 56,
-    "latest_announcement": "2026-11-26T14:37:00"
-  },
-  {
     "name": "Partners Group Private Equity Limited",
     "ticker": "PEYS",
     "slug": "partners-group-private-equity-peys",
     "announcement_count": 24,
     "latest_announcement": "2026-11-26T14:37:00"
-  },
-  {
-    "name": "Avingtrans",
-    "ticker": "AVG",
-    "slug": "avingtrans-avg",
-    "announcement_count": 18,
-    "latest_announcement": "2026-11-26T14:31:00"
   },
   {
     "name": "GETECH Group",
@@ -1694,13 +3066,6 @@
     "latest_announcement": "2026-11-26T14:06:00"
   },
   {
-    "name": "HELLENIC TELECOMMUNICATIONS ORGANIZATION S.A.",
-    "ticker": "OTES",
-    "slug": "hellenic-telecommunications-organization-otes",
-    "announcement_count": 41,
-    "latest_announcement": "2026-11-26T13:45:00"
-  },
-  {
     "name": "Henderson High Income Trust",
     "ticker": "HHI",
     "slug": "henderson-high-income-trust-hhi",
@@ -1713,13 +3078,6 @@
     "slug": "firstgroup-fgp",
     "announcement_count": 29,
     "latest_announcement": "2026-11-26T13:37:00"
-  },
-  {
-    "name": "National Grid",
-    "ticker": "NG.",
-    "slug": "national-grid-ng",
-    "announcement_count": 33,
-    "latest_announcement": "2026-11-26T13:30:00"
   },
   {
     "name": "Kropz",
@@ -1736,13 +3094,6 @@
     "latest_announcement": "2026-11-26T13:06:00"
   },
   {
-    "name": "Shearwater Group",
-    "ticker": "SWG",
-    "slug": "shearwater-group-swg",
-    "announcement_count": 7,
-    "latest_announcement": "2026-11-26T12:49:00"
-  },
-  {
     "name": "Faron Pharmaceuticals Oy (DI)",
     "ticker": "FARN",
     "slug": "faron-pharmaceuticals-oy-farn",
@@ -1755,20 +3106,6 @@
     "slug": "time-out-group-tmo",
     "announcement_count": 9,
     "latest_announcement": "2026-11-26T12:46:00"
-  },
-  {
-    "name": "British American Tobacco",
-    "ticker": "BATS",
-    "slug": "british-american-tobacco-bats",
-    "announcement_count": 85,
-    "latest_announcement": "2026-11-26T12:35:00"
-  },
-  {
-    "name": "Metlen Energy & Metals PLC",
-    "ticker": "MTLN",
-    "slug": "metlen-energy-metals-mtln",
-    "announcement_count": 60,
-    "latest_announcement": "2026-11-26T12:30:00"
   },
   {
     "name": "KCR Residential Reit",
@@ -1834,13 +3171,6 @@
     "latest_announcement": "2026-11-26T11:00:00"
   },
   {
-    "name": "North Atlantic Smaller Companies Inv Trust",
-    "ticker": "NAS",
-    "slug": "north-atlantic-smaller-companies-inv-trust-nas",
-    "announcement_count": 31,
-    "latest_announcement": "2026-11-26T10:48:00"
-  },
-  {
     "name": "Celsius Resources Limited (DI)",
     "ticker": "CLA",
     "slug": "celsius-resources-cla",
@@ -1855,13 +3185,6 @@
     "latest_announcement": "2026-11-26T10:40:00"
   },
   {
-    "name": "Netel Holding Ab (Publ)",
-    "ticker": "0AAB",
-    "slug": "netel-holding-0aab",
-    "announcement_count": 15,
-    "latest_announcement": "2026-11-26T10:35:00"
-  },
-  {
     "name": "Oxford Instruments",
     "ticker": "OXIG",
     "slug": "oxford-instruments-oxig",
@@ -1874,20 +3197,6 @@
     "slug": "the-beauty-tech-group-tbtg",
     "announcement_count": 19,
     "latest_announcement": "2026-11-26T10:30:00"
-  },
-  {
-    "name": "Pantheon International",
-    "ticker": "PIN",
-    "slug": "pantheon-international-pin",
-    "announcement_count": 35,
-    "latest_announcement": "2026-11-26T10:19:00"
-  },
-  {
-    "name": "Rotork",
-    "ticker": "ROR",
-    "slug": "rotork-ror",
-    "announcement_count": 95,
-    "latest_announcement": "2026-11-26T10:03:00"
   },
   {
     "name": "Billington Holdings",
@@ -1939,39 +3248,11 @@
     "latest_announcement": "2026-11-26T09:47:00"
   },
   {
-    "name": "Hongkong Land Holding Ltd. (Sing.Reg)",
-    "ticker": "HKLD",
-    "slug": "hongkong-land-holding-hkld",
-    "announcement_count": 74,
-    "latest_announcement": "2026-11-26T09:39:00"
-  },
-  {
-    "name": "Metro Bank Holdings PLC",
-    "ticker": "MTRO",
-    "slug": "metro-bank-holdings-mtro",
-    "announcement_count": 21,
-    "latest_announcement": "2026-11-26T09:32:00"
-  },
-  {
     "name": "LIBRA (LONGHURST GROUP) TREASURY PLC",
     "ticker": "38LT",
     "slug": "libra-longhurst-group-treasury-38lt",
     "announcement_count": 3,
     "latest_announcement": "2026-11-26T09:30:00"
-  },
-  {
-    "name": "South32 Limited (DI)",
-    "ticker": "S32",
-    "slug": "south32-s32",
-    "announcement_count": 69,
-    "latest_announcement": "2026-11-26T09:22:00"
-  },
-  {
-    "name": "Hill and Smith",
-    "ticker": "HILS",
-    "slug": "hill-and-smith-hils",
-    "announcement_count": 33,
-    "latest_announcement": "2026-11-26T09:16:00"
   },
   {
     "name": "Croda International",
@@ -1981,20 +3262,6 @@
     "latest_announcement": "2026-11-26T09:14:00"
   },
   {
-    "name": "Springfield Properties",
-    "ticker": "SPR",
-    "slug": "springfield-properties-spr",
-    "announcement_count": 34,
-    "latest_announcement": "2026-11-26T09:10:00"
-  },
-  {
-    "name": "Telecom Plus",
-    "ticker": "TEP",
-    "slug": "telecom-plus-tep",
-    "announcement_count": 46,
-    "latest_announcement": "2026-11-26T09:10:00"
-  },
-  {
     "name": "New Frontier Minerals Limited",
     "ticker": "NFM",
     "slug": "new-frontier-minerals-nfm",
@@ -2002,46 +3269,11 @@
     "latest_announcement": "2026-11-26T09:06:00"
   },
   {
-    "name": "GCP Infrastructure Investments Ltd",
-    "ticker": "GCP",
-    "slug": "gcp-infrastructure-investments-gcp",
-    "announcement_count": 111,
-    "latest_announcement": "2026-11-26T09:00:00"
-  },
-  {
-    "name": "HarbourVest Global Private Equity Limited A Shs",
-    "ticker": "HVPE",
-    "slug": "harbourvest-global-private-equity-hvpe",
-    "announcement_count": 36,
-    "latest_announcement": "2026-11-26T09:00:00"
-  },
-  {
-    "name": "ITV",
-    "ticker": "ITV",
-    "slug": "itv-itv",
-    "announcement_count": 33,
-    "latest_announcement": "2026-11-26T09:00:00"
-  },
-  {
-    "name": "Bodycote",
-    "ticker": "BOY",
-    "slug": "bodycote-boy",
-    "announcement_count": 82,
-    "latest_announcement": "2026-11-26T08:56:00"
-  },
-  {
     "name": "Greatland Gold",
     "ticker": "GGP",
     "slug": "greatland-gold-ggp",
     "announcement_count": 27,
     "latest_announcement": "2026-11-26T08:49:00"
-  },
-  {
-    "name": "HSBC BANK PLC",
-    "ticker": "48CF",
-    "slug": "hsbc-bank-48cf",
-    "announcement_count": 73,
-    "latest_announcement": "2026-11-26T08:00:00"
   },
   {
     "name": "Jet2",
@@ -2135,13 +3367,6 @@
     "latest_announcement": "2026-11-26T07:00:00"
   },
   {
-    "name": "Anglesey Mining",
-    "ticker": "AYM",
-    "slug": "anglesey-mining-aym",
-    "announcement_count": 11,
-    "latest_announcement": "2026-11-26T07:00:00"
-  },
-  {
     "name": "Babcock International Group",
     "ticker": "BAB",
     "slug": "babcock-international-group-bab",
@@ -2191,13 +3416,6 @@
     "latest_announcement": "2026-11-26T07:00:00"
   },
   {
-    "name": "Impax Environmental Markets",
-    "ticker": "IEM",
-    "slug": "impax-environmental-markets-iem",
-    "announcement_count": 35,
-    "latest_announcement": "2026-11-26T07:00:00"
-  },
-  {
     "name": "Iomart Group",
     "ticker": "IOM",
     "slug": "iomart-group-iom",
@@ -2226,13 +3444,6 @@
     "latest_announcement": "2026-11-26T07:00:00"
   },
   {
-    "name": "NWF Group",
-    "ticker": "NWF",
-    "slug": "nwf-group-nwf",
-    "announcement_count": 10,
-    "latest_announcement": "2026-11-26T07:00:00"
-  },
-  {
     "name": "Nexteq",
     "ticker": "NXQ",
     "slug": "nexteq-nxq",
@@ -2251,13 +3462,6 @@
     "ticker": "OXB",
     "slug": "oxford-biomedica-oxb",
     "announcement_count": 27,
-    "latest_announcement": "2026-11-26T07:00:00"
-  },
-  {
-    "name": "The Pebble Group",
-    "ticker": "PEBB",
-    "slug": "the-pebble-group-pebb",
-    "announcement_count": 26,
     "latest_announcement": "2026-11-26T07:00:00"
   },
   {
@@ -2324,13 +3528,6 @@
     "latest_announcement": "2026-11-25T16:22:00"
   },
   {
-    "name": "Luceco",
-    "ticker": "LUCE",
-    "slug": "luceco-luce",
-    "announcement_count": 10,
-    "latest_announcement": "2026-11-25T16:21:00"
-  },
-  {
     "name": "Schroder British Opportunities Trust",
     "ticker": "SBO",
     "slug": "schroder-british-opportunities-trust-sbo",
@@ -2345,25 +3542,11 @@
     "latest_announcement": "2026-11-25T16:08:00"
   },
   {
-    "name": "Autotrader Group plc",
-    "ticker": "AUTO",
-    "slug": "autotrader-group-auto",
-    "announcement_count": 42,
-    "latest_announcement": "2026-11-25T16:05:00"
-  },
-  {
     "name": "Derwent London",
     "ticker": "DLN",
     "slug": "derwent-london-dln",
     "announcement_count": 19,
     "latest_announcement": "2026-11-25T16:00:00"
-  },
-  {
-    "name": "Bunzl",
-    "ticker": "BNZL",
-    "slug": "bunzl-bnzl",
-    "announcement_count": 41,
-    "latest_announcement": "2026-11-25T15:50:00"
   },
   {
     "name": "Renalytix (Reg S)",
@@ -2408,13 +3591,6 @@
     "latest_announcement": "2026-11-25T15:30:00"
   },
   {
-    "name": "PCI-PAL",
-    "ticker": "PCIP",
-    "slug": "pci-pal-pcip",
-    "announcement_count": 11,
-    "latest_announcement": "2026-11-25T15:30:00"
-  },
-  {
     "name": "Supermarket Income Reit",
     "ticker": "SUPR",
     "slug": "supermarket-income-reit-supr",
@@ -2427,13 +3603,6 @@
     "slug": "cranswick-cwk",
     "announcement_count": 22,
     "latest_announcement": "2026-11-25T15:28:00"
-  },
-  {
-    "name": "Pembroke Vct B",
-    "ticker": "PEMB",
-    "slug": "pembroke-vct-b-pemb",
-    "announcement_count": 18,
-    "latest_announcement": "2026-11-25T15:15:00"
   },
   {
     "name": "Achilles Investment Company Limited",
@@ -2454,13 +3623,6 @@
     "ticker": "71WG",
     "slug": "sanctuary-capital-71wg",
     "announcement_count": 5,
-    "latest_announcement": "2026-11-25T14:30:00"
-  },
-  {
-    "name": "NATWEST GROUP",
-    "ticker": "NWG",
-    "slug": "natwest-group-nwg",
-    "announcement_count": 55,
     "latest_announcement": "2026-11-25T14:30:00"
   },
   {
@@ -2497,13 +3659,6 @@
     "slug": "taylor-maritime-investments-tmip",
     "announcement_count": 18,
     "latest_announcement": "2026-11-25T14:05:00"
-  },
-  {
-    "name": "Ninety One",
-    "ticker": "N91",
-    "slug": "ninety-one-n91",
-    "announcement_count": 85,
-    "latest_announcement": "2026-11-25T14:00:00"
   },
   {
     "name": "Sintana Energy Inc.",
@@ -2548,13 +3703,6 @@
     "latest_announcement": "2026-11-25T13:27:00"
   },
   {
-    "name": "Harena Resources plc",
-    "ticker": "HREE",
-    "slug": "harena-resources-hree",
-    "announcement_count": 10,
-    "latest_announcement": "2026-11-25T13:00:00"
-  },
-  {
     "name": "UBS AG",
     "ticker": "17WI",
     "slug": "ubs-17wi",
@@ -2597,13 +3745,6 @@
     "latest_announcement": "2026-11-25T12:17:00"
   },
   {
-    "name": "Genedrive",
-    "ticker": "GDR",
-    "slug": "genedrive-gdr",
-    "announcement_count": 14,
-    "latest_announcement": "2026-11-25T12:16:00"
-  },
-  {
     "name": "Better Collective A/S",
     "ticker": "0AA8",
     "slug": "better-collective-0aa8",
@@ -2639,13 +3780,6 @@
     "latest_announcement": "2026-11-25T11:33:00"
   },
   {
-    "name": "First Tin",
-    "ticker": "1SN",
-    "slug": "first-tin-1sn",
-    "announcement_count": 14,
-    "latest_announcement": "2026-11-25T11:24:00"
-  },
-  {
     "name": "Mode Global Holdings",
     "ticker": "MODE",
     "slug": "mode-global-holdings-mode",
@@ -2674,20 +3808,6 @@
     "latest_announcement": "2026-11-25T10:40:00"
   },
   {
-    "name": "AO World",
-    "ticker": "AO.",
-    "slug": "ao-world-ao",
-    "announcement_count": 17,
-    "latest_announcement": "2026-11-25T10:31:00"
-  },
-  {
-    "name": "Artemis UK Future Leaders plc",
-    "ticker": "AFL",
-    "slug": "artemis-uk-future-leaders-afl",
-    "announcement_count": 90,
-    "latest_announcement": "2026-11-25T10:10:00"
-  },
-  {
     "name": "Value and Indexed Property Income Trust",
     "ticker": "VIP",
     "slug": "value-and-indexed-property-income-trust-vip",
@@ -2700,13 +3820,6 @@
     "slug": "dunelm-group-dnlm",
     "announcement_count": 14,
     "latest_announcement": "2026-11-25T10:00:00"
-  },
-  {
-    "name": "Moneysupermarket.com Group",
-    "ticker": "MONY",
-    "slug": "moneysupermarket-com-group-mony",
-    "announcement_count": 78,
-    "latest_announcement": "2026-11-25T09:39:00"
   },
   {
     "name": "The Magnum Ice Cream Company",
@@ -2751,25 +3864,11 @@
     "latest_announcement": "2026-11-25T08:49:00"
   },
   {
-    "name": "WESTPAC BANKING CORPORATION",
-    "ticker": "50AS",
-    "slug": "westpac-banking-50as",
-    "announcement_count": 30,
-    "latest_announcement": "2026-11-25T08:46:00"
-  },
-  {
     "name": "Macfarlane Group",
     "ticker": "MACF",
     "slug": "macfarlane-group-macf",
     "announcement_count": 7,
     "latest_announcement": "2026-11-25T08:39:00"
-  },
-  {
-    "name": "3i Group",
-    "ticker": "III",
-    "slug": "3i-group-iii",
-    "announcement_count": 37,
-    "latest_announcement": "2026-11-25T08:24:00"
   },
   {
     "name": "Zegona Communications",
@@ -2784,13 +3883,6 @@
     "slug": "quantum-helium-qhe",
     "announcement_count": 24,
     "latest_announcement": "2026-11-25T07:37:00"
-  },
-  {
-    "name": "Amigo Holdings",
-    "ticker": "AMGO",
-    "slug": "amigo-holdings-amgo",
-    "announcement_count": 21,
-    "latest_announcement": "2026-11-25T07:16:00"
   },
   {
     "name": "Nanoco Group",
@@ -2849,13 +3941,6 @@
     "latest_announcement": "2026-11-25T07:00:00"
   },
   {
-    "name": "Cake Box Holdings",
-    "ticker": "CBOX",
-    "slug": "cake-box-holdings-cbox",
-    "announcement_count": 8,
-    "latest_announcement": "2026-11-25T07:00:00"
-  },
-  {
     "name": "Cardiogeni PLC",
     "ticker": "CGNI",
     "slug": "cardiogeni-cgni",
@@ -2902,13 +3987,6 @@
     "ticker": "EME",
     "slug": "empyrean-energy-eme",
     "announcement_count": 18,
-    "latest_announcement": "2026-11-25T07:00:00"
-  },
-  {
-    "name": "Helical",
-    "ticker": "HLCL",
-    "slug": "helical-hlcl",
-    "announcement_count": 22,
     "latest_announcement": "2026-11-25T07:00:00"
   },
   {
@@ -2989,13 +4067,6 @@
     "latest_announcement": "2026-11-25T07:00:00"
   },
   {
-    "name": "JPMorgan European Discovery Trust",
-    "ticker": "JEDT",
-    "slug": "jpmorgan-european-discovery-trust-jedt",
-    "announcement_count": 97,
-    "latest_announcement": "2026-11-24T16:26:00"
-  },
-  {
     "name": "VH Global Energy Infrastructure PLC",
     "ticker": "ENRG",
     "slug": "vh-global-energy-infrastructure-enrg",
@@ -3036,13 +4107,6 @@
     "slug": "black-sea-property-bsp",
     "announcement_count": 4,
     "latest_announcement": "2026-11-24T15:32:00"
-  },
-  {
-    "name": "JPMorgan Asia Growth & Income",
-    "ticker": "JAGI",
-    "slug": "jpmorgan-asia-growth-income-jagi",
-    "announcement_count": 42,
-    "latest_announcement": "2026-11-24T15:31:00"
   },
   {
     "name": "Futura Medical",
@@ -3101,27 +4165,6 @@
     "latest_announcement": "2026-11-24T13:59:00"
   },
   {
-    "name": "Invinity Energy Systems",
-    "ticker": "IES",
-    "slug": "invinity-energy-systems-ies",
-    "announcement_count": 29,
-    "latest_announcement": "2026-11-24T13:23:00"
-  },
-  {
-    "name": "Albion Technology & General VCT",
-    "ticker": "AATG",
-    "slug": "albion-technology-general-vct-aatg",
-    "announcement_count": 17,
-    "latest_announcement": "2026-11-24T13:21:00"
-  },
-  {
-    "name": "Unite Group",
-    "ticker": "UTG",
-    "slug": "unite-group-utg",
-    "announcement_count": 31,
-    "latest_announcement": "2026-11-24T13:19:00"
-  },
-  {
     "name": "Brown Advisory US Smaller Companies",
     "ticker": "BASC",
     "slug": "brown-advisory-us-smaller-companies-basc",
@@ -3150,32 +4193,11 @@
     "latest_announcement": "2026-11-24T12:34:00"
   },
   {
-    "name": "Glenveagh Properties (CDI)",
-    "ticker": "GLV",
-    "slug": "glenveagh-properties-glv",
-    "announcement_count": 48,
-    "latest_announcement": "2026-11-24T12:30:00"
-  },
-  {
-    "name": "Abrdn UK Smaller Companies Growth Trust",
-    "ticker": "AUSC",
-    "slug": "abrdn-uk-smaller-companies-growth-trust-ausc",
-    "announcement_count": 81,
-    "latest_announcement": "2026-11-24T12:27:00"
-  },
-  {
     "name": "Midwich Group",
     "ticker": "MIDW",
     "slug": "midwich-group-midw",
     "announcement_count": 11,
     "latest_announcement": "2026-11-24T12:27:00"
-  },
-  {
-    "name": "Triple Point VCT 2011 Venture",
-    "ticker": "TPON",
-    "slug": "triple-point-vct-2011-venture-tpon",
-    "announcement_count": 13,
-    "latest_announcement": "2026-11-24T12:25:00"
   },
   {
     "name": "Orcadian Energy",
@@ -3213,13 +4235,6 @@
     "latest_announcement": "2026-11-24T11:57:00"
   },
   {
-    "name": "Essentra",
-    "ticker": "ESNT",
-    "slug": "essentra-esnt",
-    "announcement_count": 31,
-    "latest_announcement": "2026-11-24T11:45:00"
-  },
-  {
     "name": "Westwing Group AG",
     "ticker": "0AA2",
     "slug": "westwing-group-0aa2",
@@ -3241,32 +4256,11 @@
     "latest_announcement": "2026-11-24T11:01:00"
   },
   {
-    "name": "Ethernity Networks Ltd",
-    "ticker": "ENET",
-    "slug": "ethernity-networks-enet",
-    "announcement_count": 5,
-    "latest_announcement": "2026-11-24T11:00:00"
-  },
-  {
     "name": "Palace Capital",
     "ticker": "PCA",
     "slug": "palace-capital-pca",
     "announcement_count": 16,
     "latest_announcement": "2026-11-24T10:56:00"
-  },
-  {
-    "name": "AIB Group (CDI)",
-    "ticker": "AIBG",
-    "slug": "aib-group-aibg",
-    "announcement_count": 53,
-    "latest_announcement": "2026-11-24T10:50:00"
-  },
-  {
-    "name": "HON HAI PRECISION INDUSTRY CO. LTD",
-    "ticker": "HHPD",
-    "slug": "hon-hai-precision-industry-hhpd",
-    "announcement_count": 83,
-    "latest_announcement": "2026-11-24T10:46:00"
   },
   {
     "name": "Syncona Limited NPV",
@@ -3288,34 +4282,6 @@
     "slug": "international-biotech-trust-ibt",
     "announcement_count": 15,
     "latest_announcement": "2026-11-24T10:22:00"
-  },
-  {
-    "name": "Ceres Power Holdings",
-    "ticker": "CWR",
-    "slug": "ceres-power-holdings-cwr",
-    "announcement_count": 28,
-    "latest_announcement": "2026-11-24T10:00:00"
-  },
-  {
-    "name": "Rightmove",
-    "ticker": "RMV",
-    "slug": "rightmove-rmv",
-    "announcement_count": 92,
-    "latest_announcement": "2026-11-24T10:00:00"
-  },
-  {
-    "name": "SEGRO",
-    "ticker": "SGRO",
-    "slug": "segro-sgro",
-    "announcement_count": 56,
-    "latest_announcement": "2026-11-24T10:00:00"
-  },
-  {
-    "name": "Avon Technologies plc",
-    "ticker": "AVON",
-    "slug": "avon-technologies-avon",
-    "announcement_count": 20,
-    "latest_announcement": "2026-11-24T09:52:00"
   },
   {
     "name": "Total Graphite Plc",
@@ -3360,20 +4326,6 @@
     "latest_announcement": "2026-11-24T09:01:00"
   },
   {
-    "name": "Victrex plc",
-    "ticker": "VCT",
-    "slug": "victrex-vct",
-    "announcement_count": 19,
-    "latest_announcement": "2026-11-24T08:53:00"
-  },
-  {
-    "name": "Reabold Resources",
-    "ticker": "RBD",
-    "slug": "reabold-resources-rbd",
-    "announcement_count": 38,
-    "latest_announcement": "2026-11-24T08:45:00"
-  },
-  {
     "name": "LEVERAGE SHARES PUBLIC LIMITED COMPANY",
     "ticker": "STAE",
     "slug": "leverage-shares-stae",
@@ -3386,13 +4338,6 @@
     "slug": "nexans-0igf",
     "announcement_count": 3,
     "latest_announcement": "2026-11-24T08:00:00"
-  },
-  {
-    "name": "Vesuvius",
-    "ticker": "VSVS",
-    "slug": "vesuvius-vsvs",
-    "announcement_count": 17,
-    "latest_announcement": "2026-11-24T07:50:00"
   },
   {
     "name": "Compass Group",
@@ -3430,24 +4375,10 @@
     "latest_announcement": "2026-11-24T07:00:00"
   },
   {
-    "name": "British Land Company",
-    "ticker": "BLND",
-    "slug": "british-land-company-blnd",
-    "announcement_count": 47,
-    "latest_announcement": "2026-11-24T07:00:00"
-  },
-  {
     "name": "Computacenter",
     "ticker": "CCC",
     "slug": "computacenter-ccc",
     "announcement_count": 12,
-    "latest_announcement": "2026-11-24T07:00:00"
-  },
-  {
-    "name": "Cobra Resources",
-    "ticker": "COBR",
-    "slug": "cobra-resources-cobr",
-    "announcement_count": 34,
     "latest_announcement": "2026-11-24T07:00:00"
   },
   {
@@ -3476,13 +4407,6 @@
     "ticker": "DXRX",
     "slug": "diaceutics-dxrx",
     "announcement_count": 17,
-    "latest_announcement": "2026-11-24T07:00:00"
-  },
-  {
-    "name": "East Star Resources",
-    "ticker": "EST",
-    "slug": "east-star-resources-est",
-    "announcement_count": 12,
     "latest_announcement": "2026-11-24T07:00:00"
   },
   {
@@ -3626,32 +4550,11 @@
     "latest_announcement": "2026-11-23T20:52:00"
   },
   {
-    "name": "Tullow Oil",
-    "ticker": "TLW",
-    "slug": "tullow-oil-tlw",
-    "announcement_count": 15,
-    "latest_announcement": "2026-11-23T18:18:00"
-  },
-  {
-    "name": "Legal & General Group",
-    "ticker": "LGEN",
-    "slug": "legal-general-group-lgen",
-    "announcement_count": 62,
-    "latest_announcement": "2026-11-23T18:15:00"
-  },
-  {
     "name": "Beacon Rise Holdings",
     "ticker": "BRS",
     "slug": "beacon-rise-holdings-brs",
     "announcement_count": 9,
     "latest_announcement": "2026-11-23T18:08:00"
-  },
-  {
-    "name": "Elecosoft Public Limited Company",
-    "ticker": "ELCO",
-    "slug": "elecosoft-elco",
-    "announcement_count": 31,
-    "latest_announcement": "2026-11-23T18:02:00"
   },
   {
     "name": "Volvere",
@@ -3687,13 +4590,6 @@
     "slug": "ecofin-global-utilities-and-infrastructure-trust-egl",
     "announcement_count": 39,
     "latest_announcement": "2026-11-23T17:15:00"
-  },
-  {
-    "name": "JPMorgan Indian Investment Trust",
-    "ticker": "JIGI",
-    "slug": "jpmorgan-indian-investment-trust-jigi",
-    "announcement_count": 69,
-    "latest_announcement": "2026-11-23T17:11:00"
   },
   {
     "name": "BlackRock Energy and Resources Income Trust",
@@ -3738,13 +4634,6 @@
     "latest_announcement": "2026-11-23T16:05:00"
   },
   {
-    "name": "International Consolidated Airlines Group SA (CDI)",
-    "ticker": "IAG",
-    "slug": "international-consolidated-airlines-group-iag",
-    "announcement_count": 41,
-    "latest_announcement": "2026-11-23T16:00:00"
-  },
-  {
     "name": "Alternative Income Reit",
     "ticker": "AIRE",
     "slug": "alternative-income-reit-aire",
@@ -3771,20 +4660,6 @@
     "slug": "polar-capital-global-healthcare-trust-pcgh",
     "announcement_count": 39,
     "latest_announcement": "2026-11-23T15:23:00"
-  },
-  {
-    "name": "Lion Finance Group PLC",
-    "ticker": "BGEO",
-    "slug": "lion-finance-group-bgeo",
-    "announcement_count": 54,
-    "latest_announcement": "2026-11-23T15:19:00"
-  },
-  {
-    "name": "THE STANDARD BANK OF SOUTH AFRICA LIMITED",
-    "ticker": "67PJ",
-    "slug": "the-standard-bank-of-south-africa-67pj",
-    "announcement_count": 5,
-    "latest_announcement": "2026-11-23T15:17:00"
   },
   {
     "name": "AB Dynamics",
@@ -3843,13 +4718,6 @@
     "latest_announcement": "2026-11-23T14:39:00"
   },
   {
-    "name": "Experian",
-    "ticker": "EXPN",
-    "slug": "experian-expn",
-    "announcement_count": 37,
-    "latest_announcement": "2026-11-23T14:30:00"
-  },
-  {
     "name": "Halma",
     "ticker": "HLMA",
     "slug": "halma-hlma",
@@ -3864,109 +4732,11 @@
     "latest_announcement": "2026-11-23T14:12:00"
   },
   {
-    "name": "Neobo Fastigheter Ab (Publ)",
-    "ticker": "0XCY",
-    "slug": "neobo-fastigheter-0xcy",
-    "announcement_count": 12,
-    "latest_announcement": "2026-11-23T14:00:00"
-  },
-  {
-    "name": "Conroy Gold & Natural Resources (CDI)",
-    "ticker": "CGNR",
-    "slug": "conroy-gold-natural-resources-cgnr",
-    "announcement_count": 4,
-    "latest_announcement": "2026-11-23T14:00:00"
-  },
-  {
-    "name": "Karelian Diamond Resources (CDI)",
-    "ticker": "KDR",
-    "slug": "karelian-diamond-resources-kdr",
-    "announcement_count": 3,
-    "latest_announcement": "2026-11-23T14:00:00"
-  },
-  {
-    "name": "Funding Circle Holdings",
-    "ticker": "FCH",
-    "slug": "funding-circle-holdings-fch",
-    "announcement_count": 40,
-    "latest_announcement": "2026-11-23T13:46:00"
-  },
-  {
-    "name": "Novo Nordisk A/S Class B",
-    "ticker": "0QIU",
-    "slug": "novo-nordisk-0qiu",
-    "announcement_count": 27,
-    "latest_announcement": "2026-11-23T13:45:00"
-  },
-  {
-    "name": "Georgia Capital",
-    "ticker": "CGEO",
-    "slug": "georgia-capital-cgeo",
-    "announcement_count": 47,
-    "latest_announcement": "2026-11-23T13:45:00"
-  },
-  {
-    "name": "Bluebird Merchant Ventures (DI)",
-    "ticker": "BMV",
-    "slug": "bluebird-merchant-ventures-bmv",
-    "announcement_count": 24,
-    "latest_announcement": "2026-11-23T13:44:00"
-  },
-  {
-    "name": "Aberdeen Equity Income Trust",
-    "ticker": "AEI",
-    "slug": "aberdeen-equity-income-trust-aei",
-    "announcement_count": 49,
-    "latest_announcement": "2026-11-23T13:36:00"
-  },
-  {
-    "name": "Dunedin Income Growth Inv Trust",
-    "ticker": "DIG",
-    "slug": "dunedin-income-growth-inv-trust-dig",
-    "announcement_count": 89,
-    "latest_announcement": "2026-11-23T13:36:00"
-  },
-  {
-    "name": "Murray International Trust",
-    "ticker": "MYI",
-    "slug": "murray-international-trust-myi",
-    "announcement_count": 52,
-    "latest_announcement": "2026-11-23T13:36:00"
-  },
-  {
-    "name": "Johnson Matthey",
-    "ticker": "JMAT",
-    "slug": "johnson-matthey-jmat",
-    "announcement_count": 37,
-    "latest_announcement": "2026-11-23T13:31:00"
-  },
-  {
     "name": "Sensys Gatso Group Ab",
     "ticker": "0H0U",
     "slug": "sensys-gatso-group-0h0u",
     "announcement_count": 3,
     "latest_announcement": "2026-11-23T13:23:00"
-  },
-  {
-    "name": "Science Group",
-    "ticker": "SAG",
-    "slug": "science-group-sag",
-    "announcement_count": 21,
-    "latest_announcement": "2026-11-23T13:00:00"
-  },
-  {
-    "name": "YouGov",
-    "ticker": "YOU",
-    "slug": "yougov-you",
-    "announcement_count": 16,
-    "latest_announcement": "2026-11-23T12:51:00"
-  },
-  {
-    "name": "Novozymes A/S",
-    "ticker": "0Q4U",
-    "slug": "novozymes-0q4u",
-    "announcement_count": 8,
-    "latest_announcement": "2026-11-23T12:49:00"
   },
   {
     "name": "Guinness Vct",
@@ -4018,38 +4788,10 @@
     "latest_announcement": "2026-11-23T11:58:00"
   },
   {
-    "name": "JpMorgan China Growth & Income",
-    "ticker": "JCGI",
-    "slug": "jpmorgan-china-growth-income-jcgi",
-    "announcement_count": 64,
-    "latest_announcement": "2026-11-23T11:35:00"
-  },
-  {
-    "name": "JPMorgan Claverhouse Inv Trust",
-    "ticker": "JCH",
-    "slug": "jpmorgan-claverhouse-inv-trust-jch",
-    "announcement_count": 40,
-    "latest_announcement": "2026-11-23T11:35:00"
-  },
-  {
     "name": "Datang International Power Generation Co Ltd.",
     "ticker": "DAT",
     "slug": "datang-international-power-generation-dat",
     "announcement_count": 45,
-    "latest_announcement": "2026-11-23T11:34:00"
-  },
-  {
-    "name": "Jpmorgan European Growth & Income",
-    "ticker": "JEGI",
-    "slug": "jpmorgan-european-growth-income-jegi",
-    "announcement_count": 61,
-    "latest_announcement": "2026-11-23T11:34:00"
-  },
-  {
-    "name": "JPMorgan Global Growth & Income",
-    "ticker": "JGGI",
-    "slug": "jpmorgan-global-growth-income-jggi",
-    "announcement_count": 52,
     "latest_announcement": "2026-11-23T11:34:00"
   },
   {
@@ -4058,13 +4800,6 @@
     "slug": "neuberger-private-equity-partners-nbpe",
     "announcement_count": 20,
     "latest_announcement": "2026-11-23T11:30:00"
-  },
-  {
-    "name": "Daimler Truck Holding AG E Shs",
-    "ticker": "0AB9",
-    "slug": "daimler-truck-holding-0ab9",
-    "announcement_count": 25,
-    "latest_announcement": "2026-11-23T11:07:00"
   },
   {
     "name": "Maven Renovar VCT PLC",
@@ -4088,48 +4823,6 @@
     "latest_announcement": "2026-11-23T11:00:00"
   },
   {
-    "name": "Convatec Group",
-    "ticker": "CTEC",
-    "slug": "convatec-group-ctec",
-    "announcement_count": 41,
-    "latest_announcement": "2026-11-23T11:00:00"
-  },
-  {
-    "name": "Moonpig Group",
-    "ticker": "MOON",
-    "slug": "moonpig-group-moon",
-    "announcement_count": 39,
-    "latest_announcement": "2026-11-23T11:00:00"
-  },
-  {
-    "name": "Taylor Wimpey",
-    "ticker": "TW.",
-    "slug": "taylor-wimpey-tw",
-    "announcement_count": 37,
-    "latest_announcement": "2026-11-23T11:00:00"
-  },
-  {
-    "name": "Morgan Sindall Group",
-    "ticker": "MGNS",
-    "slug": "morgan-sindall-group-mgns",
-    "announcement_count": 30,
-    "latest_announcement": "2026-11-23T10:43:00"
-  },
-  {
-    "name": "MobilityOne Ltd.",
-    "ticker": "MBO",
-    "slug": "mobilityone-mbo",
-    "announcement_count": 11,
-    "latest_announcement": "2026-11-23T10:40:00"
-  },
-  {
-    "name": "IMI",
-    "ticker": "IMI",
-    "slug": "imi-imi",
-    "announcement_count": 39,
-    "latest_announcement": "2026-11-23T10:35:00"
-  },
-  {
     "name": "Baronsmead Second Venture Trust",
     "ticker": "BMD",
     "slug": "baronsmead-second-venture-trust-bmd",
@@ -4144,13 +4837,6 @@
     "latest_announcement": "2026-11-23T10:30:00"
   },
   {
-    "name": "TBC Bank Group",
-    "ticker": "TBCG",
-    "slug": "tbc-bank-group-tbcg",
-    "announcement_count": 21,
-    "latest_announcement": "2026-11-23T10:23:00"
-  },
-  {
     "name": "CANADIAN IMPERIAL BANK OF COMMERCE",
     "ticker": "47XB",
     "slug": "canadian-imperial-bank-of-commerce-47xb",
@@ -4158,46 +4844,11 @@
     "latest_announcement": "2026-11-23T10:19:00"
   },
   {
-    "name": "Banco Bilbao Vizcaya Argentaria SA",
-    "ticker": "BVA",
-    "slug": "banco-bilbao-vizcaya-argentaria-bva",
-    "announcement_count": 30,
-    "latest_announcement": "2026-11-23T10:12:00"
-  },
-  {
-    "name": "Relx plc",
-    "ticker": "REL",
-    "slug": "relx-rel",
-    "announcement_count": 48,
-    "latest_announcement": "2026-11-23T10:11:00"
-  },
-  {
-    "name": "Restore",
-    "ticker": "RST",
-    "slug": "restore-rst",
-    "announcement_count": 21,
-    "latest_announcement": "2026-11-23T10:03:00"
-  },
-  {
-    "name": "Cohort",
-    "ticker": "CHRT",
-    "slug": "cohort-chrt",
-    "announcement_count": 22,
-    "latest_announcement": "2026-11-23T10:00:00"
-  },
-  {
     "name": "VinaCapital Vietnam Opportunity Fund Ltd.",
     "ticker": "VOF",
     "slug": "vinacapital-vietnam-opportunity-fund-vof",
     "announcement_count": 17,
     "latest_announcement": "2026-11-23T10:00:00"
-  },
-  {
-    "name": "BAE Systems",
-    "ticker": "BA.",
-    "slug": "bae-systems-ba",
-    "announcement_count": 53,
-    "latest_announcement": "2026-11-23T09:58:00"
   },
   {
     "name": "Cornish Metals PLC",
@@ -4221,20 +4872,6 @@
     "latest_announcement": "2026-11-23T09:28:00"
   },
   {
-    "name": "Sydbank A/S Sydbank Ord Shs",
-    "ticker": "0MGE",
-    "slug": "sydbank-0mge",
-    "announcement_count": 37,
-    "latest_announcement": "2026-11-23T09:22:00"
-  },
-  {
-    "name": "Mcbride",
-    "ticker": "MCB",
-    "slug": "mcbride-mcb",
-    "announcement_count": 27,
-    "latest_announcement": "2026-11-23T09:18:00"
-  },
-  {
     "name": "SSP Group",
     "ticker": "SSPG",
     "slug": "ssp-group-sspg",
@@ -4242,25 +4879,11 @@
     "latest_announcement": "2026-11-23T09:10:00"
   },
   {
-    "name": "Forterra",
-    "ticker": "FORT",
-    "slug": "forterra-fort",
-    "announcement_count": 48,
-    "latest_announcement": "2026-11-23T09:09:00"
-  },
-  {
     "name": "Bloomsbury Publishing",
     "ticker": "BMY",
     "slug": "bloomsbury-publishing-bmy",
     "announcement_count": 20,
     "latest_announcement": "2026-11-23T08:46:00"
-  },
-  {
-    "name": "Smith & Nephew",
-    "ticker": "SN.",
-    "slug": "smith-nephew-sn",
-    "announcement_count": 64,
-    "latest_announcement": "2026-11-23T08:11:00"
   },
   {
     "name": "Sound Energy",
@@ -4298,13 +4921,6 @@
     "latest_announcement": "2026-11-23T07:30:00"
   },
   {
-    "name": "Trustpilot Group",
-    "ticker": "TRST",
-    "slug": "trustpilot-group-trst",
-    "announcement_count": 38,
-    "latest_announcement": "2026-11-23T07:25:00"
-  },
-  {
     "name": "Delta Gold Technologies plc",
     "ticker": "DGQ",
     "slug": "delta-gold-technologies-dgq",
@@ -4319,13 +4935,6 @@
     "latest_announcement": "2026-11-23T07:14:00"
   },
   {
-    "name": "Balfour Beatty",
-    "ticker": "BBY",
-    "slug": "balfour-beatty-bby",
-    "announcement_count": 45,
-    "latest_announcement": "2026-11-23T07:10:00"
-  },
-  {
     "name": "JSC HALYK BANK",
     "ticker": "37QB",
     "slug": "jsc-halyk-bank-37qb",
@@ -4337,13 +4946,6 @@
     "ticker": "GRP",
     "slug": "greencoat-renewables-grp",
     "announcement_count": 26,
-    "latest_announcement": "2026-11-23T07:01:00"
-  },
-  {
-    "name": "Strix Group",
-    "ticker": "KETL",
-    "slug": "strix-group-ketl",
-    "announcement_count": 7,
     "latest_announcement": "2026-11-23T07:01:00"
   },
   {
@@ -4365,20 +4967,6 @@
     "ticker": "DVNO",
     "slug": "develop-north-dvno",
     "announcement_count": 7,
-    "latest_announcement": "2026-11-23T07:00:00"
-  },
-  {
-    "name": "Ethtry PLC",
-    "ticker": "ETHY",
-    "slug": "ethtry-ethy",
-    "announcement_count": 17,
-    "latest_announcement": "2026-11-23T07:00:00"
-  },
-  {
-    "name": "Guardian Metal Resources plc",
-    "ticker": "GMET",
-    "slug": "guardian-metal-resources-gmet",
-    "announcement_count": 19,
     "latest_announcement": "2026-11-23T07:00:00"
   },
   {
@@ -4452,32 +5040,11 @@
     "latest_announcement": "2026-11-23T07:00:00"
   },
   {
-    "name": "Union Jack Oil",
-    "ticker": "UJO",
-    "slug": "union-jack-oil-ujo",
-    "announcement_count": 21,
-    "latest_announcement": "2026-11-23T07:00:00"
-  },
-  {
-    "name": "Ultimate Products",
-    "ticker": "ULTP",
-    "slug": "ultimate-products-ultp",
-    "announcement_count": 21,
-    "latest_announcement": "2026-11-23T07:00:00"
-  },
-  {
     "name": "Zanaga Iron Ore Co. Ltd (DI)",
     "ticker": "ZIOC",
     "slug": "zanaga-iron-ore-zioc",
     "announcement_count": 4,
     "latest_announcement": "2026-11-23T07:00:00"
-  },
-  {
-    "name": "Jyske Bank A/S",
-    "ticker": "0MGD",
-    "slug": "jyske-bank-0mgd",
-    "announcement_count": 37,
-    "latest_announcement": "2026-11-23T06:43:00"
   },
   {
     "name": "Atalaya Mining",
@@ -4555,20 +5122,6 @@
     "slug": "hunting-htg",
     "announcement_count": 10,
     "latest_announcement": "2026-11-20T16:25:00"
-  },
-  {
-    "name": "CT Global Managed Portfolio Trust Grwth Shs",
-    "ticker": "CMPG",
-    "slug": "ct-global-managed-portfolio-trust-grwth-cmpg",
-    "announcement_count": 31,
-    "latest_announcement": "2026-11-20T16:13:00"
-  },
-  {
-    "name": "CT Global Managed Portfolio Trust Inc Shs",
-    "ticker": "CMPI",
-    "slug": "ct-global-managed-portfolio-trust-cmpi",
-    "announcement_count": 33,
-    "latest_announcement": "2026-11-20T16:13:00"
   },
   {
     "name": "Ferro-Alloy Resources Limited NPV",
@@ -4688,13 +5241,6 @@
     "slug": "aseana-properties-aspl",
     "announcement_count": 6,
     "latest_announcement": "2026-11-20T13:07:00"
-  },
-  {
-    "name": "Pennon Group",
-    "ticker": "PNN",
-    "slug": "pennon-group-pnn",
-    "announcement_count": 31,
-    "latest_announcement": "2026-11-20T12:43:00"
   },
   {
     "name": "LEVERAGE SHARES PUBLIC LIMITED COMPANY",
@@ -4872,25 +5418,11 @@
     "latest_announcement": "2026-11-20T07:49:00"
   },
   {
-    "name": "Rockhopper Exploration",
-    "ticker": "RKH",
-    "slug": "rockhopper-exploration-rkh",
-    "announcement_count": 21,
-    "latest_announcement": "2026-11-20T07:37:00"
-  },
-  {
     "name": "Chariot Limited",
     "ticker": "CHAR",
     "slug": "chariot-char",
     "announcement_count": 15,
     "latest_announcement": "2026-11-20T07:13:00"
-  },
-  {
-    "name": "Atlantic Lithium Limited NPV (DI)",
-    "ticker": "ALL",
-    "slug": "atlantic-lithium-all",
-    "announcement_count": 8,
-    "latest_announcement": "2026-11-20T07:10:00"
   },
   {
     "name": "Mothercare",
@@ -4914,20 +5446,6 @@
     "latest_announcement": "2026-11-20T07:00:00"
   },
   {
-    "name": "Europa Oil & Gas (Holdings)",
-    "ticker": "EOG",
-    "slug": "europa-oil-gas-eog",
-    "announcement_count": 20,
-    "latest_announcement": "2026-11-20T07:00:00"
-  },
-  {
-    "name": "Fevara plc",
-    "ticker": "FVA",
-    "slug": "fevara-fva",
-    "announcement_count": 14,
-    "latest_announcement": "2026-11-20T07:00:00"
-  },
-  {
     "name": "India Capital Growth Fund Ltd.",
     "ticker": "IGC",
     "slug": "india-capital-growth-fund-igc",
@@ -4939,13 +5457,6 @@
     "ticker": "NAVF",
     "slug": "nippon-active-value-fund-navf",
     "announcement_count": 12,
-    "latest_announcement": "2026-11-20T07:00:00"
-  },
-  {
-    "name": "On The Beach Group",
-    "ticker": "OTB",
-    "slug": "on-the-beach-group-otb",
-    "announcement_count": 30,
     "latest_announcement": "2026-11-20T07:00:00"
   },
   {
@@ -4963,24 +5474,10 @@
     "latest_announcement": "2026-11-20T07:00:00"
   },
   {
-    "name": "Ruffer Investment Company Ltd Red PTG Pref Shares",
-    "ticker": "RICA",
-    "slug": "ruffer-investment-company-rica",
-    "announcement_count": 21,
-    "latest_announcement": "2026-11-20T07:00:00"
-  },
-  {
     "name": "SpaceandPeople",
     "ticker": "SAL",
     "slug": "spaceandpeople-sal",
     "announcement_count": 8,
-    "latest_announcement": "2026-11-20T07:00:00"
-  },
-  {
-    "name": "Stack BTC Plc",
-    "ticker": "STAK",
-    "slug": "stack-btc-stak",
-    "announcement_count": 3,
     "latest_announcement": "2026-11-20T07:00:00"
   },
   {
@@ -4998,13 +5495,6 @@
     "latest_announcement": "2026-11-19T21:15:00"
   },
   {
-    "name": "MPH Health Care AG",
-    "ticker": "0W1Q",
-    "slug": "mph-health-care-0w1q",
-    "announcement_count": 6,
-    "latest_announcement": "2026-11-19T19:53:00"
-  },
-  {
     "name": "Drillisch Ag",
     "ticker": "0E6Y",
     "slug": "drillisch-0e6y",
@@ -5017,13 +5507,6 @@
     "slug": "buccaneer-energy-buce",
     "announcement_count": 16,
     "latest_announcement": "2026-11-19T18:13:00"
-  },
-  {
-    "name": "Fuller Smith & Turner",
-    "ticker": "FSTA",
-    "slug": "fuller-smith-turner-fsta",
-    "announcement_count": 47,
-    "latest_announcement": "2026-11-19T17:27:00"
   },
   {
     "name": "Aberforth Smaller Companies Trust",
@@ -5054,25 +5537,11 @@
     "latest_announcement": "2026-11-19T17:05:00"
   },
   {
-    "name": "Kooth",
-    "ticker": "KOO",
-    "slug": "kooth-koo",
-    "announcement_count": 11,
-    "latest_announcement": "2026-11-19T16:25:00"
-  },
-  {
     "name": "Boohoo Group",
     "ticker": "DEBS",
     "slug": "boohoo-group-debs",
     "announcement_count": 15,
     "latest_announcement": "2026-11-19T16:06:00"
-  },
-  {
-    "name": "Samhallsbyggnadsbolaget I Norden AB",
-    "ticker": "0AAS",
-    "slug": "samhallsbyggnadsbolaget-i-norden-0aas",
-    "announcement_count": 12,
-    "latest_announcement": "2026-11-19T16:00:00"
   },
   {
     "name": "Eagle Eye Solutions Group",
@@ -5101,13 +5570,6 @@
     "slug": "toyota-motor-credit-fa16",
     "announcement_count": 13,
     "latest_announcement": "2026-11-19T15:12:00"
-  },
-  {
-    "name": "Capricorn Energy",
-    "ticker": "CNE",
-    "slug": "capricorn-energy-cne",
-    "announcement_count": 42,
-    "latest_announcement": "2026-11-19T15:03:00"
   },
   {
     "name": "BROADGATE FINANCING PLC",
@@ -5334,13 +5796,6 @@
     "latest_announcement": "2026-11-19T07:00:00"
   },
   {
-    "name": "Greencore Group (CDI)",
-    "ticker": "GNC",
-    "slug": "greencore-group-gnc",
-    "announcement_count": 27,
-    "latest_announcement": "2026-11-19T07:00:00"
-  },
-  {
     "name": "Great Portland Estates",
     "ticker": "GPE",
     "slug": "great-portland-estates-gpe",
@@ -5474,13 +5929,6 @@
     "latest_announcement": "2026-11-18T15:18:00"
   },
   {
-    "name": "Vanquis Banking Group 20",
-    "ticker": "VANQ",
-    "slug": "vanquis-banking-group-20-vanq",
-    "announcement_count": 23,
-    "latest_announcement": "2026-11-18T15:16:00"
-  },
-  {
     "name": "Halfords Group",
     "ticker": "HFD",
     "slug": "halfords-group-hfd",
@@ -5499,13 +5947,6 @@
     "ticker": "CAN",
     "slug": "canal-can",
     "announcement_count": 14,
-    "latest_announcement": "2026-11-18T15:00:00"
-  },
-  {
-    "name": "Hammerson",
-    "ticker": "HMSO",
-    "slug": "hammerson-hmso",
-    "announcement_count": 35,
     "latest_announcement": "2026-11-18T15:00:00"
   },
   {
@@ -5572,13 +6013,6 @@
     "latest_announcement": "2026-11-18T12:30:00"
   },
   {
-    "name": "Ocado Group",
-    "ticker": "OCDO",
-    "slug": "ocado-group-ocdo",
-    "announcement_count": 32,
-    "latest_announcement": "2026-11-18T12:02:00"
-  },
-  {
     "name": "Harbour Energy",
     "ticker": "HBR",
     "slug": "harbour-energy-hbr",
@@ -5591,13 +6025,6 @@
     "slug": "fonix-fnx",
     "announcement_count": 10,
     "latest_announcement": "2026-11-18T11:43:00"
-  },
-  {
-    "name": "CAP-XX Limited",
-    "ticker": "CPX",
-    "slug": "cap-xx-cpx",
-    "announcement_count": 10,
-    "latest_announcement": "2026-11-18T11:42:00"
   },
   {
     "name": "Parvus Energy Efficiency Trust PLC",
@@ -5635,20 +6062,6 @@
     "latest_announcement": "2026-11-18T09:20:00"
   },
   {
-    "name": "Litigation Capital Management Limited (DI)",
-    "ticker": "LIT",
-    "slug": "litigation-capital-management-lit",
-    "announcement_count": 10,
-    "latest_announcement": "2026-11-18T09:17:00"
-  },
-  {
-    "name": "Saga",
-    "ticker": "SAGA",
-    "slug": "saga-saga",
-    "announcement_count": 11,
-    "latest_announcement": "2026-11-18T09:10:00"
-  },
-  {
     "name": "energy B plc",
     "ticker": "NRGB",
     "slug": "energy-b-nrgb",
@@ -5682,13 +6095,6 @@
     "slug": "pensionbee-group-pbee",
     "announcement_count": 7,
     "latest_announcement": "2026-11-18T08:00:00"
-  },
-  {
-    "name": "Victoria",
-    "ticker": "VCP",
-    "slug": "victoria-vcp",
-    "announcement_count": 20,
-    "latest_announcement": "2026-11-18T07:01:00"
   },
   {
     "name": "COMMONWEALTH BANK OF AUSTRALIA",
@@ -5782,13 +6188,6 @@
     "latest_announcement": "2026-11-17T17:59:00"
   },
   {
-    "name": "Breedon Group",
-    "ticker": "BREE",
-    "slug": "breedon-group-bree",
-    "announcement_count": 12,
-    "latest_announcement": "2026-11-17T17:10:00"
-  },
-  {
     "name": "Spirax Group plc",
     "ticker": "SPX",
     "slug": "spirax-group-spx",
@@ -5817,13 +6216,6 @@
     "latest_announcement": "2026-11-17T16:55:00"
   },
   {
-    "name": "Keller Group",
-    "ticker": "KLR",
-    "slug": "keller-group-klr",
-    "announcement_count": 19,
-    "latest_announcement": "2026-11-17T16:15:00"
-  },
-  {
     "name": "Jangada Mines",
     "ticker": "JAN",
     "slug": "jangada-mines-jan",
@@ -5850,13 +6242,6 @@
     "slug": "next-15-group-nfg",
     "announcement_count": 31,
     "latest_announcement": "2026-11-17T15:29:00"
-  },
-  {
-    "name": "Arkle Resources (CDI)",
-    "ticker": "ARK",
-    "slug": "arkle-resources-ark",
-    "announcement_count": 18,
-    "latest_announcement": "2026-11-17T15:18:00"
   },
   {
     "name": "React Group",
@@ -5922,20 +6307,6 @@
     "latest_announcement": "2026-11-17T13:34:00"
   },
   {
-    "name": "Ampeak Energy Limited",
-    "ticker": "AMP",
-    "slug": "ampeak-energy-amp",
-    "announcement_count": 9,
-    "latest_announcement": "2026-11-17T13:11:00"
-  },
-  {
-    "name": "GEO Exploration Limited",
-    "ticker": "GEO",
-    "slug": "geo-exploration-geo",
-    "announcement_count": 16,
-    "latest_announcement": "2026-11-17T13:03:00"
-  },
-  {
     "name": "ICG PLC",
     "ticker": "ICG",
     "slug": "icg-icg",
@@ -5985,13 +6356,6 @@
     "latest_announcement": "2026-11-17T11:17:00"
   },
   {
-    "name": "Seplat Energy (DI)",
-    "ticker": "SEPL",
-    "slug": "seplat-energy-sepl",
-    "announcement_count": 17,
-    "latest_announcement": "2026-11-17T11:15:00"
-  },
-  {
     "name": "Atlas Metals Group plc",
     "ticker": "AMG",
     "slug": "atlas-metals-group-amg",
@@ -6039,20 +6403,6 @@
     "slug": "built-cybernetics-buc",
     "announcement_count": 15,
     "latest_announcement": "2026-11-17T08:42:00"
-  },
-  {
-    "name": "Cropper (James)",
-    "ticker": "CRPR",
-    "slug": "cropper-crpr",
-    "announcement_count": 15,
-    "latest_announcement": "2026-11-17T08:30:00"
-  },
-  {
-    "name": "Old Mutual Limited NPV (DI)",
-    "ticker": "OMU",
-    "slug": "old-mutual-omu",
-    "announcement_count": 22,
-    "latest_announcement": "2026-11-17T07:58:00"
   },
   {
     "name": "Vodafone Group",
@@ -6230,13 +6580,6 @@
     "latest_announcement": "2026-11-16T15:11:00"
   },
   {
-    "name": "Newmark Security PLC",
-    "ticker": "NWT",
-    "slug": "newmark-security-nwt",
-    "announcement_count": 6,
-    "latest_announcement": "2026-11-16T14:30:00"
-  },
-  {
     "name": "European Metals Holding Limited (DI)",
     "ticker": "EMH",
     "slug": "european-metals-holding-emh",
@@ -6398,13 +6741,6 @@
     "latest_announcement": "2026-11-16T07:00:00"
   },
   {
-    "name": "Nativo Resources",
-    "ticker": "NTVO",
-    "slug": "nativo-resources-ntvo",
-    "announcement_count": 30,
-    "latest_announcement": "2026-11-16T07:00:00"
-  },
-  {
     "name": "RC365 Holding",
     "ticker": "RCGH",
     "slug": "rc365-holding-rcgh",
@@ -6517,13 +6853,6 @@
     "latest_announcement": "2026-11-13T15:15:00"
   },
   {
-    "name": "Nokia OYJ",
-    "ticker": "0HAF",
-    "slug": "nokia-0haf",
-    "announcement_count": 55,
-    "latest_announcement": "2026-11-13T15:00:00"
-  },
-  {
     "name": "HGCapital Trust",
     "ticker": "HGT",
     "slug": "hgcapital-trust-hgt",
@@ -6550,13 +6879,6 @@
     "slug": "dfs-furniture-dfs",
     "announcement_count": 19,
     "latest_announcement": "2026-11-13T14:45:00"
-  },
-  {
-    "name": "Blackrock Frontiers Investment Trust",
-    "ticker": "BRFI",
-    "slug": "blackrock-frontiers-investment-trust-brfi",
-    "announcement_count": 21,
-    "latest_announcement": "2026-11-13T14:42:00"
   },
   {
     "name": "Lancashire Holdings Limited",
@@ -6612,13 +6934,6 @@
     "ticker": "ANTO",
     "slug": "antofagasta-anto",
     "announcement_count": 5,
-    "latest_announcement": "2026-11-13T12:00:00"
-  },
-  {
-    "name": "Gfinity",
-    "ticker": "GFIN",
-    "slug": "gfinity-gfin",
-    "announcement_count": 13,
     "latest_announcement": "2026-11-13T12:00:00"
   },
   {
@@ -6717,13 +7032,6 @@
     "ticker": "MEX",
     "slug": "tortilla-mexican-grill-mex",
     "announcement_count": 15,
-    "latest_announcement": "2026-11-13T07:00:00"
-  },
-  {
-    "name": "Pineapple Power Corporation",
-    "ticker": "PNPL",
-    "slug": "pineapple-power-pnpl",
-    "announcement_count": 11,
     "latest_announcement": "2026-11-13T07:00:00"
   },
   {
@@ -6832,13 +7140,6 @@
     "latest_announcement": "2026-11-12T14:44:00"
   },
   {
-    "name": "Softcat",
-    "ticker": "SCT",
-    "slug": "softcat-sct",
-    "announcement_count": 35,
-    "latest_announcement": "2026-11-12T14:32:00"
-  },
-  {
     "name": "AJ Bell",
     "ticker": "AJB",
     "slug": "aj-bell-ajb",
@@ -6902,13 +7203,6 @@
     "latest_announcement": "2026-11-12T11:50:00"
   },
   {
-    "name": "Dr. Martens",
-    "ticker": "DOCS",
-    "slug": "dr-martens-docs",
-    "announcement_count": 27,
-    "latest_announcement": "2026-11-12T11:21:00"
-  },
-  {
     "name": "COVENTRY AND RUGBY HOSPITAL COMPANY PLC",
     "ticker": "51VZ",
     "slug": "coventry-and-rugby-hospital-company-51vz",
@@ -6928,13 +7222,6 @@
     "slug": "prudential-pru",
     "announcement_count": 50,
     "latest_announcement": "2026-11-12T09:40:00"
-  },
-  {
-    "name": "BT Group",
-    "ticker": "BT.A",
-    "slug": "bt-group-bt-a",
-    "announcement_count": 20,
-    "latest_announcement": "2026-11-12T09:30:00"
   },
   {
     "name": "Petards Group",
@@ -7140,13 +7427,6 @@
     "latest_announcement": "2026-11-11T14:27:00"
   },
   {
-    "name": "Secure Trust Bank",
-    "ticker": "STB",
-    "slug": "secure-trust-bank-stb",
-    "announcement_count": 38,
-    "latest_announcement": "2026-11-11T14:27:00"
-  },
-  {
     "name": "Marshalls",
     "ticker": "MSLH",
     "slug": "marshalls-mslh",
@@ -7252,13 +7532,6 @@
     "latest_announcement": "2026-11-11T08:54:00"
   },
   {
-    "name": "Albion Crown VCT PLC",
-    "ticker": "CRWN",
-    "slug": "albion-crown-vct-crwn",
-    "announcement_count": 16,
-    "latest_announcement": "2026-11-11T08:04:00"
-  },
-  {
     "name": "Proact IT Group AB",
     "ticker": "0GT3",
     "slug": "proact-it-group-0gt3",
@@ -7340,13 +7613,6 @@
     "ticker": "VRCI",
     "slug": "verici-dx-vrci",
     "announcement_count": 54,
-    "latest_announcement": "2026-11-11T07:00:00"
-  },
-  {
-    "name": "Wynnstay Group",
-    "ticker": "WYN",
-    "slug": "wynnstay-group-wyn",
-    "announcement_count": 5,
     "latest_announcement": "2026-11-11T07:00:00"
   },
   {
@@ -7476,13 +7742,6 @@
     "latest_announcement": "2026-11-10T09:57:00"
   },
   {
-    "name": "Tungsten West",
-    "ticker": "TUN",
-    "slug": "tungsten-west-tun",
-    "announcement_count": 26,
-    "latest_announcement": "2026-11-10T09:56:00"
-  },
-  {
     "name": "HIGHER EDUCATION SECURITISED INVESTMENTS SERIES NO.1 PLC",
     "ticker": "70LI",
     "slug": "higher-education-securitised-investments-series-no-1-70li",
@@ -7502,13 +7761,6 @@
     "slug": "block-energy-bloe",
     "announcement_count": 9,
     "latest_announcement": "2026-11-10T09:05:00"
-  },
-  {
-    "name": "AAP Implantate Ag",
-    "ticker": "0N5A",
-    "slug": "aap-implantate-0n5a",
-    "announcement_count": 4,
-    "latest_announcement": "2026-11-10T09:04:00"
   },
   {
     "name": "Dillistone Group",
@@ -7557,13 +7809,6 @@
     "ticker": "AXS",
     "slug": "accsys-technologies-axs",
     "announcement_count": 11,
-    "latest_announcement": "2026-11-10T07:00:00"
-  },
-  {
-    "name": "Braemar",
-    "ticker": "BMS",
-    "slug": "braemar-bms",
-    "announcement_count": 13,
     "latest_announcement": "2026-11-10T07:00:00"
   },
   {
@@ -7635,13 +7880,6 @@
     "slug": "generation-essentials-group-tge",
     "announcement_count": 13,
     "latest_announcement": "2026-11-09T18:54:00"
-  },
-  {
-    "name": "Roebuck Food Group Public Limited Company (CDI)",
-    "ticker": "RFG",
-    "slug": "roebuck-food-group-rfg",
-    "announcement_count": 12,
-    "latest_announcement": "2026-11-09T18:00:00"
   },
   {
     "name": "Airtel Mobile Commerce N.V.",
@@ -7840,13 +8078,6 @@
     "latest_announcement": "2026-11-09T07:00:00"
   },
   {
-    "name": "First Class Metals",
-    "ticker": "FCM",
-    "slug": "first-class-metals-fcm",
-    "announcement_count": 20,
-    "latest_announcement": "2026-11-09T07:00:00"
-  },
-  {
     "name": "Halo Minerals PLC",
     "ticker": "HALO",
     "slug": "halo-minerals-halo",
@@ -7931,13 +8162,6 @@
     "latest_announcement": "2026-11-06T16:12:00"
   },
   {
-    "name": "Tetragon Financial Group Limited",
-    "ticker": "TFGS",
-    "slug": "tetragon-financial-group-tfgs",
-    "announcement_count": 13,
-    "latest_announcement": "2026-11-06T15:46:00"
-  },
-  {
     "name": "MAHINDRA & MAHINDRA LIMITED",
     "ticker": "MHID",
     "slug": "mahindra-mahindra-mhid",
@@ -8019,13 +8243,6 @@
     "ticker": "FOXT",
     "slug": "foxtons-group-foxt",
     "announcement_count": 18,
-    "latest_announcement": "2026-11-06T12:05:00"
-  },
-  {
-    "name": "Puma Alpha Vct",
-    "ticker": "PUAL",
-    "slug": "puma-alpha-vct-pual",
-    "announcement_count": 11,
     "latest_announcement": "2026-11-06T12:05:00"
   },
   {
@@ -8138,13 +8355,6 @@
     "ticker": "PRIS",
     "slug": "pristine-capital-pris",
     "announcement_count": 11,
-    "latest_announcement": "2026-11-06T07:00:00"
-  },
-  {
-    "name": "Vast Resources",
-    "ticker": "VAST",
-    "slug": "vast-resources-vast",
-    "announcement_count": 13,
     "latest_announcement": "2026-11-06T07:00:00"
   },
   {
@@ -8351,13 +8561,6 @@
     "latest_announcement": "2026-11-05T07:00:00"
   },
   {
-    "name": "Caledonia Mining Corporation (DI)",
-    "ticker": "CMCL",
-    "slug": "caledonia-mining-cmcl",
-    "announcement_count": 24,
-    "latest_announcement": "2026-11-05T07:00:00"
-  },
-  {
     "name": "Distribution Finance Capital Holdings",
     "ticker": "DFCH",
     "slug": "distribution-finance-capital-holdings-dfch",
@@ -8383,13 +8586,6 @@
     "ticker": "SVNS",
     "slug": "solvonis-therapeutics-svns",
     "announcement_count": 11,
-    "latest_announcement": "2026-11-05T07:00:00"
-  },
-  {
-    "name": "Vistry Group",
-    "ticker": "VTY",
-    "slug": "vistry-group-vty",
-    "announcement_count": 18,
     "latest_announcement": "2026-11-05T07:00:00"
   },
   {
@@ -8468,20 +8664,6 @@
     "slug": "france-telecom-0oqv",
     "announcement_count": 3,
     "latest_announcement": "2026-11-04T18:00:00"
-  },
-  {
-    "name": "W.A.G Payment Solutions",
-    "ticker": "EWG",
-    "slug": "w-a-g-payment-solutions-ewg",
-    "announcement_count": 18,
-    "latest_announcement": "2026-11-04T16:00:00"
-  },
-  {
-    "name": "Equipmake Holdings PLC",
-    "ticker": "EQIP",
-    "slug": "equipmake-holdings-eqip",
-    "announcement_count": 7,
-    "latest_announcement": "2026-11-04T15:50:00"
   },
   {
     "name": "Thule Group AB",
@@ -8673,13 +8855,6 @@
     "latest_announcement": "2026-11-03T13:36:00"
   },
   {
-    "name": "Blackfinch Spring VCT",
-    "ticker": "BFSP",
-    "slug": "blackfinch-spring-vct-bfsp",
-    "announcement_count": 12,
-    "latest_announcement": "2026-11-03T12:23:00"
-  },
-  {
     "name": "Anglo Asian Mining",
     "ticker": "AAZ",
     "slug": "anglo-asian-mining-aaz",
@@ -8713,13 +8888,6 @@
     "slug": "pacsco-pacs",
     "announcement_count": 8,
     "latest_announcement": "2026-11-03T07:30:00"
-  },
-  {
-    "name": "Caledonia Investments",
-    "ticker": "CLDN",
-    "slug": "caledonia-investments-cldn",
-    "announcement_count": 22,
-    "latest_announcement": "2026-11-03T07:00:00"
   },
   {
     "name": "Calnex Solutions",
@@ -8932,13 +9100,6 @@
     "latest_announcement": "2026-11-02T11:15:00"
   },
   {
-    "name": "Foresight Environmental Infrastructure Limited",
-    "ticker": "FGEN",
-    "slug": "foresight-environmental-infrastructure-fgen",
-    "announcement_count": 11,
-    "latest_announcement": "2026-11-02T10:43:00"
-  },
-  {
     "name": "UPL LIMITED",
     "ticker": "UPLL",
     "slug": "upl-upll",
@@ -8974,13 +9135,6 @@
     "latest_announcement": "2026-11-02T09:33:00"
   },
   {
-    "name": "RHI Magnesita N.V. (DI)",
-    "ticker": "RHIM",
-    "slug": "rhi-magnesita-rhim",
-    "announcement_count": 12,
-    "latest_announcement": "2026-11-02T09:30:00"
-  },
-  {
     "name": "Alfa Financial Software Holdings",
     "ticker": "ALFA",
     "slug": "alfa-financial-software-holdings-alfa",
@@ -9009,13 +9163,6 @@
     "latest_announcement": "2026-11-02T07:01:00"
   },
   {
-    "name": "Blencowe Resources",
-    "ticker": "BRES",
-    "slug": "blencowe-resources-bres",
-    "announcement_count": 19,
-    "latest_announcement": "2026-11-02T07:00:00"
-  },
-  {
     "name": "Chrysalis Investments Limited NPV",
     "ticker": "CHRY",
     "slug": "chrysalis-investments-chry",
@@ -9028,13 +9175,6 @@
     "slug": "kosmos-energy-kos",
     "announcement_count": 4,
     "latest_announcement": "2026-11-02T07:00:00"
-  },
-  {
-    "name": "Mantle Resilience Plc",
-    "ticker": "MNTL",
-    "slug": "mantle-resilience-mntl",
-    "announcement_count": 7,
-    "latest_announcement": "2026-10-30T18:17:00"
   },
   {
     "name": "Valereum Plc",
@@ -9063,13 +9203,6 @@
     "slug": "christie-group-ctg",
     "announcement_count": 17,
     "latest_announcement": "2026-10-30T16:21:00"
-  },
-  {
-    "name": "Albion Enterprise VCT",
-    "ticker": "AAEV",
-    "slug": "albion-enterprise-vct-aaev",
-    "announcement_count": 14,
-    "latest_announcement": "2026-10-30T16:00:00"
   },
   {
     "name": "Foresight Ventures VCT plc",
@@ -9205,13 +9338,6 @@
     "latest_announcement": "2026-10-30T07:00:00"
   },
   {
-    "name": "Wellnex Life Limited",
-    "ticker": "WNX",
-    "slug": "wellnex-life-wnx",
-    "announcement_count": 9,
-    "latest_announcement": "2026-10-30T07:00:00"
-  },
-  {
     "name": "Fuchs Petrolub SE Pref Shs",
     "ticker": "0LCR",
     "slug": "fuchs-petrolub-0lcr",
@@ -9308,13 +9434,6 @@
     "slug": "sanderson-design-group-sdg",
     "announcement_count": 23,
     "latest_announcement": "2026-10-29T11:35:00"
-  },
-  {
-    "name": "TEK4 Group PLC",
-    "ticker": "TEK4",
-    "slug": "tek4-group-tek4",
-    "announcement_count": 3,
-    "latest_announcement": "2026-10-29T11:15:00"
   },
   {
     "name": "METROPOLITAN FUNDING PLC",
@@ -9674,13 +9793,6 @@
     "latest_announcement": "2026-10-27T07:00:00"
   },
   {
-    "name": "Grit Real Estate Income Group Limited NPV",
-    "ticker": "GR1T",
-    "slug": "grit-real-estate-income-group-gr1t",
-    "announcement_count": 5,
-    "latest_announcement": "2026-10-26T20:32:00"
-  },
-  {
     "name": "Evoke (DI)",
     "ticker": "EVOK",
     "slug": "evoke-evok",
@@ -9751,13 +9863,6 @@
     "latest_announcement": "2026-10-26T09:00:00"
   },
   {
-    "name": "DCI Advisors Ltd",
-    "ticker": "DCI",
-    "slug": "dci-advisors-dci",
-    "announcement_count": 12,
-    "latest_announcement": "2026-10-26T08:26:00"
-  },
-  {
     "name": "Catenai",
     "ticker": "CTAI",
     "slug": "catenai-ctai",
@@ -9776,13 +9881,6 @@
     "ticker": "GCG",
     "slug": "golden-rock-global-gcg",
     "announcement_count": 4,
-    "latest_announcement": "2026-10-26T07:00:00"
-  },
-  {
-    "name": "Kistos Holdings",
-    "ticker": "KIST",
-    "slug": "kistos-holdings-kist",
-    "announcement_count": 8,
     "latest_announcement": "2026-10-26T07:00:00"
   },
   {
@@ -9819,13 +9917,6 @@
     "slug": "earnz-earn",
     "announcement_count": 13,
     "latest_announcement": "2026-10-23T07:06:00"
-  },
-  {
-    "name": "Bezant Resources",
-    "ticker": "BZT",
-    "slug": "bezant-resources-bzt",
-    "announcement_count": 13,
-    "latest_announcement": "2026-10-23T07:00:00"
   },
   {
     "name": "Metals one",
@@ -10031,25 +10122,11 @@
     "latest_announcement": "2026-10-21T07:00:00"
   },
   {
-    "name": "Incanthera plc",
-    "ticker": "INC",
-    "slug": "incanthera-inc",
-    "announcement_count": 4,
-    "latest_announcement": "2026-10-20T14:41:00"
-  },
-  {
     "name": "Amirose London Holdings PLC",
     "ticker": "ALH",
     "slug": "amirose-london-holdings-alh",
     "announcement_count": 3,
     "latest_announcement": "2026-10-20T14:08:00"
-  },
-  {
-    "name": "Metals Exploration",
-    "ticker": "MTL",
-    "slug": "metals-exploration-mtl",
-    "announcement_count": 7,
-    "latest_announcement": "2026-10-20T09:20:00"
   },
   {
     "name": "Shuka Minerals",
@@ -10084,13 +10161,6 @@
     "ticker": "GMS",
     "slug": "gulf-marine-services-gms",
     "announcement_count": 4,
-    "latest_announcement": "2026-10-20T07:00:00"
-  },
-  {
-    "name": "Truetide plc",
-    "ticker": "TRUE",
-    "slug": "truetide-true",
-    "announcement_count": 7,
     "latest_announcement": "2026-10-20T07:00:00"
   },
   {
@@ -10358,13 +10428,6 @@
     "slug": "private-joint-stock-company-national-power-company-ukrenergo-sf22",
     "announcement_count": 7,
     "latest_announcement": "2026-10-14T08:00:00"
-  },
-  {
-    "name": "CelLBxHealth plc",
-    "ticker": "CLBX",
-    "slug": "cellbxhealth-clbx",
-    "announcement_count": 6,
-    "latest_announcement": "2026-10-14T07:00:00"
   },
   {
     "name": "Globalworth Real Estate Investments Limited",
@@ -10885,13 +10948,6 @@
     "latest_announcement": "2026-10-01T15:57:00"
   },
   {
-    "name": "TR Property Inv Trust",
-    "ticker": "TRY",
-    "slug": "tr-property-inv-trust-try",
-    "announcement_count": 9,
-    "latest_announcement": "2026-10-01T15:25:00"
-  },
-  {
     "name": "Hardide",
     "ticker": "HDD",
     "slug": "hardide-hdd",
@@ -11025,13 +11081,6 @@
     "latest_announcement": "2026-09-29T11:17:00"
   },
   {
-    "name": "WHG TREASURY PLC",
-    "ticker": "80QT",
-    "slug": "whg-treasury-80qt",
-    "announcement_count": 3,
-    "latest_announcement": "2026-09-29T10:36:00"
-  },
-  {
     "name": "Gresham House Renewable  Energy VCT 1",
     "ticker": "GV1O",
     "slug": "gresham-house-renewable-energy-vct-1-gv1o",
@@ -11142,13 +11191,6 @@
     "slug": "upland-resources-upl",
     "announcement_count": 3,
     "latest_announcement": "2026-09-25T07:01:00"
-  },
-  {
-    "name": "Inqo Investments Limited",
-    "ticker": "INQO",
-    "slug": "inqo-investments-inqo",
-    "announcement_count": 3,
-    "latest_announcement": "2026-09-24T14:25:00"
   },
   {
     "name": "RHP FINANCE PLC",
@@ -11291,13 +11333,6 @@
     "latest_announcement": "2026-09-18T09:09:00"
   },
   {
-    "name": "Triad Group",
-    "ticker": "TRD",
-    "slug": "triad-group-trd",
-    "announcement_count": 7,
-    "latest_announcement": "2026-09-18T07:01:00"
-  },
-  {
     "name": "Gledhow Investments plc",
     "ticker": "GDH",
     "slug": "gledhow-investments-gdh",
@@ -11413,13 +11448,6 @@
     "name": "Engage XR Holdings  (CDI)",
     "ticker": "EXR",
     "slug": "engage-xr-holdings-exr",
-    "announcement_count": 6,
-    "latest_announcement": "2026-09-15T07:00:00"
-  },
-  {
-    "name": "Imaging Biometrics Ltd",
-    "ticker": "IBAI",
-    "slug": "imaging-biometrics-ibai",
     "announcement_count": 6,
     "latest_announcement": "2026-09-15T07:00:00"
   },
@@ -11578,13 +11606,6 @@
     "latest_announcement": "2026-09-08T08:03:00"
   },
   {
-    "name": "PLACES FOR PEOPLE HOMES LIMITED",
-    "ticker": "61JF",
-    "slug": "places-for-people-homes-61jf",
-    "announcement_count": 6,
-    "latest_announcement": "2026-09-07T16:10:00"
-  },
-  {
     "name": "Skillcast Group",
     "ticker": "SKL",
     "slug": "skillcast-group-skl",
@@ -11702,13 +11723,6 @@
     "slug": "xtract-resources-xtr",
     "announcement_count": 8,
     "latest_announcement": "2026-08-27T07:00:00"
-  },
-  {
-    "name": "CK Infrastructure Holdings Limited (CDI)",
-    "ticker": "CKI",
-    "slug": "ck-infrastructure-holdings-cki",
-    "announcement_count": 6,
-    "latest_announcement": "2026-08-26T10:30:00"
   },
   {
     "name": "DigitalBox",
