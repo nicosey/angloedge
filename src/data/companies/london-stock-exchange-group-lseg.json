@@ -2,9 +2,34 @@
   "name": "London Stock Exchange Group",
   "ticker": "LSEG",
   "slug": "london-stock-exchange-group-lseg",
-  "announcement_count": 57,
-  "latest_announcement": "2026-11-30T12:00:00",
+  "announcement_count": 59,
+  "latest_announcement": "2026-12-01T15:45:00",
   "announcements": [
+    {
+      "timestamp": "2026-12-01T15:45:00",
+      "category": null,
+      "headline": "Total Voting Rights",
+      "url": "https://www.investegate.co.uk/announcement/rns/london-stock-exchange-group--lseg/total-voting-rights/9903389",
+      "routine_type": "Total Voting Rights",
+      "enriched": false,
+      "impact_score": null,
+      "insight": null,
+      "key_themes": null
+    },
+    {
+      "timestamp": "2026-12-01T12:48:00",
+      "category": null,
+      "headline": "Admission of Notes to Trading",
+      "url": "https://www.investegate.co.uk/announcement/rns/london-stock-exchange-group--lseg/admission-of-notes-to-trading/9902936",
+      "routine_type": null,
+      "enriched": true,
+      "impact_score": 5,
+      "insight": "Notes are admitted to trading following the tender offer results announced in November. This completes the financing step for the earlier transaction.",
+      "key_themes": [
+        "Capital raise",
+        "Corporate action"
+      ]
+    },
     {
       "timestamp": "2026-11-30T12:00:00",
       "category": null,

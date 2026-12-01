@@ -2,9 +2,34 @@
   "name": "BP",
   "ticker": "BP.",
   "slug": "bp-bp",
-  "announcement_count": 31,
-  "latest_announcement": "2026-11-17T07:00:00",
+  "announcement_count": 33,
+  "latest_announcement": "2026-12-01T11:20:00",
   "announcements": [
+    {
+      "timestamp": "2026-12-01T11:20:00",
+      "category": null,
+      "headline": "Total Voting Rights",
+      "url": "https://www.investegate.co.uk/announcement/rns/bp--bp./total-voting-rights/9902620",
+      "routine_type": "Total Voting Rights",
+      "enriched": false,
+      "impact_score": null,
+      "insight": null,
+      "key_themes": null
+    },
+    {
+      "timestamp": "2026-12-01T11:00:00",
+      "category": "Appointment",
+      "headline": "Directorate change",
+      "url": "https://www.investegate.co.uk/announcement/rns/bp--bp./directorate-change/9902550",
+      "routine_type": null,
+      "enriched": true,
+      "impact_score": 5,
+      "insight": "BP p.l.c. has announced a directorate change. This follows earlier filings regarding shareholdings and dividend dates.",
+      "key_themes": [
+        "Governance",
+        "Board Change"
+      ]
+    },
     {
       "timestamp": "2026-11-17T07:00:00",
       "category": "Appointment",

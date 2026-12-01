@@ -2,9 +2,45 @@
   "name": "Aberdeen Group plc",
   "ticker": "ABDN",
   "slug": "aberdeen-group-abdn",
-  "announcement_count": 24,
-  "latest_announcement": "2026-11-26T07:00:00",
+  "announcement_count": 27,
+  "latest_announcement": "2026-12-01T16:17:00",
   "announcements": [
+    {
+      "timestamp": "2026-12-01T16:17:00",
+      "category": null,
+      "headline": "Total Voting Rights",
+      "url": "https://www.investegate.co.uk/announcement/rns/aberdeen-group-plc--abdn/total-voting-rights/9903511",
+      "routine_type": "Total Voting Rights",
+      "enriched": false,
+      "impact_score": null,
+      "insight": null,
+      "key_themes": null
+    },
+    {
+      "timestamp": "2026-12-01T16:16:00",
+      "category": null,
+      "headline": "Issue of Shares",
+      "url": "https://www.investegate.co.uk/announcement/rns/aberdeen-group-plc--abdn/issue-of-shares-/9903510",
+      "routine_type": "Block Listing / Admission",
+      "enriched": false,
+      "impact_score": null,
+      "insight": null,
+      "key_themes": null
+    },
+    {
+      "timestamp": "2026-12-01T07:00:00",
+      "category": null,
+      "headline": "Sponsorship of Arriva Pension Schemes",
+      "url": "https://www.investegate.co.uk/announcement/rns/aberdeen-group-plc--abdn/sponsorship-of-arriva-pension-schemes/9901133",
+      "routine_type": null,
+      "enriched": true,
+      "impact_score": 5,
+      "insight": "Aberdeen Group plc announces sponsorship of Arriva Pension Schemes. This follows recent governance changes and a secondary placing in Standard Life plc.",
+      "key_themes": [
+        "Governance",
+        "Pension"
+      ]
+    },
     {
       "timestamp": "2026-11-26T07:00:00",
       "category": "Appointment",

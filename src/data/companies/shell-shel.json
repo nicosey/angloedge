@@ -2,9 +2,34 @@
   "name": "Shell",
   "ticker": "SHEL",
   "slug": "shell-shel",
-  "announcement_count": 128,
-  "latest_announcement": "2026-11-30T09:21:00",
+  "announcement_count": 130,
+  "latest_announcement": "2026-12-01T09:40:00",
   "announcements": [
+    {
+      "timestamp": "2026-12-01T09:40:00",
+      "category": null,
+      "headline": "Transaction in Own Shares",
+      "url": "https://www.investegate.co.uk/announcement/gnw/shell--shel/transaction-in-own-shares/9902339",
+      "routine_type": "Transaction in Own Shares",
+      "enriched": false,
+      "impact_score": null,
+      "insight": null,
+      "key_themes": null
+    },
+    {
+      "timestamp": "2026-12-01T09:23:00",
+      "category": null,
+      "headline": "Voting Rights and Capital",
+      "url": "https://www.investegate.co.uk/announcement/gnw/shell--shel/voting-rights-and-capital/9902306",
+      "routine_type": null,
+      "enriched": true,
+      "impact_score": 3,
+      "insight": "Voting rights updates follow the October share buyback. This reflects routine capital management rather than a strategic shift.",
+      "key_themes": [
+        "Capital",
+        "Governance"
+      ]
+    },
     {
       "timestamp": "2026-11-30T09:21:00",
       "category": null,

@@ -2,9 +2,34 @@
   "name": "National Grid",
   "ticker": "NG.",
   "slug": "national-grid-ng",
-  "announcement_count": 34,
-  "latest_announcement": "2026-11-30T07:00:00",
+  "announcement_count": 36,
+  "latest_announcement": "2026-12-01T10:07:00",
   "announcements": [
+    {
+      "timestamp": "2026-12-01T10:07:00",
+      "category": null,
+      "headline": "Total Voting Rights",
+      "url": "https://www.investegate.co.uk/announcement/rns/national-grid--ng./total-voting-rights/9902402",
+      "routine_type": "Total Voting Rights",
+      "enriched": false,
+      "impact_score": null,
+      "insight": null,
+      "key_themes": null
+    },
+    {
+      "timestamp": "2026-12-01T07:08:00",
+      "category": null,
+      "headline": "Massachusetts Gas 2026 Rate Case Order",
+      "url": "https://www.investegate.co.uk/announcement/rns/national-grid--ng./massachusetts-gas-2026-rate-case-order/9901478",
+      "routine_type": null,
+      "enriched": true,
+      "impact_score": 3,
+      "insight": "The ED3 Business Plan published in November provides context for regulatory outcomes. This order relates to Massachusetts Gas, a separate entity from National Grid.",
+      "key_themes": [
+        "Regulatory",
+        "Governance"
+      ]
+    },
     {
       "timestamp": "2026-11-30T07:00:00",
       "category": null,
