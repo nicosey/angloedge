@@ -2,9 +2,37 @@
   "name": "BlackBird",
   "ticker": "BIRD",
   "slug": "blackbird-bird",
-  "announcement_count": 13,
-  "latest_announcement": "2026-11-27T07:00:00",
+  "announcement_count": 15,
+  "latest_announcement": "2026-12-02T07:30:00",
   "announcements": [
+    {
+      "timestamp": "2026-12-02T07:30:00",
+      "category": null,
+      "headline": "Capital Access Window - Blackbird plc",
+      "url": "https://www.investegate.co.uk/announcement/rns/blackbird--bird/capital-access-window-blackbird-plc/9904598",
+      "routine_type": null,
+      "enriched": true,
+      "impact_score": 7,
+      "insight": "A Capital Access Window follows the November appointment of a new CEO and CFO. This suggests a potential capital raise to support the leadership transition.",
+      "key_themes": [
+        "Capital raise",
+        "Governance"
+      ]
+    },
+    {
+      "timestamp": "2026-12-02T07:00:00",
+      "category": null,
+      "headline": "Capital Access Window",
+      "url": "https://www.investegate.co.uk/announcement/rns/blackbird--bird/capital-access-window-/9903785",
+      "routine_type": null,
+      "enriched": true,
+      "impact_score": 5,
+      "insight": "The appointment of a non-board CFO follows the CEO and joint broker appointments. This suggests ongoing governance restructuring.",
+      "key_themes": [
+        "Governance",
+        "Management"
+      ]
+    },
     {
       "timestamp": "2026-11-27T07:00:00",
       "category": "Appointment",

@@ -2,9 +2,34 @@
   "name": "Zigup",
   "ticker": "ZIG",
   "slug": "zigup-zig",
-  "announcement_count": 13,
-  "latest_announcement": "2026-10-19T09:00:00",
+  "announcement_count": 15,
+  "latest_announcement": "2026-12-02T14:15:00",
   "announcements": [
+    {
+      "timestamp": "2026-12-02T14:15:00",
+      "category": "Dividend",
+      "headline": "Correction to Interim Dividend Record Date",
+      "url": "https://www.investegate.co.uk/announcement/rns/zigup--zig/correction-to-interim-dividend-record-date/9905638",
+      "routine_type": null,
+      "enriched": true,
+      "impact_score": 3,
+      "insight": "Zigup corrects the interim dividend record date. This follows the July annual report and October broker appointment.",
+      "key_themes": [
+        "Dividend",
+        "Corporate Action"
+      ]
+    },
+    {
+      "timestamp": "2026-12-02T08:00:00",
+      "category": null,
+      "headline": "Presentation via Investor Meet Company",
+      "url": "https://www.investegate.co.uk/announcement/rns/zigup--zig/presentation-via-investor-meet-company/9904615",
+      "routine_type": "Administrative",
+      "enriched": false,
+      "impact_score": null,
+      "insight": null,
+      "key_themes": null
+    },
     {
       "timestamp": "2026-10-19T09:00:00",
       "category": "Appointment",
