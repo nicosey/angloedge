@@ -2,9 +2,34 @@
   "name": "BH Macro Ltd. GBP Shares",
   "ticker": "BHMG",
   "slug": "bh-macro-bhmg",
-  "announcement_count": 150,
-  "latest_announcement": "2026-12-02T09:35:00",
+  "announcement_count": 152,
+  "latest_announcement": "2026-12-03T10:52:00",
   "announcements": [
+    {
+      "timestamp": "2026-12-03T10:52:00",
+      "category": null,
+      "headline": "Conversion of Securities",
+      "url": "https://www.investegate.co.uk/announcement/prn/bh-macro-ltd-gbp-shares--bhmg/conversion-of-securities/9907488",
+      "routine_type": null,
+      "enriched": true,
+      "impact_score": 3,
+      "insight": "BH Macro Ltd. converted securities following earlier filings in November. This routine capital action follows recent monthly reports and transparency updates.",
+      "key_themes": [
+        "Capital structure",
+        "Corporate actions"
+      ]
+    },
+    {
+      "timestamp": "2026-12-03T09:29:00",
+      "category": null,
+      "headline": "Transaction in Own Shares",
+      "url": "https://www.investegate.co.uk/announcement/prn/bh-macro-ltd-gbp-shares--bhmg/transaction-in-own-shares/9907239",
+      "routine_type": "Transaction in Own Shares",
+      "enriched": false,
+      "impact_score": null,
+      "insight": null,
+      "key_themes": null
+    },
     {
       "timestamp": "2026-12-02T09:35:00",
       "category": null,

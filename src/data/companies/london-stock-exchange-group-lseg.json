@@ -2,9 +2,23 @@
   "name": "London Stock Exchange Group",
   "ticker": "LSEG",
   "slug": "london-stock-exchange-group-lseg",
-  "announcement_count": 60,
-  "latest_announcement": "2026-12-02T13:45:00",
+  "announcement_count": 61,
+  "latest_announcement": "2026-12-03T09:00:00",
   "announcements": [
+    {
+      "timestamp": "2026-12-03T09:00:00",
+      "category": "Appointment",
+      "headline": "LSEG Directorate Changes",
+      "url": "https://www.investegate.co.uk/announcement/rns/london-stock-exchange-group--lseg/lseg-directorate-changes/9907217",
+      "routine_type": null,
+      "enriched": true,
+      "impact_score": 5,
+      "insight": "Directorate changes follow recent tender offer results. This governance update occurs after the admission of notes to trading.",
+      "key_themes": [
+        "Governance",
+        "Capital raise"
+      ]
+    },
     {
       "timestamp": "2026-12-02T13:45:00",
       "category": null,

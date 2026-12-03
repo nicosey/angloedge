@@ -2,9 +2,34 @@
   "name": "Tesco",
   "ticker": "TSCO",
   "slug": "tesco-tsco",
-  "announcement_count": 49,
-  "latest_announcement": "2026-12-02T07:00:00",
+  "announcement_count": 51,
+  "latest_announcement": "2026-12-03T11:00:00",
   "announcements": [
+    {
+      "timestamp": "2026-12-03T11:00:00",
+      "category": "Director Dealing",
+      "headline": "Director/PDMR Shareholding",
+      "url": "https://www.investegate.co.uk/announcement/rns/tesco--tsco/director-pdmr-shareholding/9907507",
+      "routine_type": null,
+      "enriched": true,
+      "impact_score": 3,
+      "insight": "Director shareholdings are reported alongside ongoing buybacks. This reflects routine compliance rather than strategic shifts.",
+      "key_themes": [
+        "Governance",
+        "Capital return"
+      ]
+    },
+    {
+      "timestamp": "2026-12-03T07:00:00",
+      "category": null,
+      "headline": "Transaction in Own Shares",
+      "url": "https://www.investegate.co.uk/announcement/rns/tesco--tsco/transaction-in-own-shares/9906179",
+      "routine_type": "Transaction in Own Shares",
+      "enriched": false,
+      "impact_score": null,
+      "insight": null,
+      "key_themes": null
+    },
     {
       "timestamp": "2026-12-02T07:00:00",
       "category": "Share Buyback",
