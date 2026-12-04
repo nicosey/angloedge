@@ -2,9 +2,34 @@
   "name": "British Land Company",
   "ticker": "BLND",
   "slug": "british-land-company-blnd",
-  "announcement_count": 51,
-  "latest_announcement": "2026-12-03T14:49:00",
+  "announcement_count": 53,
+  "latest_announcement": "2026-12-04T15:00:00",
   "announcements": [
+    {
+      "timestamp": "2026-12-04T15:00:00",
+      "category": null,
+      "headline": "Holding(s) in Company",
+      "url": "https://www.investegate.co.uk/announcement/rns/british-land-company--blnd/holding-s-in-company/9910503",
+      "routine_type": "Holding(s) in Company",
+      "enriched": false,
+      "impact_score": null,
+      "insight": null,
+      "key_themes": null
+    },
+    {
+      "timestamp": "2026-12-04T07:00:00",
+      "category": null,
+      "headline": "Convertible Bond Exchange Price Adjustment",
+      "url": "https://www.investegate.co.uk/announcement/rns/british-land-company--blnd/convertible-bond-exchange-price-adjustment/9908565",
+      "routine_type": null,
+      "enriched": true,
+      "impact_score": 3,
+      "insight": "The convertible bond exchange price adjustment follows the November debt issue. This modifies terms for existing holders without altering the underlying capital structure.",
+      "key_themes": [
+        "Debt",
+        "Capital management"
+      ]
+    },
     {
       "timestamp": "2026-12-03T14:49:00",
       "category": null,

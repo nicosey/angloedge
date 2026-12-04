@@ -2,9 +2,47 @@
   "name": "Schroder European Real Estate Investment Trust",
   "ticker": "SERE",
   "slug": "schroder-european-real-estate-investment-trust-sere",
-  "announcement_count": 13,
-  "latest_announcement": "2026-11-26T14:30:00",
+  "announcement_count": 16,
+  "latest_announcement": "2026-12-04T07:02:00",
   "announcements": [
+    {
+      "timestamp": "2026-12-04T07:02:00",
+      "category": "AGM/EGM",
+      "headline": "Notice of AGM",
+      "url": "https://www.investegate.co.uk/announcement/rns/schroder-european-real-estate-investment-trust--sere/notice-of-agm/9908764",
+      "routine_type": "Meeting Notices",
+      "enriched": false,
+      "impact_score": null,
+      "insight": null,
+      "key_themes": null
+    },
+    {
+      "timestamp": "2026-12-04T07:01:00",
+      "category": "Dividend",
+      "headline": "Dividend Declaration",
+      "url": "https://www.investegate.co.uk/announcement/rns/schroder-european-real-estate-investment-trust--sere/dividend-declaration/9908697",
+      "routine_type": null,
+      "enriched": true,
+      "impact_score": 3,
+      "insight": "A dividend declaration follows the December final results. This confirms the payout linked to the recently reported full year performance.",
+      "key_themes": [
+        "Dividend",
+        "Results"
+      ]
+    },
+    {
+      "timestamp": "2026-12-04T07:00:00",
+      "category": "Results",
+      "headline": "Final Results",
+      "url": "https://www.investegate.co.uk/announcement/rns/schroder-european-real-estate-investment-trust--sere/final-results/9908544",
+      "routine_type": null,
+      "enriched": true,
+      "impact_score": 5,
+      "insight": "Final results are published following the November notice. This concludes the reporting cycle initiated by the earlier meeting result and valuation updates.",
+      "key_themes": [
+        "Results"
+      ]
+    },
     {
       "timestamp": "2026-11-26T14:30:00",
       "category": "Results",

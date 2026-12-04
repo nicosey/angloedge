@@ -2,9 +2,34 @@
   "name": "South32 Limited (DI)",
   "ticker": "S32",
   "slug": "south32-s32",
-  "announcement_count": 73,
-  "latest_announcement": "2026-12-03T09:43:00",
+  "announcement_count": 75,
+  "latest_announcement": "2026-12-04T08:55:00",
   "announcements": [
+    {
+      "timestamp": "2026-12-04T08:55:00",
+      "category": null,
+      "headline": "Notification of Securities",
+      "url": "https://www.investegate.co.uk/announcement/rns/south32-limited-di---s32/notification-of-securities/9909527",
+      "routine_type": null,
+      "enriched": true,
+      "impact_score": 3,
+      "insight": "South32 Limited filed a Notification of Securities following its October director shareholding update. This routine disclosure aligns with standard post-meeting administrative updates.",
+      "key_themes": [
+        "Governance",
+        "Administrative"
+      ]
+    },
+    {
+      "timestamp": "2026-12-04T08:46:00",
+      "category": "Share Buyback",
+      "headline": "Daily Buy-Back Notification",
+      "url": "https://www.investegate.co.uk/announcement/rns/south32-limited-di---s32/daily-buy-back-notification/9909521",
+      "routine_type": "Transaction in Own Shares",
+      "enriched": false,
+      "impact_score": null,
+      "insight": null,
+      "key_themes": null
+    },
     {
       "timestamp": "2026-12-03T09:43:00",
       "category": "Share Buyback",
