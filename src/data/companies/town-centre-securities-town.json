@@ -2,9 +2,23 @@
   "name": "Town Centre Securities",
   "ticker": "TOWN",
   "slug": "town-centre-securities-town",
-  "announcement_count": 3,
-  "latest_announcement": "2026-11-24T11:10:00",
+  "announcement_count": 4,
+  "latest_announcement": "2026-12-07T11:33:00",
   "announcements": [
+    {
+      "timestamp": "2026-12-07T11:33:00",
+      "category": "Dividend",
+      "headline": "Declaration of Interim Dividend",
+      "url": "https://www.investegate.co.uk/announcement/rns/town-centre-securities--town/declaration-of-interim-dividend-/9912410",
+      "routine_type": null,
+      "enriched": true,
+      "impact_score": 3,
+      "insight": "Town Centre Securities declares an interim dividend following its final results for the year ended 30 June 2026.",
+      "key_themes": [
+        "Dividend",
+        "Results"
+      ]
+    },
     {
       "timestamp": "2026-11-24T11:10:00",
       "category": "AGM/EGM",

@@ -2,9 +2,37 @@
   "name": "SSE",
   "ticker": "SSE",
   "slug": "sse-sse",
-  "announcement_count": 36,
-  "latest_announcement": "2026-11-20T08:30:00",
+  "announcement_count": 38,
+  "latest_announcement": "2026-12-07T15:33:00",
   "announcements": [
+    {
+      "timestamp": "2026-12-07T15:33:00",
+      "category": "Director Dealing",
+      "headline": "Director/PDMR Shareholding",
+      "url": "https://www.investegate.co.uk/announcement/rns/sse--sse/director-pdmr-shareholding/9912877",
+      "routine_type": null,
+      "enriched": true,
+      "impact_score": 3,
+      "insight": "SSE reports further director shareholding activity. This follows similar filings in November, indicating ongoing insider trading compliance.",
+      "key_themes": [
+        "Governance",
+        "Director dealings"
+      ]
+    },
+    {
+      "timestamp": "2026-12-07T15:07:00",
+      "category": "Director Dealing",
+      "headline": "Director/PDMR Shareholding",
+      "url": "https://www.investegate.co.uk/announcement/rns/sse--sse/director-pdmr-shareholding/9912795",
+      "routine_type": null,
+      "enriched": true,
+      "impact_score": 3,
+      "insight": "Director shareholding details are reported. This follows a non-discretionary buyback programme announced in October.",
+      "key_themes": [
+        "Governance",
+        "Shareholder returns"
+      ]
+    },
     {
       "timestamp": "2026-11-20T08:30:00",
       "category": "Dividend",

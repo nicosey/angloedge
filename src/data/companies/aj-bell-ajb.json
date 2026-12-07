@@ -2,9 +2,34 @@
   "name": "AJ Bell",
   "ticker": "AJB",
   "slug": "aj-bell-ajb",
-  "announcement_count": 36,
-  "latest_announcement": "2026-12-01T15:00:00",
+  "announcement_count": 38,
+  "latest_announcement": "2026-12-07T16:22:00",
   "announcements": [
+    {
+      "timestamp": "2026-12-07T16:22:00",
+      "category": null,
+      "headline": "Transaction in Own Shares",
+      "url": "https://www.investegate.co.uk/announcement/rns/aj-bell--ajb/transaction-in-own-shares/9912917",
+      "routine_type": "Transaction in Own Shares",
+      "enriched": false,
+      "impact_score": null,
+      "insight": null,
+      "key_themes": null
+    },
+    {
+      "timestamp": "2026-12-07T09:25:00",
+      "category": "Director Dealing",
+      "headline": "Director/PDMR Shareholding",
+      "url": "https://www.investegate.co.uk/announcement/rns/aj-bell--ajb/director-pdmr-shareholding/9911939",
+      "routine_type": null,
+      "enriched": true,
+      "impact_score": 3,
+      "insight": "Director/PDMR Shareholding filings were issued in August and September. These updates track insider holdings following recent board changes and share admission applications.",
+      "key_themes": [
+        "Governance",
+        "Insider Dealing"
+      ]
+    },
     {
       "timestamp": "2026-12-01T15:00:00",
       "category": null,

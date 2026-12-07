@@ -2,9 +2,45 @@
   "name": "British American Tobacco",
   "ticker": "BATS",
   "slug": "british-american-tobacco-bats",
-  "announcement_count": 91,
-  "latest_announcement": "2026-12-03T11:00:00",
+  "announcement_count": 94,
+  "latest_announcement": "2026-12-07T15:00:00",
   "announcements": [
+    {
+      "timestamp": "2026-12-07T15:00:00",
+      "category": null,
+      "headline": "Holding(s) in Company",
+      "url": "https://www.investegate.co.uk/announcement/rns/british-american-tobacco--bats/holding-s-in-company/9912779",
+      "routine_type": "Holding(s) in Company",
+      "enriched": false,
+      "impact_score": null,
+      "insight": null,
+      "key_themes": null
+    },
+    {
+      "timestamp": "2026-12-07T14:05:00",
+      "category": "Director Dealing",
+      "headline": "Director/PDMR Shareholding",
+      "url": "https://www.investegate.co.uk/announcement/rns/british-american-tobacco--bats/director-pdmr-shareholding/9912686",
+      "routine_type": null,
+      "enriched": true,
+      "impact_score": 3,
+      "insight": "Director/PDMR Shareholding filings are routine regulatory disclosures. They reflect individual transactions rather than corporate strategy or performance.",
+      "key_themes": [
+        "Governance",
+        "Director Dealings"
+      ]
+    },
+    {
+      "timestamp": "2026-12-07T12:00:00",
+      "category": null,
+      "headline": "Transaction in Own Shares",
+      "url": "https://www.investegate.co.uk/announcement/rns/british-american-tobacco--bats/transaction-in-own-shares/9912477",
+      "routine_type": "Transaction in Own Shares",
+      "enriched": false,
+      "impact_score": null,
+      "insight": null,
+      "key_themes": null
+    },
     {
       "timestamp": "2026-12-03T11:00:00",
       "category": "Director Dealing",

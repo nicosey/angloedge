@@ -2,9 +2,23 @@
   "name": "Aquis Stock Exchange",
   "ticker": "AQSE",
   "slug": "aquis-stock-exchange-aqse",
-  "announcement_count": 16,
-  "latest_announcement": "2026-10-30T15:21:00",
+  "announcement_count": 17,
+  "latest_announcement": "2026-12-07T12:15:00",
   "announcements": [
+    {
+      "timestamp": "2026-12-07T12:15:00",
+      "category": null,
+      "headline": "Restoration to trading",
+      "url": "https://www.investegate.co.uk/announcement/eqs/aquis-stock-exchange--aqse/restoration-to-trading/9912600",
+      "routine_type": null,
+      "enriched": true,
+      "impact_score": 9,
+      "insight": "Trading resumes after suspension and withdrawal. A disciplinary decision notice was issued in October, indicating prior regulatory issues.",
+      "key_themes": [
+        "Regulatory",
+        "Governance"
+      ]
+    },
     {
       "timestamp": "2026-10-30T15:21:00",
       "category": null,
