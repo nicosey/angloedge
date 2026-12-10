@@ -2,9 +2,23 @@
   "name": "Fintel",
   "ticker": "FNTL",
   "slug": "fintel-fntl",
-  "announcement_count": 4,
-  "latest_announcement": "2026-11-04T12:00:00",
+  "announcement_count": 5,
+  "latest_announcement": "2026-12-10T16:05:00",
   "announcements": [
+    {
+      "timestamp": "2026-12-10T16:05:00",
+      "category": "Director Dealing",
+      "headline": "Director / PDMR Dealing",
+      "url": "https://www.investegate.co.uk/announcement/rns/fintel--fntl/director-pdmr-dealing/9920034",
+      "routine_type": null,
+      "enriched": true,
+      "impact_score": 3,
+      "insight": "Director dealings are recorded. This follows a recent contract win in November.",
+      "key_themes": [
+        "Governance",
+        "Contract"
+      ]
+    },
     {
       "timestamp": "2026-11-04T12:00:00",
       "category": null,

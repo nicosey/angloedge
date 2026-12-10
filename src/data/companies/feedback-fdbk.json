@@ -2,9 +2,37 @@
   "name": "Feedback",
   "ticker": "FDBK",
   "slug": "feedback-fdbk",
-  "announcement_count": 3,
-  "latest_announcement": "2026-11-30T15:40:00",
+  "announcement_count": 5,
+  "latest_announcement": "2026-12-10T14:00:00",
   "announcements": [
+    {
+      "timestamp": "2026-12-10T14:00:00",
+      "category": "Placing",
+      "headline": "Capital Access Window and Proposed Fundraise",
+      "url": "https://www.investegate.co.uk/announcement/rns/feedback--fdbk/capital-access-window-and-proposed-fundraise-/9919784",
+      "routine_type": null,
+      "enriched": true,
+      "impact_score": 7,
+      "insight": "The proposed fundraise follows the November AGM results. This capital raising activity represents a significant corporate action for shareholders.",
+      "key_themes": [
+        "Capital raise",
+        "Corporate action"
+      ]
+    },
+    {
+      "timestamp": "2026-12-10T14:00:00",
+      "category": null,
+      "headline": "Capital Access Window - Feedback PLC",
+      "url": "https://www.investegate.co.uk/announcement/rns/feedback--fdbk/capital-access-window-feedback-plc/9919783",
+      "routine_type": null,
+      "enriched": true,
+      "impact_score": 3,
+      "insight": "The announcement follows the AGM results. It likely relates to routine governance matters.",
+      "key_themes": [
+        "Governance",
+        "Administrative"
+      ]
+    },
     {
       "timestamp": "2026-11-30T15:40:00",
       "category": "AGM/EGM",

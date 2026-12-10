@@ -2,9 +2,34 @@
   "name": "PCI-PAL",
   "ticker": "PCIP",
   "slug": "pci-pal-pcip",
-  "announcement_count": 12,
-  "latest_announcement": "2026-11-30T12:05:00",
+  "announcement_count": 14,
+  "latest_announcement": "2026-12-10T10:00:00",
   "announcements": [
+    {
+      "timestamp": "2026-12-10T10:00:00",
+      "category": null,
+      "headline": "Issue of Equity and Total Voting Rights",
+      "url": "https://www.investegate.co.uk/announcement/rns/pci-pal--pcip/issue-of-equity-and-total-voting-rights/9919104",
+      "routine_type": "Total Voting Rights",
+      "enriched": false,
+      "impact_score": null,
+      "insight": null,
+      "key_themes": null
+    },
+    {
+      "timestamp": "2026-12-10T07:00:00",
+      "category": "Appointment",
+      "headline": "Board Changes",
+      "url": "https://www.investegate.co.uk/announcement/rns/pci-pal--pcip/board-changes/9917882",
+      "routine_type": null,
+      "enriched": true,
+      "impact_score": 5,
+      "insight": "Board changes follow the November CFO appointment. This governance update aligns with recent annual reporting activities.",
+      "key_themes": [
+        "Governance",
+        "Board change"
+      ]
+    },
     {
       "timestamp": "2026-11-30T12:05:00",
       "category": "Director Dealing",

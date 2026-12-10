@@ -2,9 +2,34 @@
   "name": "Achilles Investment Company Limited",
   "ticker": "AIC",
   "slug": "achilles-investment-company-aic",
-  "announcement_count": 20,
-  "latest_announcement": "2026-12-03T15:21:00",
+  "announcement_count": 22,
+  "latest_announcement": "2026-12-10T15:16:00",
   "announcements": [
+    {
+      "timestamp": "2026-12-10T15:16:00",
+      "category": "AGM/EGM",
+      "headline": "Result of AGM",
+      "url": "https://www.investegate.co.uk/announcement/rns/achilles-investment-company-limited--aic/result-of-agm/9919934",
+      "routine_type": null,
+      "enriched": true,
+      "impact_score": 3,
+      "insight": "The AGM results confirm shareholder approval of routine matters. This follows the October annual report and recent directorate changes.",
+      "key_themes": [
+        "Governance",
+        "Results"
+      ]
+    },
+    {
+      "timestamp": "2026-12-10T10:32:00",
+      "category": null,
+      "headline": "Transaction in Own Shares",
+      "url": "https://www.investegate.co.uk/announcement/rns/achilles-investment-company-limited--aic/transaction-in-own-shares/9919247",
+      "routine_type": "Transaction in Own Shares",
+      "enriched": false,
+      "impact_score": null,
+      "insight": null,
+      "key_themes": null
+    },
     {
       "timestamp": "2026-12-03T15:21:00",
       "category": null,

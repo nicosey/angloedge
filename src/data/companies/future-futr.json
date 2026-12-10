@@ -2,9 +2,34 @@
   "name": "Future",
   "ticker": "FUTR",
   "slug": "future-futr",
-  "announcement_count": 33,
-  "latest_announcement": "2026-12-04T07:00:00",
+  "announcement_count": 35,
+  "latest_announcement": "2026-12-10T14:51:00",
   "announcements": [
+    {
+      "timestamp": "2026-12-10T14:51:00",
+      "category": null,
+      "headline": "Holding(s) in Company",
+      "url": "https://www.investegate.co.uk/announcement/rns/future--futr/holding-s-in-company/9919877",
+      "routine_type": "Holding(s) in Company",
+      "enriched": false,
+      "impact_score": null,
+      "insight": null,
+      "key_themes": null
+    },
+    {
+      "timestamp": "2026-12-10T14:47:00",
+      "category": "AGM/EGM",
+      "headline": "Annual Report & Accounts & Notice of AGM",
+      "url": "https://www.investegate.co.uk/announcement/rns/future--futr/annual-report-accounts-notice-of-agm/9919869",
+      "routine_type": null,
+      "enriched": true,
+      "impact_score": 3,
+      "insight": "The AGM notice follows the November media response and December asset sale. Shareholders will vote on routine matters at the upcoming meeting.",
+      "key_themes": [
+        "Governance",
+        "AGM"
+      ]
+    },
     {
       "timestamp": "2026-12-04T07:00:00",
       "category": "Director Dealing",

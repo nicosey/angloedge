@@ -2,9 +2,48 @@
   "name": "IG Group Holdings",
   "ticker": "IGG",
   "slug": "ig-group-holdings-igg",
-  "announcement_count": 49,
-  "latest_announcement": "2026-12-09T15:00:00",
+  "announcement_count": 52,
+  "latest_announcement": "2026-12-10T14:15:00",
   "announcements": [
+    {
+      "timestamp": "2026-12-10T14:15:00",
+      "category": "Director Dealing",
+      "headline": "Director/PDMR Shareholding",
+      "url": "https://www.investegate.co.uk/announcement/rns/ig-group-holdings--igg/director-pdmr-shareholding/9919806",
+      "routine_type": null,
+      "enriched": true,
+      "impact_score": 3,
+      "insight": "Director shareholding details follow the December acquisition completion. This routine filing reflects standard post-deal governance rather than strategic shifts.",
+      "key_themes": [
+        "Governance",
+        "M&A"
+      ]
+    },
+    {
+      "timestamp": "2026-12-10T08:52:00",
+      "category": "Director Dealing",
+      "headline": "Director/PDMR Shareholding",
+      "url": "https://www.investegate.co.uk/announcement/rns/ig-group-holdings--igg/director-pdmr-shareholding/9919011",
+      "routine_type": null,
+      "enriched": true,
+      "impact_score": 3,
+      "insight": "Director shareholding details are reported. This follows the completion of the Underdog acquisition in December.",
+      "key_themes": [
+        "Governance",
+        "M&A"
+      ]
+    },
+    {
+      "timestamp": "2026-12-10T08:15:00",
+      "category": null,
+      "headline": "Admission of Ordinary Shares & Total Voting Rights",
+      "url": "https://www.investegate.co.uk/announcement/rns/ig-group-holdings--igg/admission-of-ordinary-shares-total-voting-rights/9918962",
+      "routine_type": "Total Voting Rights",
+      "enriched": false,
+      "impact_score": null,
+      "insight": null,
+      "key_themes": null
+    },
     {
       "timestamp": "2026-12-09T15:00:00",
       "category": "Acquisition",

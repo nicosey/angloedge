@@ -2,9 +2,34 @@
   "name": "SSP Group",
   "ticker": "SSPG",
   "slug": "ssp-group-sspg",
-  "announcement_count": 32,
-  "latest_announcement": "2026-12-09T11:01:00",
+  "announcement_count": 34,
+  "latest_announcement": "2026-12-10T12:58:00",
   "announcements": [
+    {
+      "timestamp": "2026-12-10T12:58:00",
+      "category": "Director Dealing",
+      "headline": "Director/PDMR Shareholding",
+      "url": "https://www.investegate.co.uk/announcement/rns/ssp-group--sspg/director-pdmr-shareholding/9919611",
+      "routine_type": null,
+      "enriched": true,
+      "impact_score": 3,
+      "insight": "Director/PDMR Shareholding filings record individual transactions. These are routine governance updates unrelated to the earlier results or buyback announcements.",
+      "key_themes": [
+        "Governance",
+        "Director dealings"
+      ]
+    },
+    {
+      "timestamp": "2026-12-10T12:51:00",
+      "category": null,
+      "headline": "TR1 Notification of major interest in shares",
+      "url": "https://www.investegate.co.uk/announcement/rns/ssp-group--sspg/tr1-notification-of-major-interest-in-shares/9919603",
+      "routine_type": "Holding(s) in Company",
+      "enriched": false,
+      "impact_score": null,
+      "insight": null,
+      "key_themes": null
+    },
     {
       "timestamp": "2026-12-09T11:01:00",
       "category": null,
