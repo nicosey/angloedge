@@ -2,9 +2,23 @@
   "name": "London Stock Exchange Group",
   "ticker": "LSEG",
   "slug": "london-stock-exchange-group-lseg",
-  "announcement_count": 64,
-  "latest_announcement": "2026-12-09T07:00:00",
+  "announcement_count": 65,
+  "latest_announcement": "2026-12-11T12:00:00",
   "announcements": [
+    {
+      "timestamp": "2026-12-11T12:00:00",
+      "category": "Director Dealing",
+      "headline": "Director/PDMR Shareholding",
+      "url": "https://www.investegate.co.uk/announcement/rns/london-stock-exchange-group--lseg/director-pdmr-shareholding/9921902",
+      "routine_type": null,
+      "enriched": true,
+      "impact_score": 3,
+      "insight": "Director dealings are routine governance events unrelated to the recent tender offer results or board changes. No strategic implications for shareholders are indicated.",
+      "key_themes": [
+        "Governance",
+        "Director Dealing"
+      ]
+    },
     {
       "timestamp": "2026-12-09T07:00:00",
       "category": null,
