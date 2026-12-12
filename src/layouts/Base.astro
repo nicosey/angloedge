@@ -8,9 +8,11 @@ export interface Props {
   description?: string;
   image?: string;
   url?: string;
+  /** Daily content: reload when a visitor returns to a tab loaded a while ago. */
+  refreshWhenStale?: boolean;
 }
 
-const { title = 'AngloEdge', description = 'Intelligence for UK capital markets', image = '/og-image.png', url = Astro.url.href } = Astro.props;
+const { title = 'AngloEdge', description = 'Intelligence for UK capital markets', image = '/og-image.png', url = Astro.url.href, refreshWhenStale = false } = Astro.props;
 const absoluteImage = image.startsWith('http') ? image : `https://angloedge.com${image}`;
 ---
 
@@ -54,7 +56,7 @@ const absoluteImage = image.startsWith('http') ? image : `https://angloedge.com$
 
     <ViewTransitions />
   </head>
-  <body class="bg-white text-gray-900">
+  <body class="bg-white text-gray-900" data-refresh-when-stale={refreshWhenStale ? '' : undefined}>
     <header class="sticky top-0 z-40 border-b border-gray-200 bg-white/95 backdrop-blur-sm">
       <nav class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
         <a href="/" class="flex shrink-0 items-center gap-2">
@@ -91,6 +93,40 @@ const absoluteImage = image.startsWith('http') ? image : `https://angloedge.com$
 
     <script>
       document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+
+    <script>
+      // Browsers don't reload a tab when you switch back to it, so a tab left open
+      // for days keeps showing an old briefing. Runs once per full page load;
+      // astro:page-load also fires after each in-site navigation, which fetches fresh HTML.
+      const STALE_AFTER_MS = 30 * 60 * 1000;
+      let loadedAt = Date.now();
+      let checking = false;
+
+      async function refreshIfStale() {
+        if (checking || document.visibilityState !== 'visible') return;
+        if (!document.body.hasAttribute('data-refresh-when-stale')) return;
+        if (Date.now() - loadedAt < STALE_AFTER_MS) return;
+        // Don't throw away a search someone has typed.
+        if ([...document.querySelectorAll('input')].some((i) => i.type !== 'checkbox' && i.value)) return;
+        checking = true;
+        const path = location.pathname;
+        try {
+          // Only reload if the site is reachable: no error page when waking up offline.
+          const res = await fetch(path, { method: 'HEAD', cache: 'no-store' });
+          if (res.ok && location.pathname === path) location.reload();
+        } catch {
+          // Offline: the next return to the tab tries again.
+        } finally {
+          checking = false;
+        }
+      }
+
+      document.addEventListener('astro:page-load', () => { loadedAt = Date.now(); });
+      document.addEventListener('visibilitychange', refreshIfStale);
+      window.addEventListener('focus', refreshIfStale);
+      window.addEventListener('online', refreshIfStale);
+      window.addEventListener('pageshow', (e) => { if (e.persisted) refreshIfStale(); });
     </script>
 
 
