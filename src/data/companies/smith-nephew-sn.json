@@ -2,9 +2,34 @@
   "name": "Smith & Nephew",
   "ticker": "SN.",
   "slug": "smith-nephew-sn",
-  "announcement_count": 69,
-  "latest_announcement": "2026-12-09T08:29:00",
+  "announcement_count": 71,
+  "latest_announcement": "2026-12-14T09:50:00",
   "announcements": [
+    {
+      "timestamp": "2026-12-14T09:50:00",
+      "category": "Director Dealing",
+      "headline": "Director/PDMR Shareholding",
+      "url": "https://www.investegate.co.uk/announcement/rns/smith-nephew--sn./director-pdmr-shareholding/9923858",
+      "routine_type": null,
+      "enriched": true,
+      "impact_score": 3,
+      "insight": "Director shareholdings are reported following recent executive appointments. This reflects standard governance compliance rather than a strategic shift.",
+      "key_themes": [
+        "Governance",
+        "Executive Changes"
+      ]
+    },
+    {
+      "timestamp": "2026-12-14T09:01:00",
+      "category": null,
+      "headline": "Transaction in Own Shares",
+      "url": "https://www.investegate.co.uk/announcement/rns/smith-nephew--sn./transaction-in-own-shares/9923677",
+      "routine_type": "Transaction in Own Shares",
+      "enriched": false,
+      "impact_score": null,
+      "insight": null,
+      "key_themes": null
+    },
     {
       "timestamp": "2026-12-09T08:29:00",
       "category": null,

@@ -2,9 +2,34 @@
   "name": "Forterra",
   "ticker": "FORT",
   "slug": "forterra-fort",
-  "announcement_count": 51,
-  "latest_announcement": "2026-12-03T15:25:00",
+  "announcement_count": 53,
+  "latest_announcement": "2026-12-14T13:41:00",
   "announcements": [
+    {
+      "timestamp": "2026-12-14T13:41:00",
+      "category": null,
+      "headline": "Transaction in Own Shares",
+      "url": "https://www.investegate.co.uk/announcement/rns/forterra--fort/transaction-in-own-shares/9924492",
+      "routine_type": "Transaction in Own Shares",
+      "enriched": false,
+      "impact_score": null,
+      "insight": null,
+      "key_themes": null
+    },
+    {
+      "timestamp": "2026-12-14T11:08:00",
+      "category": "Appointment",
+      "headline": "Board change",
+      "url": "https://www.investegate.co.uk/announcement/rns/forterra--fort/board-change/9924051",
+      "routine_type": null,
+      "enriched": true,
+      "impact_score": 5,
+      "insight": "Forterra announces a board change. This follows an earlier CFO appointment in July and recent director shareholding updates.",
+      "key_themes": [
+        "Governance",
+        "Board change"
+      ]
+    },
     {
       "timestamp": "2026-12-03T15:25:00",
       "category": null,

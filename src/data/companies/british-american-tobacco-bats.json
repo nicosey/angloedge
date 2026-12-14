@@ -2,9 +2,45 @@
   "name": "British American Tobacco",
   "ticker": "BATS",
   "slug": "british-american-tobacco-bats",
-  "announcement_count": 97,
-  "latest_announcement": "2026-12-09T07:00:00",
+  "announcement_count": 100,
+  "latest_announcement": "2026-12-14T15:00:00",
   "announcements": [
+    {
+      "timestamp": "2026-12-14T15:00:00",
+      "category": null,
+      "headline": "Holding(s) in Company",
+      "url": "https://www.investegate.co.uk/announcement/rns/british-american-tobacco--bats/holding-s-in-company/9924667",
+      "routine_type": "Holding(s) in Company",
+      "enriched": false,
+      "impact_score": null,
+      "insight": null,
+      "key_themes": null
+    },
+    {
+      "timestamp": "2026-12-14T12:00:00",
+      "category": null,
+      "headline": "Transaction in Own Shares",
+      "url": "https://www.investegate.co.uk/announcement/rns/british-american-tobacco--bats/transaction-in-own-shares/9924226",
+      "routine_type": "Transaction in Own Shares",
+      "enriched": false,
+      "impact_score": null,
+      "insight": null,
+      "key_themes": null
+    },
+    {
+      "timestamp": "2026-12-14T07:00:00",
+      "category": "Dividend",
+      "headline": "Branch Register: Dividend Finalisation Information",
+      "url": "https://www.investegate.co.uk/announcement/rns/british-american-tobacco--bats/branch-register-dividend-finalisation-information/9922654",
+      "routine_type": null,
+      "enriched": true,
+      "impact_score": 3,
+      "insight": "The dividend finalisation follows the earlier buyback programme announced in December. This confirms the settlement of the declared distribution.",
+      "key_themes": [
+        "Dividend",
+        "Capital return"
+      ]
+    },
     {
       "timestamp": "2026-12-09T07:00:00",
       "category": "Share Buyback",

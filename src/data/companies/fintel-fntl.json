@@ -2,9 +2,23 @@
   "name": "Fintel",
   "ticker": "FNTL",
   "slug": "fintel-fntl",
-  "announcement_count": 5,
-  "latest_announcement": "2026-12-10T16:05:00",
+  "announcement_count": 6,
+  "latest_announcement": "2026-12-14T07:00:00",
   "announcements": [
+    {
+      "timestamp": "2026-12-14T07:00:00",
+      "category": "Appointment",
+      "headline": "Directorate Change",
+      "url": "https://www.investegate.co.uk/announcement/rns/fintel--fntl/directorate-change/9922800",
+      "routine_type": null,
+      "enriched": true,
+      "impact_score": 5,
+      "insight": "Fintel announces a directorate change. This follows a recent contract win and director dealing activity.",
+      "key_themes": [
+        "Governance",
+        "Corporate Action"
+      ]
+    },
     {
       "timestamp": "2026-12-10T16:05:00",
       "category": "Director Dealing",
