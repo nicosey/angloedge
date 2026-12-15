@@ -2,9 +2,34 @@
   "name": "Prudential",
   "ticker": "PRU",
   "slug": "prudential-pru",
-  "announcement_count": 52,
-  "latest_announcement": "2026-12-14T10:27:00",
+  "announcement_count": 54,
+  "latest_announcement": "2026-12-15T09:24:00",
   "announcements": [
+    {
+      "timestamp": "2026-12-15T09:24:00",
+      "category": null,
+      "headline": "Transaction in Own Shares",
+      "url": "https://www.investegate.co.uk/announcement/rns/prudential--pru/transaction-in-own-shares/9926393",
+      "routine_type": "Transaction in Own Shares",
+      "enriched": false,
+      "impact_score": null,
+      "insight": null,
+      "key_themes": null
+    },
+    {
+      "timestamp": "2026-12-15T07:05:00",
+      "category": "Share Buyback",
+      "headline": "Completion of share buyback programme",
+      "url": "https://www.investegate.co.uk/announcement/rns/prudential--pru/completion-of-share-buyback-programme/9925530",
+      "routine_type": null,
+      "enriched": true,
+      "impact_score": 3,
+      "insight": "The share buyback programme has concluded. This follows earlier director dealings and dividend announcements in October.",
+      "key_themes": [
+        "Capital return",
+        "Governance"
+      ]
+    },
     {
       "timestamp": "2026-12-14T10:27:00",
       "category": "Director Dealing",

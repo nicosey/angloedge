@@ -2,9 +2,34 @@
   "name": "Kingfisher",
   "ticker": "KGF",
   "slug": "kingfisher-kgf",
-  "announcement_count": 40,
-  "latest_announcement": "2026-12-04T16:10:00",
+  "announcement_count": 42,
+  "latest_announcement": "2026-12-15T16:00:00",
   "announcements": [
+    {
+      "timestamp": "2026-12-15T16:00:00",
+      "category": null,
+      "headline": "Holding(s) in Company",
+      "url": "https://www.investegate.co.uk/announcement/rns/kingfisher--kgf/holding-s-in-company/9927453",
+      "routine_type": "Holding(s) in Company",
+      "enriched": false,
+      "impact_score": null,
+      "insight": null,
+      "key_themes": null
+    },
+    {
+      "timestamp": "2026-12-15T15:30:00",
+      "category": "Director Dealing",
+      "headline": "Director/PDMR Shareholding",
+      "url": "https://www.investegate.co.uk/announcement/rns/kingfisher--kgf/director-pdmr-shareholding/9927429",
+      "routine_type": null,
+      "enriched": true,
+      "impact_score": 3,
+      "insight": "Director shareholdings are reported following a new CEO appointment. These routine filings reflect standard governance compliance rather than strategic shifts.",
+      "key_themes": [
+        "Governance",
+        "Executive Change"
+      ]
+    },
     {
       "timestamp": "2026-12-04T16:10:00",
       "category": null,

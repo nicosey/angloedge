@@ -2,9 +2,34 @@
   "name": "Time Finance",
   "ticker": "TIME",
   "slug": "time-finance-time",
-  "announcement_count": 9,
-  "latest_announcement": "2026-12-10T16:07:00",
+  "announcement_count": 11,
+  "latest_announcement": "2026-12-15T07:45:00",
   "announcements": [
+    {
+      "timestamp": "2026-12-15T07:45:00",
+      "category": null,
+      "headline": "Disclosure Table",
+      "url": "https://www.investegate.co.uk/announcement/rns/time-finance--time/disclosure-table/9926076",
+      "routine_type": "Disclosure Table",
+      "enriched": false,
+      "impact_score": null,
+      "insight": null,
+      "key_themes": null
+    },
+    {
+      "timestamp": "2026-12-15T07:30:00",
+      "category": null,
+      "headline": "Suspension - Time Finance PLC",
+      "url": "https://www.investegate.co.uk/announcement/rns/time-finance--time/suspension-time-finance-plc/9926064",
+      "routine_type": null,
+      "enriched": true,
+      "impact_score": 9,
+      "insight": "Shares are suspended following the court sanction of the scheme in December. This halts trading as the recommended cash acquisition process concludes.",
+      "key_themes": [
+        "M&A",
+        "Suspension"
+      ]
+    },
     {
       "timestamp": "2026-12-10T16:07:00",
       "category": null,
