@@ -2,9 +2,34 @@
   "name": "Compass Group",
   "ticker": "CPG",
   "slug": "compass-group-cpg",
-  "announcement_count": 9,
-  "latest_announcement": "2026-12-09T16:15:00",
+  "announcement_count": 11,
+  "latest_announcement": "2026-12-16T15:20:00",
   "announcements": [
+    {
+      "timestamp": "2026-12-16T15:20:00",
+      "category": null,
+      "headline": "Transaction in Own Shares",
+      "url": "https://www.investegate.co.uk/announcement/rns/compass-group--cpg/transaction-in-own-shares/9929739",
+      "routine_type": "Transaction in Own Shares",
+      "enriched": false,
+      "impact_score": null,
+      "insight": null,
+      "key_themes": null
+    },
+    {
+      "timestamp": "2026-12-16T13:15:00",
+      "category": "AGM/EGM",
+      "headline": "Annual Report 2026 and Notice of AGM 2027",
+      "url": "https://www.investegate.co.uk/announcement/rns/compass-group--cpg/annual-report-2026-and-notice-of-agm-2027-/9929527",
+      "routine_type": null,
+      "enriched": true,
+      "impact_score": 3,
+      "insight": "The annual report and AGM notice follow the November share buyback. This confirms the completion of that capital return process.",
+      "key_themes": [
+        "Governance",
+        "Capital return"
+      ]
+    },
     {
       "timestamp": "2026-12-09T16:15:00",
       "category": null,

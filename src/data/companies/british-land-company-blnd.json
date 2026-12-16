@@ -2,9 +2,34 @@
   "name": "British Land Company",
   "ticker": "BLND",
   "slug": "british-land-company-blnd",
-  "announcement_count": 56,
-  "latest_announcement": "2026-12-14T13:27:00",
+  "announcement_count": 58,
+  "latest_announcement": "2026-12-16T14:29:00",
   "announcements": [
+    {
+      "timestamp": "2026-12-16T14:29:00",
+      "category": null,
+      "headline": "Holding(s) in Company",
+      "url": "https://www.investegate.co.uk/announcement/rns/british-land-company--blnd/holding-s-in-company/9929639",
+      "routine_type": "Holding(s) in Company",
+      "enriched": false,
+      "impact_score": null,
+      "insight": null,
+      "key_themes": null
+    },
+    {
+      "timestamp": "2026-12-16T09:24:00",
+      "category": "Director Dealing",
+      "headline": "Director/PDMR Shareholding",
+      "url": "https://www.investegate.co.uk/announcement/rns/british-land-company--blnd/director-pdmr-shareholding/9928928",
+      "routine_type": null,
+      "enriched": true,
+      "impact_score": 3,
+      "insight": "Director shareholding updates were issued in July and November. These filings record individual transactions rather than strategic shifts.",
+      "key_themes": [
+        "Governance",
+        "Director dealings"
+      ]
+    },
     {
       "timestamp": "2026-12-14T13:27:00",
       "category": null,
