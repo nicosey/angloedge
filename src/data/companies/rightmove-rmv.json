@@ -2,9 +2,34 @@
   "name": "Rightmove",
   "ticker": "RMV",
   "slug": "rightmove-rmv",
-  "announcement_count": 98,
-  "latest_announcement": "2026-12-16T09:59:00",
+  "announcement_count": 100,
+  "latest_announcement": "2026-12-17T16:30:00",
   "announcements": [
+    {
+      "timestamp": "2026-12-17T16:30:00",
+      "category": null,
+      "headline": "Holding(s) in Company",
+      "url": "https://www.investegate.co.uk/announcement/prn/rightmove--rmv/holding-s-in-company/9932229",
+      "routine_type": "Holding(s) in Company",
+      "enriched": false,
+      "impact_score": null,
+      "insight": null,
+      "key_themes": null
+    },
+    {
+      "timestamp": "2026-12-17T10:00:00",
+      "category": "Appointment",
+      "headline": "Directorate change",
+      "url": "https://www.investegate.co.uk/announcement/prn/rightmove--rmv/directorate-change/9931344",
+      "routine_type": null,
+      "enriched": true,
+      "impact_score": 5,
+      "insight": "A board change occurs. This follows recent trading updates and share buyback statements.",
+      "key_themes": [
+        "Governance",
+        "Board Change"
+      ]
+    },
     {
       "timestamp": "2026-12-16T09:59:00",
       "category": "Share Buyback",
