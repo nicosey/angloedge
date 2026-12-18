@@ -2,9 +2,34 @@
   "name": "Yellow Cake",
   "ticker": "YCA",
   "slug": "yellow-cake-yca",
-  "announcement_count": 22,
-  "latest_announcement": "2026-12-08T12:30:00",
+  "announcement_count": 24,
+  "latest_announcement": "2026-12-18T07:45:00",
   "announcements": [
+    {
+      "timestamp": "2026-12-18T07:45:00",
+      "category": null,
+      "headline": "Disclosure Table",
+      "url": "https://www.investegate.co.uk/announcement/rns/yellow-cake--yca/disclosure-table/9933323",
+      "routine_type": "Disclosure Table",
+      "enriched": false,
+      "impact_score": null,
+      "insight": null,
+      "key_themes": null
+    },
+    {
+      "timestamp": "2026-12-18T07:00:00",
+      "category": null,
+      "headline": "Possible Combination with SPUT",
+      "url": "https://www.investegate.co.uk/announcement/rns/yellow-cake--yca/possible-combination-with-sput/9932574",
+      "routine_type": null,
+      "enriched": true,
+      "impact_score": 7,
+      "insight": "Yellow Cake is considering a combination with SPUT. This follows recent operational updates and uranium deliveries.",
+      "key_themes": [
+        "M&A",
+        "Strategic review"
+      ]
+    },
     {
       "timestamp": "2026-12-08T12:30:00",
       "category": null,

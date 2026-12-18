@@ -2,9 +2,37 @@
   "name": "Smiths News",
   "ticker": "SNWS",
   "slug": "smiths-news-snws",
-  "announcement_count": 9,
-  "latest_announcement": "2026-12-16T15:44:00",
+  "announcement_count": 11,
+  "latest_announcement": "2026-12-18T15:31:00",
   "announcements": [
+    {
+      "timestamp": "2026-12-18T15:31:00",
+      "category": "Dividend",
+      "headline": "Dividend Update",
+      "url": "https://www.investegate.co.uk/announcement/rns/smiths-news--snws/dividend-update/9934696",
+      "routine_type": null,
+      "enriched": true,
+      "impact_score": 3,
+      "insight": "Smiths News issued a dividend update following its annual financial report in December. This follows earlier results and contract wins.",
+      "key_themes": [
+        "Dividend",
+        "Results"
+      ]
+    },
+    {
+      "timestamp": "2026-12-18T15:30:00",
+      "category": null,
+      "headline": "Deposit Return Scheme contract win",
+      "url": "https://www.investegate.co.uk/announcement/rns/smiths-news--snws/deposit-return-scheme-contract-win/9934691",
+      "routine_type": null,
+      "enriched": true,
+      "impact_score": 5,
+      "insight": "Smiths News secured a Deposit Return Scheme contract. This follows earlier national contract wins in July and October.",
+      "key_themes": [
+        "Contract win",
+        "Business update"
+      ]
+    },
     {
       "timestamp": "2026-12-16T15:44:00",
       "category": "Results",

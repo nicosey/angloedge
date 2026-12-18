@@ -2,9 +2,23 @@
   "name": "IP Group",
   "ticker": "IPO",
   "slug": "ip-group-ipo",
-  "announcement_count": 30,
-  "latest_announcement": "2026-12-09T07:00:00",
+  "announcement_count": 31,
+  "latest_announcement": "2026-12-18T14:59:00",
   "announcements": [
+    {
+      "timestamp": "2026-12-18T14:59:00",
+      "category": "AGM/EGM",
+      "headline": "AGM update statement",
+      "url": "https://www.investegate.co.uk/announcement/rns/ip-group--ipo/agm-update-statement/9934580",
+      "routine_type": null,
+      "enriched": true,
+      "impact_score": 3,
+      "insight": "The AGM update follows recent portfolio gains. This confirms ongoing governance activities for IP Group.",
+      "key_themes": [
+        "Governance",
+        "AGM"
+      ]
+    },
     {
       "timestamp": "2026-12-09T07:00:00",
       "category": "Results",
