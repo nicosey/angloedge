@@ -1,10 +1,353 @@
 [
   {
+    "name": "France Telecom SA ADR",
+    "ticker": "0OQV",
+    "slug": "france-telecom-0oqv",
+    "announcement_count": 4,
+    "latest_announcement": "2026-12-19T07:59:00"
+  },
+  {
+    "name": "Gran Tierra Energy Inc. (CDI)",
+    "ticker": "GTE",
+    "slug": "gran-tierra-energy-gte",
+    "announcement_count": 15,
+    "latest_announcement": "2026-12-18T21:30:00"
+  },
+  {
+    "name": "Serco Group",
+    "ticker": "SRP",
+    "slug": "serco-group-srp",
+    "announcement_count": 39,
+    "latest_announcement": "2026-12-18T18:29:00"
+  },
+  {
+    "name": "Bluebird Merchant Ventures (DI)",
+    "ticker": "BMV",
+    "slug": "bluebird-merchant-ventures-bmv",
+    "announcement_count": 31,
+    "latest_announcement": "2026-12-18T18:20:00"
+  },
+  {
+    "name": "Pulsar Group",
+    "ticker": "PULS",
+    "slug": "pulsar-group-puls",
+    "announcement_count": 12,
+    "latest_announcement": "2026-12-18T18:16:00"
+  },
+  {
+    "name": "City of London Investment Group",
+    "ticker": "CLIG",
+    "slug": "city-of-london-investment-group-clig",
+    "announcement_count": 19,
+    "latest_announcement": "2026-12-18T18:03:00"
+  },
+  {
+    "name": "CAB Payments Holdings 1/3P (WI)",
+    "ticker": "CABP",
+    "slug": "cab-payments-holdings-1-3p-cabp",
+    "announcement_count": 26,
+    "latest_announcement": "2026-12-18T18:00:00"
+  },
+  {
+    "name": "HSBC Holdings",
+    "ticker": "HSBA",
+    "slug": "hsbc-holdings-hsba",
+    "announcement_count": 144,
+    "latest_announcement": "2026-12-18T17:57:00"
+  },
+  {
+    "name": "BlackRock Greater Europe Inv Trust",
+    "ticker": "BRGE",
+    "slug": "blackrock-greater-europe-inv-trust-brge",
+    "announcement_count": 118,
+    "latest_announcement": "2026-12-18T17:48:00"
+  },
+  {
+    "name": "Beeks Financial Cloud Group",
+    "ticker": "BKS",
+    "slug": "beeks-financial-cloud-group-bks",
+    "announcement_count": 9,
+    "latest_announcement": "2026-12-18T17:46:00"
+  },
+  {
+    "name": "BlackRock Smaller Companies Trust",
+    "ticker": "BRSC",
+    "slug": "blackrock-smaller-companies-trust-brsc",
+    "announcement_count": 136,
+    "latest_announcement": "2026-12-18T17:44:00"
+  },
+  {
+    "name": "Northcoders Group",
+    "ticker": "CODE",
+    "slug": "northcoders-group-code",
+    "announcement_count": 6,
+    "latest_announcement": "2026-12-18T17:42:00"
+  },
+  {
+    "name": "Bankers Inv Trust",
+    "ticker": "BNKR",
+    "slug": "bankers-inv-trust-bnkr",
+    "announcement_count": 109,
+    "latest_announcement": "2026-12-18T17:41:00"
+  },
+  {
+    "name": "Worldwide Healthcare Trust",
+    "ticker": "WWH",
+    "slug": "worldwide-healthcare-trust-wwh",
+    "announcement_count": 56,
+    "latest_announcement": "2026-12-18T17:41:00"
+  },
+  {
+    "name": "Fidelity Emerging Markets Limited Ptg NPV",
+    "ticker": "FEML",
+    "slug": "fidelity-emerging-markets-feml",
+    "announcement_count": 94,
+    "latest_announcement": "2026-12-18T17:36:00"
+  },
+  {
+    "name": "International Paper Company",
+    "ticker": "IPC",
+    "slug": "international-paper-company-ipc",
+    "announcement_count": 23,
+    "latest_announcement": "2026-12-18T17:31:00"
+  },
+  {
+    "name": "Nagarro SE N Ord Shs",
+    "ticker": "0AA3",
+    "slug": "nagarro-0aa3",
+    "announcement_count": 71,
+    "latest_announcement": "2026-12-18T17:27:00"
+  },
+  {
+    "name": "Schroder Income Growth Fund",
+    "ticker": "SCF",
+    "slug": "schroder-income-growth-fund-scf",
+    "announcement_count": 111,
+    "latest_announcement": "2026-12-18T17:26:00"
+  },
+  {
+    "name": "Schroder UK Mid Cap Fund",
+    "ticker": "SCP",
+    "slug": "schroder-uk-mid-cap-fund-scp",
+    "announcement_count": 67,
+    "latest_announcement": "2026-12-18T17:24:00"
+  },
+  {
+    "name": "BlackRock Energy and Resources Income Trust",
+    "ticker": "BERI",
+    "slug": "blackrock-energy-and-resources-income-trust-beri",
+    "announcement_count": 52,
+    "latest_announcement": "2026-12-18T17:23:00"
+  },
+  {
+    "name": "Fidelity China Special Situations",
+    "ticker": "FCSS",
+    "slug": "fidelity-china-special-situations-fcss",
+    "announcement_count": 71,
+    "latest_announcement": "2026-12-18T17:23:00"
+  },
+  {
+    "name": "Schroder Oriental Income Fund Ltd.",
+    "ticker": "SOI",
+    "slug": "schroder-oriental-income-fund-soi",
+    "announcement_count": 60,
+    "latest_announcement": "2026-12-18T17:23:00"
+  },
+  {
+    "name": "Avacta Group",
+    "ticker": "AVCT",
+    "slug": "avacta-group-avct",
+    "announcement_count": 25,
+    "latest_announcement": "2026-12-18T17:22:00"
+  },
+  {
+    "name": "F&C Investment Trust",
+    "ticker": "FCIT",
+    "slug": "f-c-investment-trust-fcit",
+    "announcement_count": 66,
+    "latest_announcement": "2026-12-18T17:20:00"
+  },
+  {
+    "name": "Schroder BSC Social Impact Trust",
+    "ticker": "SBSI",
+    "slug": "schroder-bsc-social-impact-trust-sbsi",
+    "announcement_count": 32,
+    "latest_announcement": "2026-12-18T17:20:00"
+  },
+  {
     "name": "Schroder Asian Total Return Investment Company",
     "ticker": "ATR",
     "slug": "schroder-asian-total-return-investment-company-atr",
+    "announcement_count": 42,
+    "latest_announcement": "2026-12-18T17:19:00"
+  },
+  {
+    "name": "YouGov",
+    "ticker": "YOU",
+    "slug": "yougov-you",
+    "announcement_count": 21,
+    "latest_announcement": "2026-12-18T17:18:00"
+  },
+  {
+    "name": "Nacon SAS",
+    "ticker": "0A9N",
+    "slug": "nacon-sas-0a9n",
+    "announcement_count": 5,
+    "latest_announcement": "2026-12-18T17:17:00"
+  },
+  {
+    "name": "Capital Gearing Trust",
+    "ticker": "CGT",
+    "slug": "capital-gearing-trust-cgt",
+    "announcement_count": 44,
+    "latest_announcement": "2026-12-18T17:17:00"
+  },
+  {
+    "name": "Hansa Investment Company Limited  (DI)",
+    "ticker": "HAN",
+    "slug": "hansa-investment-company-han",
+    "announcement_count": 68,
+    "latest_announcement": "2026-12-18T17:17:00"
+  },
+  {
+    "name": "Twentyfour Income Fund Limited Ord Red",
+    "ticker": "TFIF",
+    "slug": "twentyfour-income-fund-tfif",
+    "announcement_count": 32,
+    "latest_announcement": "2026-12-18T17:16:00"
+  },
+  {
+    "name": "Biotech Growth Trust (The)",
+    "ticker": "BIOG",
+    "slug": "biotech-growth-trust-biog",
     "announcement_count": 41,
-    "latest_announcement": "2026-12-18T16:42:00"
+    "latest_announcement": "2026-12-18T17:15:00"
+  },
+  {
+    "name": "The Global Smaller Companies Trust",
+    "ticker": "GSCT",
+    "slug": "the-global-smaller-companies-trust-gsct",
+    "announcement_count": 68,
+    "latest_announcement": "2026-12-18T17:15:00"
+  },
+  {
+    "name": "Rights & Issues Investment Trust",
+    "ticker": "RIII",
+    "slug": "rights-issues-investment-trust-riii",
+    "announcement_count": 54,
+    "latest_announcement": "2026-12-18T17:15:00"
+  },
+  {
+    "name": "Aurora UK Alpha plc",
+    "ticker": "ARR",
+    "slug": "aurora-uk-alpha-arr",
+    "announcement_count": 94,
+    "latest_announcement": "2026-12-18T17:14:00"
+  },
+  {
+    "name": "Polar Capital Technology Trust",
+    "ticker": "PCT",
+    "slug": "polar-capital-technology-trust-pct",
+    "announcement_count": 50,
+    "latest_announcement": "2026-12-18T17:14:00"
+  },
+  {
+    "name": "JPMorgan European Discovery Trust",
+    "ticker": "JEDT",
+    "slug": "jpmorgan-european-discovery-trust-jedt",
+    "announcement_count": 106,
+    "latest_announcement": "2026-12-18T17:13:00"
+  },
+  {
+    "name": "Alliance Witan",
+    "ticker": "ALW",
+    "slug": "alliance-witan-alw",
+    "announcement_count": 65,
+    "latest_announcement": "2026-12-18T17:12:00"
+  },
+  {
+    "name": "JPMorgan Japanese Inv Trust",
+    "ticker": "JFJ",
+    "slug": "jpmorgan-japanese-inv-trust-jfj",
+    "announcement_count": 103,
+    "latest_announcement": "2026-12-18T17:12:00"
+  },
+  {
+    "name": "Fidelity European Trust",
+    "ticker": "FEV",
+    "slug": "fidelity-european-trust-fev",
+    "announcement_count": 74,
+    "latest_announcement": "2026-12-18T17:09:00"
+  },
+  {
+    "name": "Henderson Far East Income Ltd.",
+    "ticker": "HFEL",
+    "slug": "henderson-far-east-income-hfel",
+    "announcement_count": 80,
+    "latest_announcement": "2026-12-18T17:09:00"
+  },
+  {
+    "name": "JpMorgan China Growth & Income",
+    "ticker": "JCGI",
+    "slug": "jpmorgan-china-growth-income-jcgi",
+    "announcement_count": 72,
+    "latest_announcement": "2026-12-18T17:09:00"
+  },
+  {
+    "name": "Montanaro European Smaller Companies Trust",
+    "ticker": "MTE",
+    "slug": "montanaro-european-smaller-companies-trust-mte",
+    "announcement_count": 107,
+    "latest_announcement": "2026-12-18T17:09:00"
+  },
+  {
+    "name": "Schroder Japan Growth Fund",
+    "ticker": "SJG",
+    "slug": "schroder-japan-growth-fund-sjg",
+    "announcement_count": 59,
+    "latest_announcement": "2026-12-18T17:09:00"
+  },
+  {
+    "name": "Aurrigo International",
+    "ticker": "AURR",
+    "slug": "aurrigo-international-aurr",
+    "announcement_count": 14,
+    "latest_announcement": "2026-12-18T17:08:00"
+  },
+  {
+    "name": "Mercantile Investment Trust (The)",
+    "ticker": "MRC",
+    "slug": "mercantile-investment-trust-mrc",
+    "announcement_count": 107,
+    "latest_announcement": "2026-12-18T17:07:00"
+  },
+  {
+    "name": "Herald Investment Trust",
+    "ticker": "HRI",
+    "slug": "herald-investment-trust-hri",
+    "announcement_count": 28,
+    "latest_announcement": "2026-12-18T17:06:00"
+  },
+  {
+    "name": "Strategic Equity Capital",
+    "ticker": "SEC",
+    "slug": "strategic-equity-capital-sec",
+    "announcement_count": 33,
+    "latest_announcement": "2026-12-18T17:06:00"
+  },
+  {
+    "name": "Aberdeen New India Investment Trust",
+    "ticker": "ANII",
+    "slug": "aberdeen-new-india-investment-trust-anii",
+    "announcement_count": 107,
+    "latest_announcement": "2026-12-18T17:05:00"
+  },
+  {
+    "name": "Renalytix (Reg S)",
+    "ticker": "RENX",
+    "slug": "renalytix-renx",
+    "announcement_count": 51,
+    "latest_announcement": "2026-12-18T17:05:00"
   },
   {
     "name": "Henderson Smaller Companies Inv Trust",
@@ -252,20 +595,6 @@
     "latest_announcement": "2026-12-18T15:30:00"
   },
   {
-    "name": "Aurora UK Alpha plc",
-    "ticker": "ARR",
-    "slug": "aurora-uk-alpha-arr",
-    "announcement_count": 93,
-    "latest_announcement": "2026-12-18T15:29:00"
-  },
-  {
-    "name": "CAB Payments Holdings 1/3P (WI)",
-    "ticker": "CABP",
-    "slug": "cab-payments-holdings-1-3p-cabp",
-    "announcement_count": 25,
-    "latest_announcement": "2026-12-18T15:26:00"
-  },
-  {
     "name": "Gamma Communications",
     "ticker": "GAMA",
     "slug": "gamma-communications-gama",
@@ -299,13 +628,6 @@
     "slug": "murray-international-trust-myi",
     "announcement_count": 62,
     "latest_announcement": "2026-12-18T15:06:00"
-  },
-  {
-    "name": "HSBC Holdings",
-    "ticker": "HSBA",
-    "slug": "hsbc-holdings-hsba",
-    "announcement_count": 143,
-    "latest_announcement": "2026-12-18T15:05:00"
   },
   {
     "name": "AJ Bell",
@@ -705,13 +1027,6 @@
     "slug": "polar-capital-global-financials-trust-pcft",
     "announcement_count": 49,
     "latest_announcement": "2026-12-18T12:07:00"
-  },
-  {
-    "name": "Polar Capital Technology Trust",
-    "ticker": "PCT",
-    "slug": "polar-capital-technology-trust-pct",
-    "announcement_count": 49,
-    "latest_announcement": "2026-12-18T12:06:00"
   },
   {
     "name": "FirstGroup",
@@ -1190,13 +1505,6 @@
     "latest_announcement": "2026-12-18T07:00:00"
   },
   {
-    "name": "Northcoders Group",
-    "ticker": "CODE",
-    "slug": "northcoders-group-code",
-    "announcement_count": 5,
-    "latest_announcement": "2026-12-18T07:00:00"
-  },
-  {
     "name": "Cairn Homes (CDI)",
     "ticker": "CRN",
     "slug": "cairn-homes-crn",
@@ -1456,13 +1764,6 @@
     "latest_announcement": "2026-12-17T16:00:00"
   },
   {
-    "name": "JPMorgan European Discovery Trust",
-    "ticker": "JEDT",
-    "slug": "jpmorgan-european-discovery-trust-jedt",
-    "announcement_count": 105,
-    "latest_announcement": "2026-12-17T15:53:00"
-  },
-  {
     "name": "ARQIVA FINANCING PLC",
     "ticker": "20CA",
     "slug": "arqiva-financing-20ca",
@@ -1482,13 +1783,6 @@
     "slug": "iconic-labs-icon",
     "announcement_count": 19,
     "latest_announcement": "2026-12-17T15:43:00"
-  },
-  {
-    "name": "BlackRock Smaller Companies Trust",
-    "ticker": "BRSC",
-    "slug": "blackrock-smaller-companies-trust-brsc",
-    "announcement_count": 135,
-    "latest_announcement": "2026-12-17T15:42:00"
   },
   {
     "name": "Entain",
@@ -1600,13 +1894,6 @@
     "ticker": "KGF",
     "slug": "kingfisher-kgf",
     "announcement_count": 45,
-    "latest_announcement": "2026-12-17T13:30:00"
-  },
-  {
-    "name": "Serco Group",
-    "ticker": "SRP",
-    "slug": "serco-group-srp",
-    "announcement_count": 38,
     "latest_announcement": "2026-12-17T13:30:00"
   },
   {
@@ -1743,13 +2030,6 @@
     "latest_announcement": "2026-12-17T11:46:00"
   },
   {
-    "name": "Aberdeen New India Investment Trust",
-    "ticker": "ANII",
-    "slug": "aberdeen-new-india-investment-trust-anii",
-    "announcement_count": 106,
-    "latest_announcement": "2026-12-17T11:44:00"
-  },
-  {
     "name": "Puma Vct 13",
     "ticker": "PU13",
     "slug": "puma-vct-13-pu13",
@@ -1832,13 +2112,6 @@
     "slug": "segro-sgro",
     "announcement_count": 61,
     "latest_announcement": "2026-12-17T11:00:00"
-  },
-  {
-    "name": "The Global Smaller Companies Trust",
-    "ticker": "GSCT",
-    "slug": "the-global-smaller-companies-trust-gsct",
-    "announcement_count": 67,
-    "latest_announcement": "2026-12-17T10:57:00"
   },
   {
     "name": "North Atlantic Smaller Companies Inv Trust",
@@ -1979,13 +2252,6 @@
     "slug": "romande-energie-holding-0qqg",
     "announcement_count": 6,
     "latest_announcement": "2026-12-17T09:30:00"
-  },
-  {
-    "name": "F&C Investment Trust",
-    "ticker": "FCIT",
-    "slug": "f-c-investment-trust-fcit",
-    "announcement_count": 65,
-    "latest_announcement": "2026-12-17T09:27:00"
   },
   {
     "name": "Onward Opportunities Limited Npv",
@@ -2240,13 +2506,6 @@
     "latest_announcement": "2026-12-17T07:00:00"
   },
   {
-    "name": "JPMorgan Japanese Inv Trust",
-    "ticker": "JFJ",
-    "slug": "jpmorgan-japanese-inv-trust-jfj",
-    "announcement_count": 102,
-    "latest_announcement": "2026-12-17T07:00:00"
-  },
-  {
     "name": "Mercia Asset Management",
     "ticker": "MERC",
     "slug": "mercia-asset-management-merc",
@@ -2307,13 +2566,6 @@
     "ticker": "PLUS",
     "slug": "plus500-plus",
     "announcement_count": 52,
-    "latest_announcement": "2026-12-17T07:00:00"
-  },
-  {
-    "name": "Pulsar Group",
-    "ticker": "PULS",
-    "slug": "pulsar-group-puls",
-    "announcement_count": 11,
     "latest_announcement": "2026-12-17T07:00:00"
   },
   {
@@ -2392,20 +2644,6 @@
     "slug": "city-natural-resources-growth-and-income-cyn",
     "announcement_count": 69,
     "latest_announcement": "2026-12-16T16:32:00"
-  },
-  {
-    "name": "Strategic Equity Capital",
-    "ticker": "SEC",
-    "slug": "strategic-equity-capital-sec",
-    "announcement_count": 32,
-    "latest_announcement": "2026-12-16T16:28:00"
-  },
-  {
-    "name": "JpMorgan China Growth & Income",
-    "ticker": "JCGI",
-    "slug": "jpmorgan-china-growth-income-jcgi",
-    "announcement_count": 71,
-    "latest_announcement": "2026-12-16T16:07:00"
   },
   {
     "name": "80 Mile",
@@ -2630,13 +2868,6 @@
     "slug": "union-jack-oil-ujo",
     "announcement_count": 30,
     "latest_announcement": "2026-12-16T13:18:00"
-  },
-  {
-    "name": "Renalytix (Reg S)",
-    "ticker": "RENX",
-    "slug": "renalytix-renx",
-    "announcement_count": 50,
-    "latest_announcement": "2026-12-16T13:11:00"
   },
   {
     "name": "AXIS BANK LIMITED",
@@ -2954,13 +3185,6 @@
     "latest_announcement": "2026-12-16T07:00:00"
   },
   {
-    "name": "Avacta Group",
-    "ticker": "AVCT",
-    "slug": "avacta-group-avct",
-    "announcement_count": 24,
-    "latest_announcement": "2026-12-16T07:00:00"
-  },
-  {
     "name": "Cloudbreak Discovery",
     "ticker": "CDL",
     "slug": "cloudbreak-discovery-cdl",
@@ -3143,13 +3367,6 @@
     "latest_announcement": "2026-12-15T16:42:00"
   },
   {
-    "name": "Henderson Far East Income Ltd.",
-    "ticker": "HFEL",
-    "slug": "henderson-far-east-income-hfel",
-    "announcement_count": 79,
-    "latest_announcement": "2026-12-15T16:39:00"
-  },
-  {
     "name": "Telecom Plus",
     "ticker": "TEP",
     "slug": "telecom-plus-tep",
@@ -3183,13 +3400,6 @@
     "slug": "bank-of-america-51dv",
     "announcement_count": 8,
     "latest_announcement": "2026-12-15T15:58:00"
-  },
-  {
-    "name": "Montanaro European Smaller Companies Trust",
-    "ticker": "MTE",
-    "slug": "montanaro-european-smaller-companies-trust-mte",
-    "announcement_count": 106,
-    "latest_announcement": "2026-12-15T15:49:00"
   },
   {
     "name": "Caledonia Investments",
@@ -3227,13 +3437,6 @@
     "latest_announcement": "2026-12-15T15:22:00"
   },
   {
-    "name": "Bankers Inv Trust",
-    "ticker": "BNKR",
-    "slug": "bankers-inv-trust-bnkr",
-    "announcement_count": 108,
-    "latest_announcement": "2026-12-15T15:17:00"
-  },
-  {
     "name": "CANADIAN IMPERIAL BANK OF COMMERCE",
     "ticker": "47XB",
     "slug": "canadian-imperial-bank-of-commerce-47xb",
@@ -3253,13 +3456,6 @@
     "slug": "invesco-global-equity-income-trust-iget",
     "announcement_count": 38,
     "latest_announcement": "2026-12-15T14:31:00"
-  },
-  {
-    "name": "Biotech Growth Trust (The)",
-    "ticker": "BIOG",
-    "slug": "biotech-growth-trust-biog",
-    "announcement_count": 40,
-    "latest_announcement": "2026-12-15T14:30:00"
   },
   {
     "name": "Sage Group",
@@ -3316,13 +3512,6 @@
     "slug": "pan-african-resources-paf",
     "announcement_count": 19,
     "latest_announcement": "2026-12-15T13:15:00"
-  },
-  {
-    "name": "Bluebird Merchant Ventures (DI)",
-    "ticker": "BMV",
-    "slug": "bluebird-merchant-ventures-bmv",
-    "announcement_count": 30,
-    "latest_announcement": "2026-12-15T13:05:00"
   },
   {
     "name": "Macau Property Opportunities Fund Ltd.",
@@ -3493,13 +3682,6 @@
     "latest_announcement": "2026-12-15T10:16:00"
   },
   {
-    "name": "Schroder Income Growth Fund",
-    "ticker": "SCF",
-    "slug": "schroder-income-growth-fund-scf",
-    "announcement_count": 110,
-    "latest_announcement": "2026-12-15T10:06:00"
-  },
-  {
     "name": "AFFINITY SUTTON CAPITAL MARKETS PLC",
     "ticker": "51GC",
     "slug": "affinity-sutton-capital-markets-51gc",
@@ -3533,13 +3715,6 @@
     "slug": "ecofin-global-utilities-and-infrastructure-trust-egl",
     "announcement_count": 42,
     "latest_announcement": "2026-12-15T09:17:00"
-  },
-  {
-    "name": "City of London Investment Group",
-    "ticker": "CLIG",
-    "slug": "city-of-london-investment-group-clig",
-    "announcement_count": 18,
-    "latest_announcement": "2026-12-15T09:12:00"
   },
   {
     "name": "PayPoint",
@@ -3780,13 +3955,6 @@
     "latest_announcement": "2026-12-15T07:00:00"
   },
   {
-    "name": "Schroder UK Mid Cap Fund",
-    "ticker": "SCP",
-    "slug": "schroder-uk-mid-cap-fund-scp",
-    "announcement_count": 66,
-    "latest_announcement": "2026-12-14T16:37:00"
-  },
-  {
     "name": "One Health Group PLC",
     "ticker": "OHGR",
     "slug": "one-health-group-ohgr",
@@ -3827,13 +3995,6 @@
     "slug": "vesuvius-vsvs",
     "announcement_count": 20,
     "latest_announcement": "2026-12-14T16:09:00"
-  },
-  {
-    "name": "Worldwide Healthcare Trust",
-    "ticker": "WWH",
-    "slug": "worldwide-healthcare-trust-wwh",
-    "announcement_count": 55,
-    "latest_announcement": "2026-12-14T16:02:00"
   },
   {
     "name": "Finsbury Growth & Income Trust",
@@ -3931,13 +4092,6 @@
     "ticker": "JMGI",
     "slug": "jpmorgan-emerging-markets-growth-income-jmgi",
     "announcement_count": 78,
-    "latest_announcement": "2026-12-14T15:12:00"
-  },
-  {
-    "name": "Mercantile Investment Trust (The)",
-    "ticker": "MRC",
-    "slug": "mercantile-investment-trust-mrc",
-    "announcement_count": 106,
     "latest_announcement": "2026-12-14T15:12:00"
   },
   {
@@ -4550,13 +4704,6 @@
     "latest_announcement": "2026-12-12T13:00:00"
   },
   {
-    "name": "Beeks Financial Cloud Group",
-    "ticker": "BKS",
-    "slug": "beeks-financial-cloud-group-bks",
-    "announcement_count": 8,
-    "latest_announcement": "2026-12-11T18:02:00"
-  },
-  {
     "name": "Software Circle",
     "ticker": "SFT",
     "slug": "software-circle-sft",
@@ -4578,20 +4725,6 @@
     "latest_announcement": "2026-12-11T17:41:00"
   },
   {
-    "name": "YouGov",
-    "ticker": "YOU",
-    "slug": "yougov-you",
-    "announcement_count": 20,
-    "latest_announcement": "2026-12-11T17:22:00"
-  },
-  {
-    "name": "Schroder BSC Social Impact Trust",
-    "ticker": "SBSI",
-    "slug": "schroder-bsc-social-impact-trust-sbsi",
-    "announcement_count": 31,
-    "latest_announcement": "2026-12-11T17:20:00"
-  },
-  {
     "name": "BWA Group plc",
     "ticker": "BWAP",
     "slug": "bwa-group-bwap",
@@ -4606,13 +4739,6 @@
     "latest_announcement": "2026-12-11T17:15:00"
   },
   {
-    "name": "Capital Gearing Trust",
-    "ticker": "CGT",
-    "slug": "capital-gearing-trust-cgt",
-    "announcement_count": 43,
-    "latest_announcement": "2026-12-11T17:11:00"
-  },
-  {
     "name": "CT Healthcare Trust plc",
     "ticker": "CTHT",
     "slug": "ct-healthcare-trust-ctht",
@@ -4625,13 +4751,6 @@
     "slug": "oberon-investments-group-obe",
     "announcement_count": 13,
     "latest_announcement": "2026-12-11T17:06:00"
-  },
-  {
-    "name": "BlackRock Energy and Resources Income Trust",
-    "ticker": "BERI",
-    "slug": "blackrock-energy-and-resources-income-trust-beri",
-    "announcement_count": 51,
-    "latest_announcement": "2026-12-11T17:05:00"
   },
   {
     "name": "Baillie Gifford UK Growth Trust",
@@ -4669,13 +4788,6 @@
     "latest_announcement": "2026-12-11T16:50:00"
   },
   {
-    "name": "Hansa Investment Company Limited  (DI)",
-    "ticker": "HAN",
-    "slug": "hansa-investment-company-han",
-    "announcement_count": 67,
-    "latest_announcement": "2026-12-11T16:48:00"
-  },
-  {
     "name": "Impax Asset Management Group",
     "ticker": "IPX",
     "slug": "impax-asset-management-group-ipx",
@@ -4709,13 +4821,6 @@
     "slug": "rosslyn-data-technologies-rdt",
     "announcement_count": 6,
     "latest_announcement": "2026-12-11T16:30:00"
-  },
-  {
-    "name": "Fidelity China Special Situations",
-    "ticker": "FCSS",
-    "slug": "fidelity-china-special-situations-fcss",
-    "announcement_count": 70,
-    "latest_announcement": "2026-12-11T16:25:00"
   },
   {
     "name": "Babcock International Group",
@@ -5957,13 +6062,6 @@
     "latest_announcement": "2026-12-09T10:00:00"
   },
   {
-    "name": "Fidelity Emerging Markets Limited Ptg NPV",
-    "ticker": "FEML",
-    "slug": "fidelity-emerging-markets-feml",
-    "announcement_count": 93,
-    "latest_announcement": "2026-12-09T09:44:00"
-  },
-  {
     "name": "Nolato AB B Ord Shs",
     "ticker": "0OA9",
     "slug": "nolato-0oa9",
@@ -6650,25 +6748,11 @@
     "latest_announcement": "2026-12-07T07:00:00"
   },
   {
-    "name": "BlackRock Greater Europe Inv Trust",
-    "ticker": "BRGE",
-    "slug": "blackrock-greater-europe-inv-trust-brge",
-    "announcement_count": 116,
-    "latest_announcement": "2026-12-04T18:02:00"
-  },
-  {
     "name": "Tetragon Financial Group Limited",
     "ticker": "TFGS",
     "slug": "tetragon-financial-group-tfgs",
     "announcement_count": 15,
     "latest_announcement": "2026-12-04T18:01:00"
-  },
-  {
-    "name": "Alliance Witan",
-    "ticker": "ALW",
-    "slug": "alliance-witan-alw",
-    "announcement_count": 64,
-    "latest_announcement": "2026-12-04T17:04:00"
   },
   {
     "name": "Eramet SA",
@@ -6685,25 +6769,11 @@
     "latest_announcement": "2026-12-04T17:00:00"
   },
   {
-    "name": "Herald Investment Trust",
-    "ticker": "HRI",
-    "slug": "herald-investment-trust-hri",
-    "announcement_count": 27,
-    "latest_announcement": "2026-12-04T16:59:00"
-  },
-  {
     "name": "Aberforth Smaller Companies Trust",
     "ticker": "ASL",
     "slug": "aberforth-smaller-companies-trust-asl",
     "announcement_count": 46,
     "latest_announcement": "2026-12-04T16:48:00"
-  },
-  {
-    "name": "Twentyfour Income Fund Limited Ord Red",
-    "ticker": "TFIF",
-    "slug": "twentyfour-income-fund-tfif",
-    "announcement_count": 31,
-    "latest_announcement": "2026-12-04T16:40:00"
   },
   {
     "name": "Oxford Nanopore Technologies",
@@ -7014,13 +7084,6 @@
     "latest_announcement": "2026-12-03T12:30:00"
   },
   {
-    "name": "International Paper Company",
-    "ticker": "IPC",
-    "slug": "international-paper-company-ipc",
-    "announcement_count": 22,
-    "latest_announcement": "2026-12-03T12:22:00"
-  },
-  {
     "name": "AFFINITY WATER FINANCE PLC",
     "ticker": "19LP",
     "slug": "affinity-water-finance-19lp",
@@ -7096,13 +7159,6 @@
     "slug": "aberforth-geared-value-income-trust-agvi",
     "announcement_count": 7,
     "latest_announcement": "2026-12-03T10:34:00"
-  },
-  {
-    "name": "Nagarro SE N Ord Shs",
-    "ticker": "0AA3",
-    "slug": "nagarro-0aa3",
-    "announcement_count": 70,
-    "latest_announcement": "2026-12-03T10:28:00"
   },
   {
     "name": "Cordiant Digital Infrastructure Limited NPV",
@@ -7357,13 +7413,6 @@
     "latest_announcement": "2026-12-02T12:06:00"
   },
   {
-    "name": "Aurrigo International",
-    "ticker": "AURR",
-    "slug": "aurrigo-international-aurr",
-    "announcement_count": 13,
-    "latest_announcement": "2026-12-02T11:51:00"
-  },
-  {
     "name": "Thor Energy",
     "ticker": "THR",
     "slug": "thor-energy-thr",
@@ -7511,13 +7560,6 @@
     "latest_announcement": "2026-12-01T16:27:00"
   },
   {
-    "name": "Schroder Oriental Income Fund Ltd.",
-    "ticker": "SOI",
-    "slug": "schroder-oriental-income-fund-soi",
-    "announcement_count": 59,
-    "latest_announcement": "2026-12-01T16:21:00"
-  },
-  {
     "name": "Thalassa Holdings Ltd. (DI)",
     "ticker": "THAL",
     "slug": "thalassa-holdings-thal",
@@ -7530,13 +7572,6 @@
     "slug": "activeops-aom",
     "announcement_count": 25,
     "latest_announcement": "2026-12-01T16:04:00"
-  },
-  {
-    "name": "Fidelity European Trust",
-    "ticker": "FEV",
-    "slug": "fidelity-european-trust-fev",
-    "announcement_count": 73,
-    "latest_announcement": "2026-12-01T15:49:00"
   },
   {
     "name": "Airtel Africa",
@@ -7805,13 +7840,6 @@
     "latest_announcement": "2026-12-01T09:25:00"
   },
   {
-    "name": "Rights & Issues Investment Trust",
-    "ticker": "RIII",
-    "slug": "rights-issues-investment-trust-riii",
-    "announcement_count": 53,
-    "latest_announcement": "2026-12-01T09:20:00"
-  },
-  {
     "name": "JD Sports Fashion",
     "ticker": "JD.",
     "slug": "jd-sports-fashion-jd",
@@ -7915,13 +7943,6 @@
     "slug": "ajax-resources-ajax",
     "announcement_count": 30,
     "latest_announcement": "2026-11-30T18:15:00"
-  },
-  {
-    "name": "Schroder Japan Growth Fund",
-    "ticker": "SJG",
-    "slug": "schroder-japan-growth-fund-sjg",
-    "announcement_count": 58,
-    "latest_announcement": "2026-11-30T17:36:00"
   },
   {
     "name": "Ashoka Whiteoak Emerging Markets Trust",
@@ -9156,13 +9177,6 @@
     "latest_announcement": "2026-11-19T17:12:00"
   },
   {
-    "name": "Gran Tierra Energy Inc. (CDI)",
-    "ticker": "GTE",
-    "slug": "gran-tierra-energy-gte",
-    "announcement_count": 14,
-    "latest_announcement": "2026-11-19T17:09:00"
-  },
-  {
     "name": "BROADGATE FINANCING PLC",
     "ticker": "85QW",
     "slug": "broadgate-financing-85qw",
@@ -10337,13 +10351,6 @@
     "slug": "hensoldt-0a5s",
     "announcement_count": 4,
     "latest_announcement": "2026-11-05T04:30:00"
-  },
-  {
-    "name": "France Telecom SA ADR",
-    "ticker": "0OQV",
-    "slug": "france-telecom-0oqv",
-    "announcement_count": 3,
-    "latest_announcement": "2026-11-04T18:00:00"
   },
   {
     "name": "MORHOMES PLC",
@@ -11758,13 +11765,6 @@
     "slug": "rea-holdings-re",
     "announcement_count": 4,
     "latest_announcement": "2026-09-23T07:00:00"
-  },
-  {
-    "name": "Nacon SAS",
-    "ticker": "0A9N",
-    "slug": "nacon-sas-0a9n",
-    "announcement_count": 4,
-    "latest_announcement": "2026-09-22T17:10:00"
   },
   {
     "name": "SINFONIA FINANCE B.V.",
