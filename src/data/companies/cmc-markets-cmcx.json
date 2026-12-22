@@ -2,9 +2,34 @@
   "name": "CMC Markets",
   "ticker": "CMCX",
   "slug": "cmc-markets-cmcx",
-  "announcement_count": 33,
-  "latest_announcement": "2026-12-14T16:27:00",
+  "announcement_count": 35,
+  "latest_announcement": "2026-12-22T16:22:00",
   "announcements": [
+    {
+      "timestamp": "2026-12-22T16:22:00",
+      "category": null,
+      "headline": "Holding(s) in Company - Replacement",
+      "url": "https://www.investegate.co.uk/announcement/rns/cmc-markets--cmcx/holding-s-in-company-replacement/9939802",
+      "routine_type": "Holding(s) in Company",
+      "enriched": false,
+      "impact_score": null,
+      "insight": null,
+      "key_themes": null
+    },
+    {
+      "timestamp": "2026-12-22T10:00:00",
+      "category": "Appointment",
+      "headline": "Directorate change",
+      "url": "https://www.investegate.co.uk/announcement/rns/cmc-markets--cmcx/directorate-change/9938815",
+      "routine_type": null,
+      "enriched": true,
+      "impact_score": 5,
+      "insight": "CMC Markets announced a directorate change alongside interim results and a dividend declaration in November. This governance update coincides with routine financial reporting.",
+      "key_themes": [
+        "Governance",
+        "Results"
+      ]
+    },
     {
       "timestamp": "2026-12-14T16:27:00",
       "category": null,
@@ -403,7 +428,7 @@
       "routine_type": null,
       "enriched": true,
       "impact_score": 5,
-      "insight": "CMC Markets publishes its Annual Financial Report following the Preliminary Results in June. Shareholders should review the detailed financials and AGM notice for governance updates.",
+      "insight": "CMC Markets publishes its Annual Financial Report following the Preliminary Results in June.",
       "key_themes": [
         "Results",
         "Governance"

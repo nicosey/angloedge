@@ -2,9 +2,23 @@
   "name": "Boston International Holdings",
   "ticker": "BIH",
   "slug": "boston-international-holdings-bih",
-  "announcement_count": 3,
-  "latest_announcement": "2026-11-27T16:55:00",
+  "announcement_count": 4,
+  "latest_announcement": "2026-12-22T13:19:00",
   "announcements": [
+    {
+      "timestamp": "2026-12-22T13:19:00",
+      "category": "AGM/EGM",
+      "headline": "Result of 2026 Annual General Meeting",
+      "url": "https://www.investegate.co.uk/announcement/rns/boston-international-holdings--bih/result-of-2026-annual-general-meeting-/9939374",
+      "routine_type": null,
+      "enriched": true,
+      "impact_score": 3,
+      "insight": "The AGM results follow the November notice. Shareholders can now see how resolutions were voted upon.",
+      "key_themes": [
+        "Governance",
+        "AGM"
+      ]
+    },
     {
       "timestamp": "2026-11-27T16:55:00",
       "category": "Results",
@@ -13,7 +27,7 @@
       "routine_type": null,
       "enriched": true,
       "impact_score": 5,
-      "insight": "Boston International Holdings publishes its Annual Financial Report following the September update. Shareholders should review the full accounts for detailed performance metrics.",
+      "insight": "Boston International Holdings publishes its Annual Financial Report following the September update.",
       "key_themes": [
         "Results",
         "Governance"

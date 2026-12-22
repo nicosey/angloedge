@@ -2,9 +2,20 @@
   "name": "Legal & General Group",
   "ticker": "LGEN",
   "slug": "legal-general-group-lgen",
-  "announcement_count": 66,
-  "latest_announcement": "2026-12-08T13:00:00",
+  "announcement_count": 67,
+  "latest_announcement": "2026-12-21T18:15:00",
   "announcements": [
+    {
+      "timestamp": "2026-12-21T18:15:00",
+      "category": null,
+      "headline": "Transaction in Own Shares",
+      "url": "https://www.investegate.co.uk/announcement/rns/legal-general-group--lgen/transaction-in-own-shares/9937454",
+      "routine_type": "Transaction in Own Shares",
+      "enriched": false,
+      "impact_score": null,
+      "insight": null,
+      "key_themes": null
+    },
     {
       "timestamp": "2026-12-08T13:00:00",
       "category": "Results",
@@ -554,7 +565,7 @@
       "routine_type": null,
       "enriched": true,
       "impact_score": 8,
-      "insight": "Following the June tender offer, this offering memorandum details the transaction terms. Shareholders should review the documentation for the next steps in the sale process.",
+      "insight": "Following the June tender offer, this offering memorandum details the transaction terms.",
       "key_themes": [
         "M&A",
         "Capital raise"

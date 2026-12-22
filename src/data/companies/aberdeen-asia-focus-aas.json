@@ -2,9 +2,20 @@
   "name": "Aberdeen Asia Focus",
   "ticker": "AAS",
   "slug": "aberdeen-asia-focus-aas",
-  "announcement_count": 82,
-  "latest_announcement": "2026-12-21T12:11:00",
+  "announcement_count": 83,
+  "latest_announcement": "2026-12-21T17:05:00",
   "announcements": [
+    {
+      "timestamp": "2026-12-21T17:05:00",
+      "category": null,
+      "headline": "Transaction in Own Shares",
+      "url": "https://www.investegate.co.uk/announcement/rns/aberdeen-asia-focus--aas/transaction-in-own-shares/9937391",
+      "routine_type": "Transaction in Own Shares",
+      "enriched": false,
+      "impact_score": null,
+      "insight": null,
+      "key_themes": null
+    },
     {
       "timestamp": "2026-12-21T12:11:00",
       "category": null,
@@ -227,7 +238,7 @@
       "routine_type": null,
       "enriched": true,
       "impact_score": 3,
-      "insight": "The annual report follows the August dividend declaration. Shareholders should review the document for performance details linked to the earlier tender test.",
+      "insight": "The annual report follows the August dividend declaration.",
       "key_themes": [
         "Results",
         "Governance"

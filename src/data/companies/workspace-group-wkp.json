@@ -2,9 +2,20 @@
   "name": "Workspace Group",
   "ticker": "WKP",
   "slug": "workspace-group-wkp",
-  "announcement_count": 59,
-  "latest_announcement": "2026-12-09T15:20:00",
+  "announcement_count": 60,
+  "latest_announcement": "2026-12-22T14:23:00",
   "announcements": [
+    {
+      "timestamp": "2026-12-22T14:23:00",
+      "category": null,
+      "headline": "Holding(s) in Company",
+      "url": "https://www.investegate.co.uk/announcement/rns/workspace-group--wkp/holding-s-in-company/9939485",
+      "routine_type": "Holding(s) in Company",
+      "enriched": false,
+      "impact_score": null,
+      "insight": null,
+      "key_themes": null
+    },
     {
       "timestamp": "2026-12-09T15:20:00",
       "category": null,
@@ -170,7 +181,7 @@
       "routine_type": null,
       "enriched": true,
       "impact_score": 5,
-      "insight": "Workspace Group PLC has released its half year results. Shareholders should review the accompanying annual report and AGM notice for further details.",
+      "insight": "Workspace Group PLC has released its half year results.",
       "key_themes": [
         "Results",
         "Governance"

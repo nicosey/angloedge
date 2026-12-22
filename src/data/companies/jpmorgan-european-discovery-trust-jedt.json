@@ -2,9 +2,20 @@
   "name": "JPMorgan European Discovery Trust",
   "ticker": "JEDT",
   "slug": "jpmorgan-european-discovery-trust-jedt",
-  "announcement_count": 107,
-  "latest_announcement": "2026-12-21T11:05:00",
+  "announcement_count": 108,
+  "latest_announcement": "2026-12-21T17:06:00",
   "announcements": [
+    {
+      "timestamp": "2026-12-21T17:06:00",
+      "category": null,
+      "headline": "Transaction in Own Shares",
+      "url": "https://www.investegate.co.uk/announcement/rns/jpmorgan-european-discovery-trust--jedt/transaction-in-own-shares/9937393",
+      "routine_type": "Transaction in Own Shares",
+      "enriched": false,
+      "impact_score": null,
+      "insight": null,
+      "key_themes": null
+    },
     {
       "timestamp": "2026-12-21T11:05:00",
       "category": null,
@@ -1080,7 +1091,7 @@
       "routine_type": null,
       "enriched": true,
       "impact_score": 5,
-      "insight": "JPMorgan European Discovery Trust has published its final results. Shareholders should review the filing for performance details.",
+      "insight": "JPMorgan European Discovery Trust has published its final results.",
       "key_themes": [
         "Results"
       ]

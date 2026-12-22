@@ -2,9 +2,20 @@
   "name": "Bellway",
   "ticker": "BWY",
   "slug": "bellway-bwy",
-  "announcement_count": 35,
-  "latest_announcement": "2026-12-07T07:00:00",
+  "announcement_count": 36,
+  "latest_announcement": "2026-12-22T15:27:00",
   "announcements": [
+    {
+      "timestamp": "2026-12-22T15:27:00",
+      "category": null,
+      "headline": "Admission to Trading",
+      "url": "https://www.investegate.co.uk/announcement/rns/bellway--bwy/admission-to-trading/9939737",
+      "routine_type": "Block Listing / Admission",
+      "enriched": false,
+      "impact_score": null,
+      "insight": null,
+      "key_themes": null
+    },
     {
       "timestamp": "2026-12-07T07:00:00",
       "category": null,
@@ -143,7 +154,7 @@
       "routine_type": null,
       "enriched": true,
       "impact_score": 3,
-      "insight": "Bellway has issued a dividend timetable following its full year results in October. Shareholders should note the upcoming payment schedule.",
+      "insight": "Bellway has issued a dividend timetable following its full year results in October.",
       "key_themes": [
         "Dividend",
         "Results"

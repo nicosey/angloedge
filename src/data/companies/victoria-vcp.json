@@ -2,9 +2,23 @@
   "name": "Victoria",
   "ticker": "VCP",
   "slug": "victoria-vcp",
-  "announcement_count": 22,
-  "latest_announcement": "2026-12-18T08:16:00",
+  "announcement_count": 23,
+  "latest_announcement": "2026-12-22T07:00:00",
   "announcements": [
+    {
+      "timestamp": "2026-12-22T07:00:00",
+      "category": "Appointment",
+      "headline": "Board Appointment",
+      "url": "https://www.investegate.co.uk/announcement/rns/victoria--vcp/board-appointment/9937586",
+      "routine_type": null,
+      "enriched": true,
+      "impact_score": 5,
+      "insight": "A board appointment follows refinancing updates in November and incremental funding secured in December. This governance change occurs amidst ongoing capital restructuring.",
+      "key_themes": [
+        "Governance",
+        "Refinancing"
+      ]
+    },
     {
       "timestamp": "2026-12-18T08:16:00",
       "category": null,
@@ -164,7 +178,7 @@
       "routine_type": null,
       "enriched": true,
       "impact_score": 3,
-      "insight": "The AGM Statement follows the July refinancing and results updates. Shareholders should note the governance outcomes of this meeting.",
+      "insight": "The AGM Statement follows the July refinancing and results updates.",
       "key_themes": [
         "Governance",
         "AGM"

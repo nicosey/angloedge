@@ -2,9 +2,20 @@
   "name": "JPMorgan US Smaller Co. Inv Tst",
   "ticker": "JUSC",
   "slug": "jpmorgan-us-smaller-co-inv-tst-jusc",
-  "announcement_count": 108,
-  "latest_announcement": "2026-12-21T11:05:00",
+  "announcement_count": 109,
+  "latest_announcement": "2026-12-21T17:02:00",
   "announcements": [
+    {
+      "timestamp": "2026-12-21T17:02:00",
+      "category": null,
+      "headline": "Transaction in Own Shares",
+      "url": "https://www.investegate.co.uk/announcement/rns/jpmorgan-us-smaller-co-inv-tst--jusc/transaction-in-own-shares/9937386",
+      "routine_type": "Transaction in Own Shares",
+      "enriched": false,
+      "impact_score": null,
+      "insight": null,
+      "key_themes": null
+    },
     {
       "timestamp": "2026-12-21T11:05:00",
       "category": null,
@@ -60,7 +71,7 @@
       "routine_type": null,
       "enriched": true,
       "impact_score": 9,
-      "insight": "The scheme combination with BASC proposed in October is now concluded. Shareholders should expect the transaction to proceed following the publication of the circular and dividend declaration.",
+      "insight": "The scheme combination with BASC proposed in October is now concluded.",
       "key_themes": [
         "M&A",
         "Scheme of Arrangement"

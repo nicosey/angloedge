@@ -2,9 +2,20 @@
   "name": "WH Smith",
   "ticker": "SMWH",
   "slug": "wh-smith-smwh",
-  "announcement_count": 15,
-  "latest_announcement": "2026-12-16T15:59:00",
+  "announcement_count": 16,
+  "latest_announcement": "2026-12-22T16:23:00",
   "announcements": [
+    {
+      "timestamp": "2026-12-22T16:23:00",
+      "category": null,
+      "headline": "Holding(s) in Company",
+      "url": "https://www.investegate.co.uk/announcement/rns/wh-smith--smwh/holding-s-in-company/9939804",
+      "routine_type": "Holding(s) in Company",
+      "enriched": false,
+      "impact_score": null,
+      "insight": null,
+      "key_themes": null
+    },
     {
       "timestamp": "2026-12-16T15:59:00",
       "category": null,
@@ -41,7 +52,7 @@
       "routine_type": null,
       "enriched": true,
       "impact_score": 5,
-      "insight": "Preliminary results follow the June capital raise. Shareholders should assess if the new funds improved performance.",
+      "insight": "Preliminary results follow the June capital raise.",
       "key_themes": [
         "Results",
         "Capital raise"

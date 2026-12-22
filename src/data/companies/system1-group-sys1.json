@@ -2,9 +2,23 @@
   "name": "System1 Group",
   "ticker": "SYS1",
   "slug": "system1-group-sys1",
-  "announcement_count": 14,
-  "latest_announcement": "2026-12-08T12:15:00",
+  "announcement_count": 15,
+  "latest_announcement": "2026-12-22T16:02:00",
   "announcements": [
+    {
+      "timestamp": "2026-12-22T16:02:00",
+      "category": "Director Dealing",
+      "headline": "Exercise of Options, PDMR Dealing & TVR",
+      "url": "https://www.investegate.co.uk/announcement/rns/system1-group--sys1/exercise-of-options-pdmr-dealing-tvr/9939776",
+      "routine_type": null,
+      "enriched": true,
+      "impact_score": 3,
+      "insight": "Director dealings occurred following recent trading updates and AGM results. This routine filing reflects standard post-meeting administrative activity.",
+      "key_themes": [
+        "Governance",
+        "Director Dealing"
+      ]
+    },
     {
       "timestamp": "2026-12-08T12:15:00",
       "category": null,
@@ -170,7 +184,7 @@
       "routine_type": null,
       "enriched": true,
       "impact_score": 5,
-      "insight": "System1 Group has released its final results. Shareholders should review these figures for performance indicators.",
+      "insight": "System1 Group has released its final results.",
       "key_themes": [
         "Results"
       ]

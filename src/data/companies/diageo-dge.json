@@ -2,9 +2,23 @@
   "name": "Diageo",
   "ticker": "DGE",
   "slug": "diageo-dge",
-  "announcement_count": 49,
-  "latest_announcement": "2026-12-18T16:35:00",
+  "announcement_count": 50,
+  "latest_announcement": "2026-12-22T08:00:00",
   "announcements": [
+    {
+      "timestamp": "2026-12-22T08:00:00",
+      "category": null,
+      "headline": "Update on expected completion of disposal of EABL",
+      "url": "https://www.investegate.co.uk/announcement/rns/diageo--dge/update-on-expected-completion-of-disposal-of-eabl/9938404",
+      "routine_type": null,
+      "enriched": true,
+      "impact_score": 7,
+      "insight": "The disposal of EABL is progressing towards completion. This follows earlier director changes and shareholding updates in November and December.",
+      "key_themes": [
+        "Divestment",
+        "Governance"
+      ]
+    },
     {
       "timestamp": "2026-12-18T16:35:00",
       "category": "Director Dealing",
@@ -216,7 +230,7 @@
       "routine_type": null,
       "enriched": true,
       "impact_score": 2,
-      "insight": "This is a marketing event unrelated to financial performance. Shareholders should focus on recent director shareholdings and restated results for material information.",
+      "insight": "This is a marketing event unrelated to financial performance.",
       "key_themes": [
         "Marketing",
         "Governance"
@@ -445,7 +459,7 @@
       "routine_type": null,
       "enriched": true,
       "impact_score": 5,
-      "insight": "The publication of the 2026 Annual Report follows the August results and CMD. Shareholders should review the detailed financial data for strategic insights.",
+      "insight": "The publication of the 2026 Annual Report follows the August results and CMD.",
       "key_themes": [
         "Results",
         "Governance"

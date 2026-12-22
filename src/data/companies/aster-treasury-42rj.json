@@ -2,9 +2,23 @@
   "name": "ASTER TREASURY PLC",
   "ticker": "42RJ",
   "slug": "aster-treasury-42rj",
-  "announcement_count": 5,
-  "latest_announcement": "2026-12-11T15:23:00",
+  "announcement_count": 6,
+  "latest_announcement": "2026-12-22T11:42:00",
   "announcements": [
+    {
+      "timestamp": "2026-12-22T11:42:00",
+      "category": null,
+      "headline": "Aster Group's Credit Rating by Standard & Poor's",
+      "url": "https://www.investegate.co.uk/announcement/rns/aster-treasury-plc--42rj/aster-group-s-credit-rating-by-standard-poor-s/9939087",
+      "routine_type": null,
+      "enriched": true,
+      "impact_score": 3,
+      "insight": "A credit rating update follows recent financial reporting. This provides external validation of the group's standing without altering immediate shareholder rights.",
+      "key_themes": [
+        "Credit Rating",
+        "Financial Reporting"
+      ]
+    },
     {
       "timestamp": "2026-12-11T15:23:00",
       "category": null,
@@ -27,7 +41,7 @@
       "routine_type": null,
       "enriched": true,
       "impact_score": 5,
-      "insight": "ASTER TREASURY PLC published audited financial statements following its November trading update. Shareholders should review these results for full-year performance details.",
+      "insight": "ASTER TREASURY PLC published audited financial statements following its November trading update.",
       "key_themes": [
         "Results",
         "Governance"

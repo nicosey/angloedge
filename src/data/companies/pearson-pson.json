@@ -2,9 +2,20 @@
   "name": "Pearson",
   "ticker": "PSON",
   "slug": "pearson-pson",
-  "announcement_count": 30,
-  "latest_announcement": "2026-12-18T16:00:00",
+  "announcement_count": 31,
+  "latest_announcement": "2026-12-22T16:00:00",
   "announcements": [
+    {
+      "timestamp": "2026-12-22T16:00:00",
+      "category": null,
+      "headline": "Holding(s) in Company",
+      "url": "https://www.investegate.co.uk/announcement/rns/pearson--pson/holding-s-in-company/9939774",
+      "routine_type": "Holding(s) in Company",
+      "enriched": false,
+      "impact_score": null,
+      "insight": null,
+      "key_themes": null
+    },
     {
       "timestamp": "2026-12-18T16:00:00",
       "category": "Director Dealing",
@@ -265,7 +276,7 @@
       "routine_type": null,
       "enriched": true,
       "impact_score": 2,
-      "insight": "This is a marketing event unrelated to financial performance. Shareholders should focus on operational updates rather than competition results.",
+      "insight": "This is a marketing event unrelated to financial performance.",
       "key_themes": [
         "Marketing",
         "Corporate Communications"

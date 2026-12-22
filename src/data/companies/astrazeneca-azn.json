@@ -2,9 +2,37 @@
   "name": "AstraZeneca",
   "ticker": "AZN",
   "slug": "astrazeneca-azn",
-  "announcement_count": 55,
-  "latest_announcement": "2026-12-15T07:00:00",
+  "announcement_count": 57,
+  "latest_announcement": "2026-12-22T07:05:00",
   "announcements": [
+    {
+      "timestamp": "2026-12-22T07:05:00",
+      "category": null,
+      "headline": "Update on volrustomig development programme",
+      "url": "https://www.investegate.co.uk/announcement/rns/astrazeneca--azn/update-on-volrustomig-development-programme/9937870",
+      "routine_type": null,
+      "enriched": true,
+      "impact_score": 5,
+      "insight": "Volrustomig development updates follow recent approvals for Imfinzi and Baxfendy. This signals continued progress in the pipeline without immediate financial impact.",
+      "key_themes": [
+        "R&D",
+        "Pipeline"
+      ]
+    },
+    {
+      "timestamp": "2026-12-22T07:00:00",
+      "category": null,
+      "headline": "Saphnelo met primary endpoint in PhIII CLE trial",
+      "url": "https://www.investegate.co.uk/announcement/rns/astrazeneca--azn/saphnelo-met-primary-endpoint-in-phiii-cle-trial/9937623",
+      "routine_type": null,
+      "enriched": true,
+      "impact_score": 7,
+      "insight": "Saphnelo met its primary endpoint in a Phase III trial. This supports the pipeline alongside recent US approvals and the Rhythm Pharmaceuticals acquisition.",
+      "key_themes": [
+        "Results",
+        "M&A"
+      ]
+    },
     {
       "timestamp": "2026-12-15T07:00:00",
       "category": "Acquisition",
@@ -475,7 +503,7 @@
       "routine_type": null,
       "enriched": true,
       "impact_score": 3,
-      "insight": "Director dealings are routine governance events unrelated to the clinical updates. Shareholders should focus on the recent trial data and regulatory approvals.",
+      "insight": "Director dealings are routine governance events unrelated to the clinical updates.",
       "key_themes": [
         "Governance",
         "Clinical Updates"

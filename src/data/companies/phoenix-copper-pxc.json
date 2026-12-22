@@ -2,9 +2,31 @@
   "name": "Phoenix Copper Limited",
   "ticker": "PXC",
   "slug": "phoenix-copper-pxc",
-  "announcement_count": 23,
-  "latest_announcement": "2026-12-21T15:46:00",
+  "announcement_count": 25,
+  "latest_announcement": "2026-12-22T16:09:00",
   "announcements": [
+    {
+      "timestamp": "2026-12-22T16:09:00",
+      "category": null,
+      "headline": "TR-1: Notification of major holdings",
+      "url": "https://www.investegate.co.uk/announcement/rns/phoenix-copper-limited--pxc/tr-1-notification-of-major-holdings/9939779",
+      "routine_type": "Holding(s) in Company",
+      "enriched": false,
+      "impact_score": null,
+      "insight": null,
+      "key_themes": null
+    },
+    {
+      "timestamp": "2026-12-22T16:08:00",
+      "category": null,
+      "headline": "TR-1: Notification of major holdings",
+      "url": "https://www.investegate.co.uk/announcement/rns/phoenix-copper-limited--pxc/tr-1-notification-of-major-holdings-/9939780",
+      "routine_type": "Holding(s) in Company",
+      "enriched": false,
+      "impact_score": null,
+      "insight": null,
+      "key_themes": null
+    },
     {
       "timestamp": "2026-12-21T15:46:00",
       "category": "AGM/EGM",
@@ -261,7 +283,7 @@
       "routine_type": null,
       "enriched": true,
       "impact_score": 3,
-      "insight": "Phoenix Copper Limited has posted an AGM notice following its July capital raise. Shareholders should note the meeting date to vote on necessary approvals.",
+      "insight": "Phoenix Copper Limited has posted an AGM notice following its July capital raise.",
       "key_themes": [
         "Governance",
         "Capital raise"

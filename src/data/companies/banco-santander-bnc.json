@@ -2,9 +2,23 @@
   "name": "Banco Santander S.A.",
   "ticker": "BNC",
   "slug": "banco-santander-bnc",
-  "announcement_count": 53,
-  "latest_announcement": "2026-12-21T08:52:00",
+  "announcement_count": 54,
+  "latest_announcement": "2026-12-22T08:21:00",
   "announcements": [
+    {
+      "timestamp": "2026-12-22T08:21:00",
+      "category": "Director Dealing",
+      "headline": "Director/PDMR Shareholding",
+      "url": "https://www.investegate.co.uk/announcement/rns/banco-santander-s-a---bnc/director-pdmr-shareholding/9938608",
+      "routine_type": null,
+      "enriched": true,
+      "impact_score": 3,
+      "insight": "Director shareholdings are reported following profit guidance. These routine filings reflect standard compliance rather than strategic shifts.",
+      "key_themes": [
+        "Governance",
+        "Results"
+      ]
+    },
     {
       "timestamp": "2026-12-21T08:52:00",
       "category": "Director Dealing",
@@ -544,7 +558,7 @@
       "routine_type": null,
       "enriched": true,
       "impact_score": 5,
-      "insight": "Half-year financial results are released following a scheduled presentation notice in July. Shareholders should review the detailed financial performance for the period.",
+      "insight": "Half-year financial results are released following a scheduled presentation notice in July.",
       "key_themes": [
         "Results"
       ]

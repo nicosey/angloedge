@@ -2,9 +2,23 @@
   "name": "Record",
   "ticker": "REC",
   "slug": "record-rec",
-  "announcement_count": 18,
-  "latest_announcement": "2026-12-01T09:50:00",
+  "announcement_count": 19,
+  "latest_announcement": "2026-12-22T15:03:00",
   "announcements": [
+    {
+      "timestamp": "2026-12-22T15:03:00",
+      "category": "Director Dealing",
+      "headline": "Director/PDMR Shareholding",
+      "url": "https://www.investegate.co.uk/announcement/rns/record--rec/director-pdmr-shareholding/9939574",
+      "routine_type": null,
+      "enriched": true,
+      "impact_score": 3,
+      "insight": "Director/PDMR Shareholding filings are routine regulatory disclosures. They do not indicate a change in control or strategic direction for Record.",
+      "key_themes": [
+        "Governance",
+        "Director dealings"
+      ]
+    },
     {
       "timestamp": "2026-12-01T09:50:00",
       "category": "Director Dealing",
@@ -216,7 +230,7 @@
       "routine_type": null,
       "enriched": true,
       "impact_score": 5,
-      "insight": "Annual Financial Report follows the June notice of results. Shareholders should review the filed data for performance details.",
+      "insight": "Annual Financial Report follows the June notice of results.",
       "key_themes": [
         "Results"
       ]
