@@ -2,9 +2,34 @@
   "name": "Pristine Capital",
   "ticker": "PRIS",
   "slug": "pristine-capital-pris",
-  "announcement_count": 12,
-  "latest_announcement": "2026-12-02T14:25:00",
+  "announcement_count": 14,
+  "latest_announcement": "2026-12-23T15:27:00",
   "announcements": [
+    {
+      "timestamp": "2026-12-23T15:27:00",
+      "category": null,
+      "headline": "Holding(s) in Company",
+      "url": "https://www.investegate.co.uk/announcement/rns/pristine-capital--pris/holding-s-in-company/9942077",
+      "routine_type": "Holding(s) in Company",
+      "enriched": false,
+      "impact_score": null,
+      "insight": null,
+      "key_themes": null
+    },
+    {
+      "timestamp": "2026-12-23T08:00:00",
+      "category": null,
+      "headline": "Potential transaction & suspension of listing",
+      "url": "https://www.investegate.co.uk/announcement/rns/pristine-capital--pris/potential-transaction-suspension-of-listing/9940828",
+      "routine_type": null,
+      "enriched": true,
+      "impact_score": 9,
+      "insight": "Listing suspension follows the November restoration. A potential transaction is now underway, creating significant uncertainty for shareholders.",
+      "key_themes": [
+        "Suspension",
+        "M&A"
+      ]
+    },
     {
       "timestamp": "2026-12-02T14:25:00",
       "category": "AGM/EGM",
