@@ -2,9 +2,48 @@
   "name": "Imperial Brands",
   "ticker": "IMB",
   "slug": "imperial-brands-imb",
-  "announcement_count": 127,
-  "latest_announcement": "2026-12-23T13:21:00",
+  "announcement_count": 130,
+  "latest_announcement": "2026-12-24T11:17:00",
   "announcements": [
+    {
+      "timestamp": "2026-12-24T11:17:00",
+      "category": null,
+      "headline": "Transaction in Own Shares & Rule 2.9 Announcement",
+      "url": "https://www.investegate.co.uk/announcement/rns/imperial-brands--imb/transaction-in-own-shares-rule-2-9-announcement/9943715",
+      "routine_type": "Transaction in Own Shares",
+      "enriched": false,
+      "impact_score": null,
+      "insight": null,
+      "key_themes": null
+    },
+    {
+      "timestamp": "2026-12-24T10:04:00",
+      "category": "Acquisition",
+      "headline": "Statement re Possible Offer",
+      "url": "https://www.investegate.co.uk/announcement/rns/imperial-brands--imb/statement-re-possible-offer/9943478",
+      "routine_type": null,
+      "enriched": true,
+      "impact_score": 8,
+      "insight": "A possible offer follows seven prior statements. The process advanced to a response and PUSU extension in December.",
+      "key_themes": [
+        "M&A",
+        "Corporate action"
+      ]
+    },
+    {
+      "timestamp": "2026-12-24T07:00:00",
+      "category": "Acquisition",
+      "headline": "Response to Statement and PUSU extension",
+      "url": "https://www.investegate.co.uk/announcement/rns/imperial-brands--imb/response-to-statement-and-pusu-extension-/9942323",
+      "routine_type": null,
+      "enriched": true,
+      "impact_score": 8,
+      "insight": "Following the November statement re possible offer, this extension facilitates the next step in the acquisition process. Shareholders await further developments regarding the potential transaction.",
+      "key_themes": [
+        "M&A",
+        "Corporate action"
+      ]
+    },
     {
       "timestamp": "2026-12-23T13:21:00",
       "category": "Acquisition",

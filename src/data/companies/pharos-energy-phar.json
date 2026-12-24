@@ -2,9 +2,62 @@
   "name": "Pharos Energy",
   "ticker": "PHAR",
   "slug": "pharos-energy-phar",
-  "announcement_count": 19,
-  "latest_announcement": "2026-12-23T07:00:00",
+  "announcement_count": 23,
+  "latest_announcement": "2026-12-24T07:03:00",
   "announcements": [
+    {
+      "timestamp": "2026-12-24T07:03:00",
+      "category": null,
+      "headline": "RULE 2.9 ANNOUNCEMENT",
+      "url": "https://www.investegate.co.uk/announcement/rns/pharos-energy--phar/rule-2-9-announcement/9942593",
+      "routine_type": "Form 8 Disclosure",
+      "enriched": false,
+      "impact_score": null,
+      "insight": null,
+      "key_themes": null
+    },
+    {
+      "timestamp": "2026-12-24T07:02:00",
+      "category": "Director Dealing",
+      "headline": "Increase in Director Shareholding",
+      "url": "https://www.investegate.co.uk/announcement/rns/pharos-energy--phar/increase-in-director-shareholding/9942567",
+      "routine_type": null,
+      "enriched": true,
+      "impact_score": 3,
+      "insight": "Director shareholding increased. This follows the December Takeover Code disclosures.",
+      "key_themes": [
+        "Governance",
+        "M&A"
+      ]
+    },
+    {
+      "timestamp": "2026-12-24T07:01:00",
+      "category": "Acquisition",
+      "headline": "Rules 8.1, 8.2 and 8.4 of the Takeover Code",
+      "url": "https://www.investegate.co.uk/announcement/rns/pharos-energy--phar/rules-8-1-8-2-and-8-4-of-the-takeover-code/9942503",
+      "routine_type": null,
+      "enriched": true,
+      "impact_score": 9,
+      "insight": "Pharos Energy has triggered Takeover Code rules following its December disclosure. The scheme now proceeds to court sanction after the August meetings.",
+      "key_themes": [
+        "M&A",
+        "Takeover"
+      ]
+    },
+    {
+      "timestamp": "2026-12-24T07:00:00",
+      "category": "Acquisition",
+      "headline": "Disclosure under Rule 2.10(c) of the Takeover Code",
+      "url": "https://www.investegate.co.uk/announcement/rns/pharos-energy--phar/disclosure-under-rule-2-10-c-of-the-takeover-code/9942345",
+      "routine_type": null,
+      "enriched": true,
+      "impact_score": 8,
+      "insight": "Following the December regulatory update, this disclosure marks a key step in the acquisition process.",
+      "key_themes": [
+        "Acquisition",
+        "Regulatory"
+      ]
+    },
     {
       "timestamp": "2026-12-23T07:00:00",
       "category": null,

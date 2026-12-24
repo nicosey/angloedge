@@ -2,9 +2,34 @@
   "name": "Andrada Mining Limited NPV",
   "ticker": "ATM",
   "slug": "andrada-mining-atm",
-  "announcement_count": 16,
-  "latest_announcement": "2026-12-10T12:00:00",
+  "announcement_count": 18,
+  "latest_announcement": "2026-12-24T07:45:00",
   "announcements": [
+    {
+      "timestamp": "2026-12-24T07:45:00",
+      "category": null,
+      "headline": "Disclosure Table",
+      "url": "https://www.investegate.co.uk/announcement/rns/andrada-mining-limited-npv--atm/disclosure-table/9943140",
+      "routine_type": "Disclosure Table",
+      "enriched": false,
+      "impact_score": null,
+      "insight": null,
+      "key_themes": null
+    },
+    {
+      "timestamp": "2026-12-24T07:00:00",
+      "category": "Acquisition",
+      "headline": "Joint Statement re Possible Offer",
+      "url": "https://www.investegate.co.uk/announcement/rns/andrada-mining-limited-npv--atm/joint-statement-re-possible-offer/9942325",
+      "routine_type": null,
+      "enriched": true,
+      "impact_score": 8,
+      "insight": "A possible offer follows recent strategic project designation and drill results. This suggests a potential change in control for Andrada Mining Limited.",
+      "key_themes": [
+        "M&A",
+        "Strategic Review"
+      ]
+    },
     {
       "timestamp": "2026-12-10T12:00:00",
       "category": null,
