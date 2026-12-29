@@ -2,9 +2,34 @@
   "name": "Strix Group",
   "ticker": "KETL",
   "slug": "strix-group-ketl",
-  "announcement_count": 14,
-  "latest_announcement": "2026-12-21T17:00:00",
+  "announcement_count": 16,
+  "latest_announcement": "2026-12-29T12:00:00",
   "announcements": [
+    {
+      "timestamp": "2026-12-29T12:00:00",
+      "category": null,
+      "headline": "Transaction in Own Shares",
+      "url": "https://www.investegate.co.uk/announcement/rns/strix-group--ketl/transaction-in-own-shares/9946943",
+      "routine_type": "Transaction in Own Shares",
+      "enriched": false,
+      "impact_score": null,
+      "insight": null,
+      "key_themes": null
+    },
+    {
+      "timestamp": "2026-12-29T07:00:00",
+      "category": null,
+      "headline": "Purchase of European Facility",
+      "url": "https://www.investegate.co.uk/announcement/rns/strix-group--ketl/purchase-of-european-facility/9944947",
+      "routine_type": null,
+      "enriched": true,
+      "impact_score": 7,
+      "insight": "The purchase of a European facility represents a material acquisition following recent interim results. This expands operational capacity after the CEO appointment and share buyback activity.",
+      "key_themes": [
+        "Acquisition",
+        "Expansion"
+      ]
+    },
     {
       "timestamp": "2026-12-21T17:00:00",
       "category": null,
