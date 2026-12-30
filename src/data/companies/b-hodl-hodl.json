@@ -2,9 +2,34 @@
   "name": "B HODL PLC",
   "ticker": "HODL",
   "slug": "b-hodl-hodl",
-  "announcement_count": 30,
-  "latest_announcement": "2026-12-07T10:45:00",
+  "announcement_count": 32,
+  "latest_announcement": "2026-12-30T14:00:00",
   "announcements": [
+    {
+      "timestamp": "2026-12-30T14:00:00",
+      "category": null,
+      "headline": "TR-1: Notification of major holdings",
+      "url": "https://www.investegate.co.uk/announcement/rns/b-hodl-plc--hodl/tr-1-notification-of-major-holdings/9949056",
+      "routine_type": "Holding(s) in Company",
+      "enriched": false,
+      "impact_score": null,
+      "insight": null,
+      "key_themes": null
+    },
+    {
+      "timestamp": "2026-12-30T07:00:00",
+      "category": "Share Buyback",
+      "headline": "Share Buyback",
+      "url": "https://www.investegate.co.uk/announcement/rns/b-hodl-plc--hodl/share-buyback-/9947393",
+      "routine_type": null,
+      "enriched": true,
+      "impact_score": 3,
+      "insight": "The company has announced another ordinary share buyback. This follows a previous buyback in October.",
+      "key_themes": [
+        "Capital return",
+        "Corporate action"
+      ]
+    },
     {
       "timestamp": "2026-12-07T10:45:00",
       "category": null,

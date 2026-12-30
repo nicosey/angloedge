@@ -2,9 +2,23 @@
   "name": "Aquis Stock Exchange",
   "ticker": "AQSE",
   "slug": "aquis-stock-exchange-aqse",
-  "announcement_count": 17,
-  "latest_announcement": "2026-12-07T12:15:00",
+  "announcement_count": 18,
+  "latest_announcement": "2026-12-30T07:00:00",
   "announcements": [
+    {
+      "timestamp": "2026-12-30T07:00:00",
+      "category": null,
+      "headline": "Aquis Stock Exchange: Withdrawal from trading",
+      "url": "https://www.investegate.co.uk/announcement/eqs/aquis-stock-exchange--aqse/aquis-stock-exchange-withdrawal-from-trading/9947445",
+      "routine_type": null,
+      "enriched": true,
+      "impact_score": 9,
+      "insight": "Trading was withdrawn in October before suspension. Restoration to trading occurred in December, reversing the earlier halt.",
+      "key_themes": [
+        "Suspension",
+        "Restoration"
+      ]
+    },
     {
       "timestamp": "2026-12-07T12:15:00",
       "category": null,
