@@ -2,9 +2,34 @@
   "name": "Experian",
   "ticker": "EXPN",
   "slug": "experian-expn",
-  "announcement_count": 47,
-  "latest_announcement": "2026-12-24T12:00:00",
+  "announcement_count": 49,
+  "latest_announcement": "2026-12-31T12:03:00",
   "announcements": [
+    {
+      "timestamp": "2026-12-31T12:03:00",
+      "category": null,
+      "headline": "Notification of issuance of equity securities",
+      "url": "https://www.investegate.co.uk/announcement/rns/experian--expn/notification-of-issuance-of-equity-securities/9951268",
+      "routine_type": null,
+      "enriched": true,
+      "impact_score": 3,
+      "insight": "Experian issued equity securities following a November repurchase programme. This capital action may offset prior buybacks.",
+      "key_themes": [
+        "Capital raise",
+        "Shareholder returns"
+      ]
+    },
+    {
+      "timestamp": "2026-12-31T11:33:00",
+      "category": null,
+      "headline": "Total Voting Rights",
+      "url": "https://www.investegate.co.uk/announcement/rns/experian--expn/total-voting-rights/9951059",
+      "routine_type": "Total Voting Rights",
+      "enriched": false,
+      "impact_score": null,
+      "insight": null,
+      "key_themes": null
+    },
     {
       "timestamp": "2026-12-24T12:00:00",
       "category": null,

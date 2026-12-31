@@ -2,9 +2,34 @@
   "name": "City of London Investment Group",
   "ticker": "CLIG",
   "slug": "city-of-london-investment-group-clig",
-  "announcement_count": 21,
-  "latest_announcement": "2026-12-29T07:00:00",
+  "announcement_count": 23,
+  "latest_announcement": "2026-12-30T18:05:00",
   "announcements": [
+    {
+      "timestamp": "2026-12-30T18:05:00",
+      "category": null,
+      "headline": "Holding(s) in Company",
+      "url": "https://www.investegate.co.uk/announcement/rns/city-of-london-investment-group--clig/holding-s-in-company/9949406",
+      "routine_type": "Holding(s) in Company",
+      "enriched": false,
+      "impact_score": null,
+      "insight": null,
+      "key_themes": null
+    },
+    {
+      "timestamp": "2026-12-30T18:03:00",
+      "category": "Director Dealing",
+      "headline": "Director/PDMR Shareholding",
+      "url": "https://www.investegate.co.uk/announcement/rns/city-of-london-investment-group--clig/director-pdmr-shareholding/9949404",
+      "routine_type": null,
+      "enriched": true,
+      "impact_score": 3,
+      "insight": "Director/PDMR shareholding updates are routine regulatory filings. They reflect individual transactions rather than strategic shifts for the company.",
+      "key_themes": [
+        "Governance",
+        "Director dealings"
+      ]
+    },
     {
       "timestamp": "2026-12-29T07:00:00",
       "category": null,

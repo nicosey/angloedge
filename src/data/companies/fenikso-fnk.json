@@ -2,9 +2,34 @@
   "name": "Fenikso Limited",
   "ticker": "FNK",
   "slug": "fenikso-fnk",
-  "announcement_count": 7,
-  "latest_announcement": "2026-10-16T11:00:00",
+  "announcement_count": 9,
+  "latest_announcement": "2026-12-31T08:09:00",
   "announcements": [
+    {
+      "timestamp": "2026-12-31T08:09:00",
+      "category": null,
+      "headline": "Transaction In Own Shares",
+      "url": "https://www.investegate.co.uk/announcement/rns/fenikso-limited--fnk/transaction-in-own-shares/9950442",
+      "routine_type": "Transaction in Own Shares",
+      "enriched": false,
+      "impact_score": null,
+      "insight": null,
+      "key_themes": null
+    },
+    {
+      "timestamp": "2026-12-31T07:00:00",
+      "category": null,
+      "headline": "Receipt of funds for repayment of US$51.9m loan",
+      "url": "https://www.investegate.co.uk/announcement/rns/fenikso-limited--fnk/receipt-of-funds-for-repayment-of-us-51-9m-loan/9949525",
+      "routine_type": null,
+      "enriched": true,
+      "impact_score": 5,
+      "insight": "Fenikso Limited received funds to repay a US$51.9m loan, repeating earlier receipts in June and October 2026.",
+      "key_themes": [
+        "Debt repayment",
+        "Corporate actions"
+      ]
+    },
     {
       "timestamp": "2026-10-16T11:00:00",
       "category": null,

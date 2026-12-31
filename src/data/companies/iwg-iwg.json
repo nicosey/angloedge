@@ -2,9 +2,34 @@
   "name": "IWG",
   "ticker": "IWG",
   "slug": "iwg-iwg",
-  "announcement_count": 31,
-  "latest_announcement": "2026-12-30T07:00:00",
+  "announcement_count": 33,
+  "latest_announcement": "2026-12-31T13:00:00",
   "announcements": [
+    {
+      "timestamp": "2026-12-31T13:00:00",
+      "category": "Director Dealing",
+      "headline": "Director/PDMR Shareholding",
+      "url": "https://www.investegate.co.uk/announcement/rns/iwg--iwg/director-pdmr-shareholding/9951432",
+      "routine_type": null,
+      "enriched": true,
+      "impact_score": 3,
+      "insight": "Director/PDMR Shareholding follows earlier Director/PDMR Transaction filings in August and October. This indicates ongoing insider share activity.",
+      "key_themes": [
+        "Governance",
+        "Insider Dealing"
+      ]
+    },
+    {
+      "timestamp": "2026-12-31T07:00:00",
+      "category": null,
+      "headline": "Transaction in Own Shares",
+      "url": "https://www.investegate.co.uk/announcement/rns/iwg--iwg/transaction-in-own-shares-/9949540",
+      "routine_type": "Transaction in Own Shares",
+      "enriched": false,
+      "impact_score": null,
+      "insight": null,
+      "key_themes": null
+    },
     {
       "timestamp": "2026-12-30T07:00:00",
       "category": null,

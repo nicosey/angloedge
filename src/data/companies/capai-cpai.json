@@ -2,9 +2,34 @@
   "name": "Capai PLC",
   "ticker": "CPAI",
   "slug": "capai-cpai",
-  "announcement_count": 9,
-  "latest_announcement": "2026-08-25T07:00:00",
+  "announcement_count": 11,
+  "latest_announcement": "2026-12-31T12:43:00",
   "announcements": [
+    {
+      "timestamp": "2026-12-31T12:43:00",
+      "category": null,
+      "headline": "Holding(s) in Company",
+      "url": "https://www.investegate.co.uk/announcement/rns/capai-plc--cpai/holding-s-in-company/9951363",
+      "routine_type": "Holding(s) in Company",
+      "enriched": false,
+      "impact_score": null,
+      "insight": null,
+      "key_themes": null
+    },
+    {
+      "timestamp": "2026-12-31T07:00:00",
+      "category": "Placing",
+      "headline": "Business and Strategy Update; Fundraise",
+      "url": "https://www.investegate.co.uk/announcement/rns/capai-plc--cpai/business-and-strategy-update-fundraise/9949541",
+      "routine_type": null,
+      "enriched": true,
+      "impact_score": 7,
+      "insight": "Capai PLC raises funds following a July licence agreement. This capital raise supports recent strategic developments.",
+      "key_themes": [
+        "Capital raise",
+        "Strategy"
+      ]
+    },
     {
       "timestamp": "2026-08-25T07:00:00",
       "category": null,

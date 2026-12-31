@@ -2,9 +2,23 @@
   "name": "SSE",
   "ticker": "SSE",
   "slug": "sse-sse",
-  "announcement_count": 46,
-  "latest_announcement": "2026-12-17T16:30:00",
+  "announcement_count": 47,
+  "latest_announcement": "2026-12-31T10:15:00",
   "announcements": [
+    {
+      "timestamp": "2026-12-31T10:15:00",
+      "category": "Director Dealing",
+      "headline": "Director/PDMR Shareholding",
+      "url": "https://www.investegate.co.uk/announcement/rns/sse--sse/director-pdmr-shareholding/9950717",
+      "routine_type": null,
+      "enriched": true,
+      "impact_score": 3,
+      "insight": "Director shareholdings are reported. This follows interim results and a scrip dividend scheme announcement.",
+      "key_themes": [
+        "Governance",
+        "Dividends"
+      ]
+    },
     {
       "timestamp": "2026-12-17T16:30:00",
       "category": "Dividend",
